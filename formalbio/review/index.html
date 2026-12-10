@@ -2004,7 +2004,9 @@ dialog::backdrop { background: rgba(24, 17, 20, 0.4); backdrop-filter: none; }
   .review-panel textarea, .review-panel input.input, .panel-navigation .select { font-size: 16px; }
   .rule-row { padding: 12px 0; }
   .statement { padding: 12px 10px 12px 12px; }
-  .review-panel { padding: 16px; }
+  /* The panel sits above the statements here and must not be capped, or its lower half (the submit
+     button) runs under the statements. */
+  .review-panel { padding: 16px; max-height: none; overflow: visible; }
   .rule-title-row > .btn { margin-top: 12px; }
 }
 @media (max-width: 639px) {
