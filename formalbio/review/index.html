@@ -1989,10 +1989,12 @@ dialog::backdrop { background: rgba(24, 17, 20, 0.4); backdrop-filter: none; }
      paragraph; the dialog's closing note already says where the details go, and the fields say which are
      required;
    - "Your feedback" above the statement in the panel, which the panel's place already says (an update
-     still reads as one from "Submit correction" and "Cancel update"). */
+     still reads as one from "Submit correction" and "Cancel update");
+   - "Your response has been received." under "Thank you.", which repeats "Feedback submitted" above it. */
 .review-progress.new, .rule-progress-strip:has(.review-progress.new), .table-heading, .list-meta > span,
 .sidebar-note, .reading-intro, .section-note, .rule-progress-strip > span, .rule-meta, .panel-bottom a,
-.reviewer-line > span, .form-note, .identity-form .identity-intro, .panel-eyebrow > span:first-child { display: none; }
+.reviewer-line > span, .form-note, .identity-form .identity-intro, .panel-eyebrow > span:first-child,
+.review-panel h2 + .receipt-copy { display: none; }
 .list-meta { border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 0; }
 /* A rule's progress, when there is any, is one plain line under the title. */
 .rule-progress-strip { background: none; border-radius: 0; padding: 0; margin: -16px 0 24px; }
