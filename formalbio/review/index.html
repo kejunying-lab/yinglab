@@ -1784,8 +1784,9 @@ summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .site-nav a:hover { text-decoration: underline; }
 .site-nav a[aria-current] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; }
 
-/* Luna's header becomes the page's own row: the rule library and the guide on the left, the reviewer on the right. */
-.header { height: auto; min-height: 56px; padding: 0; border-bottom: 0; gap: 24px; }
+/* Luna's header becomes a small row on the right under the site header: the review guide and the reviewer.
+   Her Rule library link is the site's Expert review item (#nav-library), so it is not repeated here. */
+.header { height: auto; min-height: 52px; padding: 0; border-bottom: 0; gap: 24px; justify-content: flex-end; }
 .header nav { gap: 24px; align-self: center; align-items: center; }
 .header nav a, .header nav button { font-size: 14px; line-height: 20px; min-height: 44px; padding: 0; border: 0;
   color: var(--ink); text-decoration: none; }
@@ -1920,6 +1921,7 @@ input[type=radio], input[type=checkbox] { accent-color: var(--ink); }
   max-height: calc(100vh - 32px); }
 .panel-eyebrow { font-size: 12px; line-height: 18px; letter-spacing: 0; text-transform: none; color: var(--ink-2); }
 .panel-eyebrow .saved-mark { font-size: 12px; color: var(--ink-2); }
+.panel-eyebrow:has(.saved-mark:empty) { display: none; }
 .review-panel h2 { font-family: var(--sans); font-weight: 700; font-size: 18px; line-height: 26px; margin: 4px 0 12px; }
 .panel-context { border-left: 2px solid var(--rule); padding-left: 12px; font-size: 14px; line-height: 22px;
   color: var(--ink-2); margin-bottom: 16px; }
@@ -1971,6 +1973,35 @@ dialog::backdrop { background: rgba(24, 17, 20, 0.4); backdrop-filter: none; }
 .identity-form .identity-intro { font-size: 16px; line-height: 26px; }
 .identity-form p { font-size: 12px; line-height: 18px; color: var(--ink-2); }
 .identity-browse { font-size: 14px; }
+
+/* Each fact once per view, and no operating hints (visual-style, working surfaces). Hidden here, not deleted
+   from Luna's script:
+   - "Not started" on every row and in the rule's progress line; a rule's progress shows once it has a draft
+     or a submission, and an unstarted row shows only its number of statements.
+   - the column heads (the identifier, the name and the count read without them) and "Your progress on this
+     browser" (the guide says where progress is kept);
+   - the hint paragraphs: the library's "Choose what you know" note, "Select a statement to review it",
+     "Review the statements within your expertise" and "You can finish later";
+   - the line under a rule's title, which repeats the breadcrumb's area, the statement count of the section
+     list and a provenance note;
+   - "Back to library" at the foot of the panel, which repeats the breadcrumb and the Expert review link;
+   - the line under "Submitting as", the note under the submit button and the reviewer dialog's opening
+     paragraph; the dialog's closing note already says where the details go, and the fields say which are
+     required;
+   - "Your feedback" above the statement in the panel, which the panel's place already says (an update
+     still reads as one from "Submit correction" and "Cancel update"). */
+.review-progress.new, .rule-progress-strip:has(.review-progress.new), .table-heading, .list-meta > span,
+.sidebar-note, .reading-intro, .section-note, .rule-progress-strip > span, .rule-meta, .panel-bottom a,
+.reviewer-line > span, .form-note, .identity-form .identity-intro, .panel-eyebrow > span:first-child { display: none; }
+.list-meta { border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 0; }
+/* A rule's progress, when there is any, is one plain line under the title. */
+.rule-progress-strip { background: none; border-radius: 0; padding: 0; margin: -16px 0 24px; }
+.rule-progress-strip .review-progress, .rule-progress-strip .progress-detail { display: inline; margin: 0; font-size: 14px; }
+.rule-progress-strip .progress-detail:not(:empty)::before { content: " \00B7  "; color: var(--ink-3); }
+/* The identifier in the breadcrumb is a string a reader could type: mono, as on the site. */
+.breadcrumb > span:last-child { font-family: var(--mono); font-size: 13px; font-variant-ligatures: none; color: var(--ink); }
+/* A technique's name is long; let the title use the width beside the Next method button. */
+.rule-title-row h1 { max-width: 40ch; }
 
 @media (max-width: 1150px) {
   .workbench { grid-template-columns: 136px minmax(0, 1fr) 290px; gap: 24px; }
@@ -2031,12 +2062,11 @@ dialog::backdrop { background: rgba(24, 17, 20, 0.4); backdrop-filter: none; }
       ><button data-action="about">How review works</button>
     </div>
     <div class="wrap">
-    <header class="site-head"><a class="wordmark" href="/formalbio/app/index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="/formalbio/app/check.html">Check a claim</a></li><li><a href="/formalbio/app/trace.html">Trace a reagent</a></li><li><a href="/formalbio/app/agents.html">Agents</a></li><li><a href="/formalbio/app/whole.html">Whole papers</a></li><li><a href="/formalbio/app/how.html">How it decides</a></li><li><a href="/formalbio/app/library.html">Library</a></li><li><a href="/formalbio/app/cases/index.html">Cases</a></li><li><a href="/formalbio/review/" aria-current="page">Expert review</a></li></ul></nav></header>
+    <header class="site-head"><a class="wordmark" href="/formalbio/app/index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="/formalbio/app/check.html">Check a claim</a></li><li><a href="/formalbio/app/trace.html">Trace a reagent</a></li><li><a href="/formalbio/app/agents.html">Agents</a></li><li><a href="/formalbio/app/whole.html">Whole papers</a></li><li><a href="/formalbio/app/how.html">How it decides</a></li><li><a href="/formalbio/app/library.html">Library</a></li><li><a href="/formalbio/app/cases/index.html">Cases</a></li><li><a id="nav-library" href="#/library" aria-current="page">Expert review</a></li></ul></nav></header>
     <div class="header">
       
       <nav aria-label="Main navigation">
-        <a href="#/library" id="nav-library" class="active">Rule library</a
-        ><button data-action="about">Review guide</button>
+        <button data-action="about">Review guide</button>
       </nav>
       <button class="identity" data-action="identity">
         <span id="identity-label">Reviewer information</span>
