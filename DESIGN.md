@@ -28,3 +28,7 @@ Albert, 2026-10-14: "之前说的唐朝style会更好一点，然后整个都换
 - Hero stages: procession, brain among long-lived species, human, tissue, cell, molecule, network.
 - Woodblock version: `?art=uk`.
 - Logo: 7x7 dot lattice with an evenly spaced Y (dots every 6 units along each stroke).
+
+## FormalBio expert review page
+
+`formalbio-review/index.html` is Luna's review app with the lab skin layered over it, public with no password. Build it from her file with `~/Desktop/Projects/website/formalbio-deploy/review/build_review_page.py`; the skin is `ying_skin.css` beside that script and takes every value from this record. Gold sheet under the header and each view's title, silk below, margin rules with stars where they meet the gold edge, Instrument Serif titles, mono labels, the black plate for the primary action. The page does not live under `formalbio/`, which `build_formalbio_gate.py` deletes and rewrites on every run.
