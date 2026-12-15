@@ -1150,3 +1150,29 @@ main > section.page { padding-top: calc(var(--navh) + clamp(40px, 5vw, 80px)); p
 
 /* Home: without the filters the publications head runs across the field, on one line where it fits. */
 html[data-art] .pubs-head:not(:has(.filter)) h2 { grid-column: 1 / -1; }
+
+/* ==========================================================================
+   The film. On the home page it sits under the vision text on the deck's
+   columns; film.html shows it under the page title, then its sources as a
+   year-and-item list on the twelve columns with a hairline between items.
+   Square corners like the paintings; the sources line is a mono label.
+   ========================================================================== */
+.vision .v-film { grid-column: 4 / span 9; grid-row: 4; margin: clamp(40px, 5vw, 72px) 0 0; width: min(100%, calc(78vh * 4 / 3)); }
+.v-film video, .film-player video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: var(--press); }
+.v-film figcaption { margin-top: 12px; }
+.film-player { margin: clamp(40px, 4.4vw, 64px) 0 0; width: min(100%, calc(78vh * 4 / 3)); }
+.src-head { margin-top: var(--section); }
+.src-body { margin-top: clamp(32px, 3.6vw, 52px); }
+.src-body h3.label { margin: clamp(36px, 4vw, 56px) 0 14px; font-weight: 400; }
+.src-lede, .src-music { max-width: 64ch; color: var(--ink-2); }
+.src-list, .src-credits { list-style: none; margin: 0; padding: 0; }
+.src-item { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gut); align-items: baseline; padding: 11px 0; border-top: 1px solid var(--rule); }
+.src-list .src-item:last-child, .src-credits li:last-child { border-bottom: 1px solid var(--rule); }
+.src-year { grid-column: 1 / span 2; font-family: var(--code); font-size: var(--cap-size); letter-spacing: var(--cap-track); text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.src-text { grid-column: 3 / span 8; margin: 0; color: var(--ink-2); line-height: 1.5; }
+.src-credits li { padding: 11px 0; border-top: 1px solid var(--rule); color: var(--ink-2); line-height: 1.5; max-width: 96ch; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .src-item { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .src-year, .src-text { grid-column: 1; }
+  .src-text { overflow-wrap: anywhere; }
+}
