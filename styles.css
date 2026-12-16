@@ -1159,7 +1159,7 @@ html[data-art] .pubs-head:not(:has(.filter)) h2 { grid-column: 1 / -1; }
    ========================================================================== */
 .vision .v-film { grid-column: 4 / span 9; grid-row: 4; margin: clamp(40px, 5vw, 72px) 0 0; width: min(100%, calc(78vh * 4 / 3)); }
 .v-film video, .film-player video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: var(--press); }
-.v-film figcaption { margin-top: 12px; }
+.v-film figcaption, .film-player figcaption { display: flex; gap: 2.4em; margin-top: 12px; }
 .film-player { margin: clamp(40px, 4.4vw, 64px) 0 0; width: min(100%, calc(78vh * 4 / 3)); }
 .src-head { margin-top: var(--section); }
 .src-body { margin-top: clamp(32px, 3.6vw, 52px); }
