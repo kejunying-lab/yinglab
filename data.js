@@ -62,7 +62,7 @@ window.LAB_PUBS = [
 
 // News, newest first. `link` is the words in `text` that carry the link.
 window.LAB_NEWS = [
-  { date: 'January 2027', iso: '2027-01', text: 'The Ying Lab opens.' },
+  { date: 'March 2027', iso: '2027-03', text: 'The Ying Lab opens.' },
   { date: 'October 3, 2026', iso: '2026-10-03', text: 'Albert gave an invited talk, "AI for Aging Across Biological Scales", at ARDD 2026.',
     link: 'ARDD 2026', url: 'https://agingpharma.org/' },
   { date: 'September 21, 2026', iso: '2026-09-21', text: 'We posted HealthFlux on medRxiv. It is a world model of human health trained on 502,166 UK Biobank participants.',
