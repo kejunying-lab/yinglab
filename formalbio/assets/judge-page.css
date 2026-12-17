@@ -1,0 +1,108 @@
+/* Judge */
+.run-panel { display: flex; flex-direction: column; gap: 12px; }
+.status-line { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.status-line strong { color: var(--ink); }
+.paste-box { display: flex; flex-direction: column; gap: 8px; }
+.paste-box[hidden] { display: none; }
+.error { border: 1px solid var(--ink); border-radius: 4px; padding: 12px 16px; font-size: 14px; line-height: 20px; }
+.judge-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }
+@media (min-width: 1000px) {
+  .judge-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); }
+  .judge-layout > .paper-col { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+}
+.paper { font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.paper-label { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.paper .ph { font-weight: 700; font-size: 16px; line-height: 26px; margin-top: 8px; }
+.paper .pl { overflow-wrap: anywhere; }
+.paper mark { background: var(--highlight); color: var(--ink); border-radius: 4px; padding: 0 1px; }
+.paper mark.m-method { background: var(--rule); }
+.claims-table td, .claims-table th { padding-right: 12px; }
+
+
+
+.claims-table tbody tr { cursor: pointer; }
+.claims-table tbody tr.is-selected td { background: var(--highlight); }
+.claims-table .wording { color: var(--ink-2); }
+.results { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.cert-list { display: flex; flex-direction: column; gap: 16px; }
+.cert { border: 1px solid var(--rule); border-radius: 4px; padding: 16px; display: flex; flex-direction: column;
+  gap: 12px; font-size: 14px; line-height: 20px; min-width: 0; }
+.cert.is-selected { border-color: var(--ink); }
+.cert:focus { outline: none; }
+.cert-quote { font-size: 16px; line-height: 26px; }
+.cert-ids { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.cert-rows { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 8px 12px; align-items: baseline; }
+.cert-rows .pname { font-size: 12px; line-height: 18px; font-weight: 700; }
+
+
+
+.cand { display: flex; flex-direction: column; gap: 8px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.cand-head { font-size: 14px; }
+.open-head { font-size: 12px; line-height: 18px; font-weight: 700; color: var(--ink-2); }
+.name-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.name-list li { display: flex; flex-direction: column; gap: 4px; }
+.name-list .nm { font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.tag-group { display: flex; flex-direction: column; gap: 8px; }
+.tag-group-head { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+/* Only the short text is dashed; its kernel names sit below it without a border. */
+.tag-group .tags { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.tag-group .tags li { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; max-width: 100%; }
+.tag-group .tags .nm { font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.checkline { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.record-choices { display: inline-flex; flex-wrap: nowrap; gap: 8px; }
+.simulated-records { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+details > summary { cursor: pointer; font-size: 14px; line-height: 20px; }
+details[open] > summary { margin-bottom: 8px; }
+.raw-json pre { max-height: 32rem; }
+
+
+
+/* Narrow screens */
+@media (max-width: 899px) {
+  .worked-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  h1 { font-size: 24px; line-height: 30px; }
+  h2 { font-size: 18px; line-height: 26px; }
+  h3 { font-size: 16px; line-height: 24px; }
+  .card-pane h2 code { font-size: 18px; }
+  .worked { padding: 16px; }
+  .lib-controls .field.field-sort { display: flex; }
+  .lib-table thead { display: none; }
+  .lib-table, .lib-table tbody, .lib-table tr, .lib-table td { display: block; width: 100%; }
+  .lib-table tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .lib-table td { border: 0; padding: 4px 0; }
+  .lib-table td.c-counts { display: block; color: var(--ink-3); font-size: 12px; }
+  .lib-table td.c-n { display: none; }
+  /* The counts line names the counts in words, so the caption is kept for screen readers only. */
+  .lib-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lib-table tbody tr.is-selected { background: var(--highlight); }
+  .lib-table tbody tr.is-selected td { background: transparent; }
+  /* Tables marked .stack become one block per row; a cell with data-label shows its column name. */
+  table.stack caption { display: block; }
+  table.stack thead { display: none; }
+  table.stack, table.stack tbody, table.stack tr { display: block; width: 100%; }
+  table.stack tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  table.stack td { display: block; border: 0; padding: 4px 0; }
+  table.stack td.st-inline { display: inline-block; margin-right: 16px; }
+  table.stack td.num { text-align: left; }
+  table.stack td[data-label]::before { content: attr(data-label) " "; color: var(--ink-3); font-size: 12px; margin-right: 4px; }
+  /* An empty cell would show its column name alone (the Default of an option without one) or a blank line. */
+  table.stack td:empty { display: none; }
+
+
+
+
+  table.stack .change-word { white-space: normal; }
+  table.stack tbody tr.is-selected { background: var(--highlight); }
+  table.stack tbody tr.is-selected td { background: transparent; }
+  .cert-rows { grid-template-columns: max-content minmax(0, 1fr); }
+  .cert-rows .rk { grid-column: 2; }
+  .card-pane { padding: 16px; }
+}
+@media (min-width: 640px) {
+  .lib-table td.c-counts { display: none; }
+}
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

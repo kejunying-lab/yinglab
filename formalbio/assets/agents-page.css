@@ -1,0 +1,49 @@
+/* Agents page: the calls of one case beside its board, which gains what each result gives. */
+.cl-question { display: flex; flex-direction: column; gap: 4px; }
+.cl-qlabel { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.cl-qtext { font-size: 18px; line-height: 28px; max-width: 60ch; }
+.cl-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; align-items: start; }
+.cl-board-wrap { position: sticky; top: 16px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: var(--ground); }
+/* The board and its call controls come first in the DOM, so Tab reaches Back, Next call and Play before the calls. */
+.cl-grid > .cl-calls { grid-column: 1; grid-row: 1; }
+.cl-grid > .cl-board-wrap { grid-column: 2; grid-row: 1; }
+.cl-board-cap, .cl-sel { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.cl-sel strong { color: var(--ink); }
+.call-bar .call-pos { flex-basis: 100%; min-height: calc(2 * 20px); line-height: 20px; }
+.call-bar button[aria-disabled="true"] { cursor: not-allowed; color: var(--ink-3); border-color: var(--ink-3); background: var(--ground); }
+.call-times { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.call-rows { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.call-rows code { font-size: 12px; }
+.call-x pre, .call-args { white-space: pre-wrap; overflow-wrap: anywhere; }
+.call-note, .call-more { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.call-live { font-size: 12px; line-height: 18px; font-weight: 700; }
+.call-list.is-compact .call { padding: 8px 12px; }
+.call-list.is-compact .call.is-current { padding: 7px 11px; }
+/* Each call adds one kind of element: nodes fade in over --t-draw, and Back removes them at once. */
+.cl-board .reagent, .cl-board .term { transition: opacity var(--t-draw) ease-out, background-color var(--t-state) ease-out,
+  border-color var(--t-state) ease-out; }
+.cl-board .reagent.is-out, .cl-board .term.is-absent { opacity: 0; }
+.board.cl-no-reagents .bh-reagent, .board.cl-no-terms .bh-term { visibility: hidden; }
+.board.cl-no-reagents .board-wires path[id*="-w-rx-"] { display: none; }
+.cl-answer { display: flex; flex-direction: column; gap: 8px; }
+.cl-answer h3 { font-size: 16px; line-height: 24px; }
+.cfg-tabs { display: flex; flex-direction: column; gap: 8px; }
+.cfg-name { font-size: 14px; line-height: 20px; font-weight: 700; }
+.cfg-tabs.is-tabbed .cfg-name { display: none; }
+.cfg-panel { display: flex; flex-direction: column; gap: 4px; }
+.cfg-panel pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.tool-title { display: block; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.skill-rules { padding-left: 24px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 20px; }
+.prompts { display: flex; flex-direction: column; gap: 24px; }
+.prompt-item { display: flex; flex-direction: column; gap: 8px; }
+.prompt-for { font-size: 14px; line-height: 20px; font-weight: 700; }
+@media (max-width: 1023px) {
+  .cl-grid { grid-template-columns: minmax(0, 1fr); }
+  .cl-grid > .cl-board-wrap { grid-column: 1; grid-row: 2; }
+  /* The board docks at the foot of the window while the calls above it scroll. */
+  .cl-board-wrap { top: auto; bottom: 0; z-index: 3; max-height: 50svh; overflow-y: auto; border-top: 1px solid var(--rule);
+    padding-top: 8px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+}
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

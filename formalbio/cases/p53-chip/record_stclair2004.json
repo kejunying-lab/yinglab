@@ -1,0 +1,383 @@
+{
+  "corpus": "AGENT-RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_p53",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_cdc25c_site_dna",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "One mechanism involves the direct binding",
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_chip_cdc25c",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-CHIP-CHROMATIN",
+                "role": "irrelevant"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 331,
+                  "quote": "direct binding of p53",
+                  "start": 310
+                }
+              },
+              {
+                "span": {
+                  "end": 355,
+                  "quote": "a site in the cdc25C",
+                  "start": 335
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_chip_cdc25c"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "stclair2004_c1",
+        "occurrence_id": "AGENT-RECON:stclair2004_c1",
+        "relation_family": "measurement",
+        "relation_id": "binds_direct",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "One mechanism involves the direct binding",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_p53",
+            "role": "factor"
+          },
+          {
+            "entity_id": "e_readout_cdc25c",
+            "role": "readout"
+          },
+          {
+            "entity_id": "e_cdc25c",
+            "role": "target"
+          }
+        ],
+        "author_wording": "Repression of cdc25C by p53 depends",
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_chip_cdc25c",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-CHIP-CHROMATIN",
+                "role": "irrelevant"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 331,
+                  "quote": "direct binding of p53",
+                  "start": 310
+                }
+              },
+              {
+                "span": {
+                  "end": 355,
+                  "quote": "a site in the cdc25C",
+                  "start": 335
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_reporter_cdc25c",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-TRANSCRIPTIONAL-REPORTER",
+                "role": "irrelevant"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 455,
+                  "quote": "mediate p53-dependent repression",
+                  "start": 423
+                }
+              },
+              {
+                "span": {
+                  "end": 944,
+                  "quote": "sequence-specific DNA binding",
+                  "start": 915
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_chip_cdc25c",
+          "exp_reporter_cdc25c"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "stclair2004_c2",
+        "occurrence_id": "AGENT-RECON:stclair2004_c2",
+        "relation_family": "intervention",
+        "relation_id": "required_for",
+        "sign": "negative",
+        "span": {
+          "end": 0,
+          "quote": "Repression of cdc25C by p53 depends",
+          "start": 0
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "wild type p53",
+          "start": 0
+        },
+        "head_term": "p53",
+        "id": "e_p53",
+        "modifiers": [
+          "wild type"
+        ],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "the cdc25C promoter",
+          "start": 0
+        },
+        "head_term": "cdc25C promoter",
+        "id": "e_cdc25c_prom",
+        "modifiers": [],
+        "sort": "Locus"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "a site in the cdc25C promoter",
+          "start": 0
+        },
+        "head_term": "p53 site in the cdc25C promoter",
+        "id": "e_cdc25c_site",
+        "modifiers": [],
+        "sort": "Locus"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "cdc25C",
+          "start": 0
+        },
+        "head_term": "Cdc25C",
+        "id": "e_cdc25c",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "cdc25C transcription",
+          "start": 0
+        },
+        "head_term": "cdc25C promoter reporter activity",
+        "id": "e_readout_cdc25c",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 355,
+          "quote": "a site in the cdc25C",
+          "start": 335
+        },
+        "head_term": "p53 site in the cdc25C promoter",
+        "id": "e_cdc25c_site_dna",
+        "modifiers": [],
+        "sort": "Molecule",
+        "sort_source_spans": [
+          {
+            "span": {
+              "end": 355,
+              "quote": "a site in the cdc25C",
+              "start": 335
+            }
+          },
+          {
+            "span": {
+              "end": 944,
+              "quote": "sequence-specific DNA binding",
+              "start": 915
+            }
+          }
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_chip_cdc25c",
+        "method_span": {
+          "end": 0,
+          "quote": "p53 binding to a site in",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "p53 enrichment at the cdc25C promoter",
+            "start": 0
+          },
+          "value": "p53 enrichment at the cdc25C promoter site"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 0,
+              "quote": "DNA damage, or p53 at comparable",
+              "start": 0
+            },
+            "value": "DNA damage, or p53 at comparable levels"
+          },
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "the direct binding of p53 to",
+              "start": 0
+            },
+            "id": "MEAS-CHIP-CHROMATIN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_reporter_cdc25c",
+        "method_span": {
+          "end": 0,
+          "quote": "cdc25C promoter reporter constructs carrying the",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "cdc25C promoter reporter activity with and",
+            "start": 0
+          },
+          "value": "cdc25C promoter reporter activity with and without p53"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "element variants of the same promoter",
+              "start": 0
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "promoter elements tested for p53-dependent repression",
+              "start": 0
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "AGENT-RECON:stclair2004",
+    "schema_version": "2026-11-25",
+    "tokens": []
+  },
+  "field_id": "AGENT-RECON:field:transcriptional_control",
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:stclair2004",
+  "provenance": {
+    "basis": [
+      "abstract of the paper; the publisher full text could not be read by the agent"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "c1 uses binds_direct because the abstract states direct binding of p53 to a promoter site; the cited technique is the in-cell occupancy assay, so this is the ceiling test.",
+      "c2 uses required_for for the dependence of repression on sequence-specific binding.",
+      "The contract citations follow the techniques the abstract names. An in vitro binding assay in the paper body was not read and is therefore not cited; a purified-component contract would license c1.",
+      "Evidence spans have offsets 0, because no source file was indexed. The abstract was not among the files of this build, so the quotes, cut to six words, were not checked against it; the evidence quotes of the experiments are the agent's short descriptions. Reported controls hold only what the abstract states, so the open control assumptions of a certificate describe what this reconstruction read, not necessarily what the paper reports.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY and no PMCID; evidence quotes and the author's wording of each claim are cut to at most six words. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "St Clair S et al., Mol Cell 16, 725-736 (2004)",
+      "doi": "10.1016/j.molcel.2004.11.002",
+      "pmid": "15574328",
+      "read": "abstract"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "record_kind": "agent_reconstruction_of_published_claims",
+  "schema_version": "2026-11-25",
+  "source_sha256": "093f780c6605384574897ee5403afa4e4199164a8ad33725258ea7310ddee0ad",
+  "state": "validated",
+  "subfield_id": "AGENT-RECON:subfield:p53_cell_cycle_genes"
+}

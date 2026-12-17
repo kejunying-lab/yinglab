@@ -1,0 +1,52 @@
+{
+  "label": "EXPLORATORY",
+  "tokens": [
+    {
+      "decision": "agent_asserted",
+      "experiment_ids": [
+        "exp_ihc_ppg510",
+        "exp_dfs_cohort"
+      ],
+      "identifier": "PPG5-10",
+      "kind": "antibody_RRID",
+      "local_id": "tok_ppg510",
+      "match_method": "agent-assigned local identifier from the clone name",
+      "namespace": "antibody_clone",
+      "paper_id": "reconstruction:novelli-2008-bcr2139",
+      "problematic": false,
+      "problematic_comments": [],
+      "raw_string": "PPG5/10"
+    },
+    {
+      "decision": "agent_asserted",
+      "experiment_ids": [
+        "exp_ihc_ppg510"
+      ],
+      "identifier": "14C8",
+      "kind": "antibody_RRID",
+      "local_id": "tok_14c8",
+      "match_method": "agent-assigned local identifier from the clone name",
+      "namespace": "antibody_clone",
+      "paper_id": "reconstruction:novelli-2008-bcr2139",
+      "problematic": false,
+      "problematic_comments": [],
+      "raw_string": "14C8"
+    },
+    {
+      "decision": "agent_asserted",
+      "experiment_ids": [
+        "exp_ihc_ppg510",
+        "exp_tamoxifen_cohort"
+      ],
+      "identifier": "PPG5-10",
+      "kind": "antibody_RRID",
+      "local_id": "tok_ppg510",
+      "match_method": "agent-assigned local identifier from the clone name",
+      "namespace": "antibody_clone",
+      "paper_id": "reconstruction:reese-2014-bmc-cancer-749",
+      "problematic": false,
+      "problematic_comments": [],
+      "raw_string": "PPG5/10"
+    }
+  ]
+}

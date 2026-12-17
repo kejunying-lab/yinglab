@@ -1,0 +1,85 @@
+/* Home: worked contract */
+.worked { border: 1px solid var(--rule); border-radius: 4px; padding: 24px; display: flex; flex-direction: column;
+  gap: 24px; min-width: 0; }
+.worked-head { display: flex; flex-direction: column; gap: 8px; }
+.worked-head p:first-child { font-size: 18px; line-height: 28px; max-width: none; }
+.worked-head p:first-child code { font-size: 16px; }
+.worked-desc { font-weight: 700; }
+.worked-alias, .worked-family { color: var(--ink-2); }
+.worked-family { font-size: 14px; line-height: 20px; }
+.strength-scroll { overflow-x: auto; max-width: 100%; padding-block: 12px 8px; container-type: inline-size; }
+.chain { list-style: none; padding: 0; display: flex; flex-wrap: nowrap; gap: 0; width: max-content; }
+.step { position: relative; display: flex; flex-direction: column; gap: 8px; padding-right: 28px; }
+.step:not(:last-child)::after { content: ""; position: absolute; right: 6px; top: 16px; width: 16px;
+  border-top: 1px solid var(--ink-3); }
+.step-box { border: 1px solid var(--ink-3); border-radius: 4px; padding: 5px 10px; }
+.step-box code { font-size: 14px; }
+.step-licensed .step-box { background: var(--licensed); border-color: var(--licensed); color: var(--on-licensed); }
+.step-above .step-box { background: var(--withheld); border-color: var(--withheld); color: var(--ink); }
+.step-meta { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.ceiling-mark { position: absolute; right: 13px; top: -10px; bottom: -6px; border-left: 2px solid var(--ink); }
+.ceiling-label { font-size: 12px; line-height: 18px; font-weight: 700; white-space: nowrap; }
+/* Where the chain does not fit its container it runs top to bottom, weakest at the top, with the ceiling as a rule
+   under its rank. */
+@container (max-width: 899px) {
+  .chain { flex-direction: column; width: auto; }
+  .step { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 0 0 24px; }
+  .step:last-child { padding-bottom: 0; }
+  .step:not(:last-child)::after { right: auto; top: auto; left: 18px; bottom: 4px; width: 0; height: 16px; border-top: 0;
+    border-left: 1px solid var(--ink-3); }
+  .ceiling-mark { top: auto; left: 0; right: 0; bottom: 11px; border-left: 0; border-top: 2px solid var(--ink); }
+}
+.worked-cols { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 24px 32px; }
+.worked-cols section { gap: 8px; }
+.worked-cols h3 { font-size: 14px; line-height: 20px; }
+.worked-cols .count { color: var(--ink-3); font-weight: 400; margin-left: 4px; }
+
+/* Narrow screens */
+@media (max-width: 899px) {
+  .worked-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  h1 { font-size: 24px; line-height: 30px; }
+  h2 { font-size: 18px; line-height: 26px; }
+  h3 { font-size: 16px; line-height: 24px; }
+  .card-pane h2 code { font-size: 18px; }
+  .worked { padding: 16px; }
+  .lib-controls .field.field-sort { display: flex; }
+  .lib-table thead { display: none; }
+  .lib-table, .lib-table tbody, .lib-table tr, .lib-table td { display: block; width: 100%; }
+  .lib-table tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .lib-table td { border: 0; padding: 4px 0; }
+  .lib-table td.c-counts { display: block; color: var(--ink-3); font-size: 12px; }
+  .lib-table td.c-n { display: none; }
+  /* The counts line names the counts in words, so the caption is kept for screen readers only. */
+  .lib-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lib-table tbody tr.is-selected { background: var(--highlight); }
+  .lib-table tbody tr.is-selected td { background: transparent; }
+  /* Tables marked .stack become one block per row; a cell with data-label shows its column name. */
+  table.stack caption { display: block; }
+  table.stack thead { display: none; }
+  table.stack, table.stack tbody, table.stack tr { display: block; width: 100%; }
+  table.stack tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  table.stack td { display: block; border: 0; padding: 4px 0; }
+  table.stack td.st-inline { display: inline-block; margin-right: 16px; }
+  table.stack td.num { text-align: left; }
+  table.stack td[data-label]::before { content: attr(data-label) " "; color: var(--ink-3); font-size: 12px; margin-right: 4px; }
+  /* An empty cell would show its column name alone (the Default of an option without one) or a blank line. */
+  table.stack td:empty { display: none; }
+
+
+
+
+  table.stack .change-word { white-space: normal; }
+  table.stack tbody tr.is-selected { background: var(--highlight); }
+  table.stack tbody tr.is-selected td { background: transparent; }
+  .cert-rows { grid-template-columns: max-content minmax(0, 1fr); }
+  .cert-rows .rk { grid-column: 2; }
+  .card-pane { padding: 16px; }
+}
+@media (min-width: 640px) {
+  .lib-table td.c-counts { display: none; }
+}
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

@@ -1,0 +1,64 @@
+{
+  "label": "EXPLORATORY",
+  "note": "Reagent rows written by formalbio.tokens.resolve_record_tokens from cellosaurus_excerpt_57.0.txt.gz (Cellosaurus release 57.0).",
+  "tokens": [
+    {
+      "ambiguous_problematic_candidates": [],
+      "candidates": [
+        {
+          "iclac_ids": [],
+          "iclac_registered": false,
+          "identifier": "CVCL_0030",
+          "name": "HeLa",
+          "problematic": false,
+          "problematic_categories": [],
+          "problematic_category": null,
+          "problematic_comments": [],
+          "taxon_ids": [
+            "9606"
+          ]
+        }
+      ],
+      "decision": "resolved",
+      "evidence": {
+        "end": 0,
+        "quote": "HeLa",
+        "start": 0
+      },
+      "experiment_ids": [
+        "exp_wce_coip",
+        "exp_gradient_coip",
+        "exp_gst_pulldown",
+        "exp_crm1_coip",
+        "exp_lmb_coip",
+        "exp_uv_crosslink"
+      ],
+      "iclac_ids": [],
+      "iclac_registered": false,
+      "identifier": "CVCL_0030",
+      "identity_attributes": {
+        "reported_cell_line": "HeLa"
+      },
+      "kind": "cell_line",
+      "local_id": "tok_hela_brennan",
+      "match_method": "normalized_exact_name_or_synonym",
+      "name": "HeLa",
+      "namespace": "Cellosaurus",
+      "paper_id": "AGENT-RECON:brennan2000",
+      "paper_taxon_ids": [
+        "9606"
+      ],
+      "problematic": false,
+      "problematic_categories": [],
+      "problematic_category": null,
+      "problematic_comments": [],
+      "problematic_lower_bound": false,
+      "problematic_upper_bound": false,
+      "raw_string": "HeLa",
+      "source_sha256": "d4ac4b55fa444168349783fb298dcbf867dc10a9c83a052d83132fe9a7c85c36",
+      "taxon_ids": [
+        "9606"
+      ]
+    }
+  ]
+}

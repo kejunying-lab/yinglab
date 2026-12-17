@@ -1,0 +1,7 @@
+/* Install */
+.steps { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }
+/* a long file path in running text breaks rather than widening the page on a narrow phone */
+p code { overflow-wrap: anywhere; }

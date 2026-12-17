@@ -1,0 +1,128 @@
+{
+ "files": {
+  "data/wp/ent.js": {
+   "bytes": 4990,
+   "gzip": 2270,
+   "sha256": "7c6fd342923c4d89923b23780dbac0429c605091f228822702c6c5030adb778b"
+  },
+  "data/wp/ent.json": {
+   "bytes": 4927,
+   "gzip": 2229,
+   "sha256": "86fc2144f58b4e65b6cc0de93088773ed3ea39b15009d704fd81713731bda334"
+  },
+  "data/wp/hero_L.js": {
+   "bytes": 57012,
+   "gzip": 18418,
+   "sha256": "8952203d051b0d1b61c7778a39cb9f3211e1842fc61cdba65270ad91250b980a"
+  },
+  "data/wp/hero_L.json": {
+   "bytes": 56947,
+   "gzip": 18369,
+   "sha256": "5e39bef115b6c2dd3608df5845fdb614204595d5dd90e9caddd13545f254b16c"
+  },
+  "data/wp/hero_P.js": {
+   "bytes": 59059,
+   "gzip": 19496,
+   "sha256": "40dc19852aa4f22035971933516f48bc359988bf5f38462c081a06b9eee37e8b"
+  },
+  "data/wp/hero_P.json": {
+   "bytes": 58994,
+   "gzip": 19444,
+   "sha256": "191388524f339c90f5960108d0832c3fb15704b92af646de7303067e746f641c"
+  },
+  "data/wp/proj.js": {
+   "bytes": 4166,
+   "gzip": 1959,
+   "sha256": "cb83691cfc506429d45846a4beb0a337a393294b10f0d95e74fb8c09ca580f3b"
+  },
+  "data/wp/proj.json": {
+   "bytes": 4103,
+   "gzip": 1919,
+   "sha256": "b030c01c0d8b4ad30e97e67b0791a1d68d25f9557761c79b95fd1b983f146980"
+  },
+  "data/wp/whole.js": {
+   "bytes": 160130,
+   "gzip": 25385,
+   "sha256": "6a03a1e377fab3945dcafddde34bd88888bbd9b06b0710a1780b0ba1a3f6d79c"
+  },
+  "data/wp/whole.json": {
+   "bytes": 160068,
+   "gzip": 25342,
+   "sha256": "f9fdaf742d2816bf32ea3a0e29750a6a225b9242d5cc824b145aaaeb65557c63"
+  },
+  "data/wp/xray.js": {
+   "bytes": 27040,
+   "gzip": 5012,
+   "sha256": "e7f9675cee4793564a574934f4bc88a1b2a6591596939d7ebf46f13e0ec4eaf3"
+  },
+  "data/wp/xray.json": {
+   "bytes": 26977,
+   "gzip": 4973,
+   "sha256": "3f69fa4bc99bf8c73995bdd700dd9c51c03b697d515bd04476371aa97b21ebd2"
+  }
+ },
+ "label": "EXPLORATORY",
+ "provenance": {
+  "ent": {
+   "builder": "build_ext/_wp_layouts.py",
+   "inputs": {
+    "data/wp/whole.json": "588857e12461"
+   },
+   "numpy": "2.4.5",
+   "seed": 20261027
+  },
+  "hero_L": {
+   "builder": "build_ext/_wp_layouts.py",
+   "inputs": {
+    "data/wp/whole.json": "588857e12461"
+   },
+   "numpy": "2.4.5",
+   "seed": 20261027
+  },
+  "hero_P": {
+   "builder": "build_ext/_wp_layouts.py",
+   "inputs": {
+    "data/wp/whole.json": "588857e12461"
+   },
+   "numpy": "2.4.5",
+   "seed": 20261027
+  },
+  "proj": {
+   "builder": "build_ext/_wp_layouts.py",
+   "inputs": {
+    "data/wp/whole.json": "588857e12461"
+   },
+   "numpy": "2.4.5",
+   "seed": 20261027
+  },
+  "whole": {
+   "builder": "build_ext/whole_paper.py",
+   "inputs": {
+    "graph_library.json": "63595d16cb0c",
+    "lin2017/record.json": "344a34fbf5f7",
+    "views/dependency.json": "1ee0b4f2a389",
+    "views/entity_graph.json": "f6ae57b40195",
+    "views/hypergraph.json": "1bfcadbf62f1",
+    "views/matrix.json": "44d5ac9c2da2",
+    "views/numbers.json": "304654509c39",
+    "wang2014/record.json": "e8dce4d571ca"
+   }
+  },
+  "xray": {
+   "builder": "build_ext/_wp_layouts.py",
+   "inputs": {
+    "data/wp/whole.json": "588857e12461",
+    "lin2017/figures.json": "a9d5c7254c9e",
+    "lin2017/paper.md": "b74d6c874431",
+    "lin2017/record.json": "9287c0bd594c",
+    "wang2014/figures.json": "376259cfd483",
+    "wang2014/paper.md": "7ba95aab4b5a",
+    "wang2014/record.json": "95664981e0d7"
+   },
+   "numpy": "2.4.5",
+   "seed": 20261027
+  }
+ },
+ "schema": "formalbio-site-wholepaper-manifest-1",
+ "seed": 20261027
+}

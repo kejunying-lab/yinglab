@@ -1,0 +1,360 @@
+{
+  "assessment_states": {
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1": "unassessed representation",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2": "no surviving declared support",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3": "unassessed representation",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4": "supported under open assumptions",
+    "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1": "no surviving declared support",
+    "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2": "unassessed representation",
+    "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1": "unassessed representation",
+    "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2": "unassessed representation"
+  },
+  "changes": [
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::candidate:MEAS-CHIP-CHROMATIN"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/assumption/0",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/assumption/1",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/assumption/2",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/biological_replication",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2/exp_chip_dream/arm/doxorubicin_vs_untreated/library::MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "AGENT-RECON:fischer2015_c2",
+      "classification": "loses_all_support",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "local_claim_id": "fischer2015_c2",
+      "paper_id": "AGENT-RECON:fischer2015",
+      "relation_id": "associates_in_assay"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::candidate:MEAS-CHIP-CHROMATIN"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/assumption/0",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/assumption/1",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/assumption/2",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/biological_replication",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/specificity_control",
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1/exp_chip_surv/library::MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "AGENT-RECON:hoffman2002_c1",
+      "classification": "loses_all_support",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "local_claim_id": "hoffman2002_c1",
+      "paper_id": "AGENT-RECON:hoffman2002",
+      "relation_id": "associates_in_assay"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 8,
+    "lose_all_support": [
+      {
+        "claim_occurrences": [
+          "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1"
+        ],
+        "exact_key": "graph_exact_v1:1ec5cf8358842c010668e24b0c815c3dacadc45603fa8b1cb87cfd0db246120c"
+      },
+      {
+        "claim_occurrences": [
+          "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2"
+        ],
+        "exact_key": "graph_exact_v1:d7be3ba73b5a5037133e4eccd63d65ce5298329ba66a6784e168027cd3f7741e"
+      }
+    ],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "experiment_id": "exp_chip_surv",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "experiment_id": "exp_reporter_surv",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "experiment_id": "exp_chip_cdc25c",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "experiment_id": "exp_reporter_cdc25c",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "experiment_id": "exp_p21_requirement",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [
+      "MEAS-CHIP-CHROMATIN/defeater/1"
+    ],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 2,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 2,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 8,
+    "fields": {
+      "AGENT-RECON:field:transcriptional_control": {
+        "affected_claims": 2,
+        "classifications": {
+          "loses_all_support": 2
+        },
+        "denominator": 3,
+        "reach": 0.6666666666666666
+      }
+    },
+    "supported_after": 1,
+    "supported_before": 3,
+    "unaffected_supported": 1
+  },
+  "unchanged": {
+    "supported": [
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4"
+    ],
+    "unsupported_before": [
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2"
+    ]
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [
+      "MEAS-CHIP-CHROMATIN|MEAS-CHIP-CHROMATIN/defeater/1"
+    ],
+    "tokens": []
+  }
+}

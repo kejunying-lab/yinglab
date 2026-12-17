@@ -1,0 +1,632 @@
+{
+  "assessment_states": {
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:abundance": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:bbc_observed": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_bbc": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_rat": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h1": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2_mda": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h1": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h2": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:overexpression_rat": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rat_observed": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_observed": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_regime": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2": "supported under open assumptions",
+    "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda": "supported under open assumptions"
+  },
+  "changes": [],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 27,
+    "lose_all_support": [],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1",
+      "experiment_id": "h1_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1",
+      "experiment_id": "h1_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1",
+      "experiment_id": "h1_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2",
+      "experiment_id": "h2_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2",
+      "experiment_id": "h2_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2",
+      "experiment_id": "h2_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda",
+      "experiment_id": "h2_mda_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2_mda",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2_mda",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2_mda",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target",
+      "experiment_id": "convergence",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "experiment_id": "h1_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "experiment_id": "h2_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "experiment_id": "h2_mda_growth",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "experiment_id": "convergence",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_observed",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_observed",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_observed",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_regime",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_regime",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_regime",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_bbc",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_bbc",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_bbc",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:bbc_observed",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:bbc_observed",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:bbc_observed",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity",
+      "experiment_id": "convergence",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:abundance",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:abundance",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:abundance",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed",
+      "experiment_id": "ots",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime",
+      "experiment_id": "ots",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target",
+      "experiment_id": "ots",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rat_observed",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rat_observed",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rat_observed",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_rat",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_rat",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_rat",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:overexpression_rat",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:overexpression_rat",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:overexpression_rat",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed",
+      "experiment_id": "time_order",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 0,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 0,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 27,
+    "fields": {},
+    "supported_after": 27,
+    "supported_before": 27,
+    "unaffected_supported": 27
+  },
+  "unchanged": {
+    "supported": [
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:abundance",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h1",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:assay_h2",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:bbc_observed",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:context_specificity",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:convergent_target",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_bbc",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:kinase_rat",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h1",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:loss_h2_mda",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h1",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:luminal_h2",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:melk_growth",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h1",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:obs_h2",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:order_observed",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_observed",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_regime",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:ots_target",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:overexpression_rat",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rat_observed",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_observed",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:rescue_regime",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h1",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2",
+      "reconstruction:wang2014-melk-hairpins/reconstruction:wang2014-melk-hairpins:v4:c0a60e20b6fdbfa08d25b532770c948dd819037ded6564eb9e652e688543397a:target_h2_mda"
+    ],
+    "unsupported_before": []
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  }
+}

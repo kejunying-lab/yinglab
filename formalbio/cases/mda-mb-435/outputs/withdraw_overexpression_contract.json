@@ -1,0 +1,1203 @@
+{
+  "assessment_states": {
+    "PMID:10850410/PMID:10850410:rebuild:c_231_effect": "no surviving declared support",
+    "PMID:10850410/PMID:10850410:rebuild:c_231_observation": "supported under open assumptions",
+    "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution": "no surviving declared support",
+    "PMID:10850410/PMID:10850410:rebuild:c_435_effect": "no surviving declared support",
+    "PMID:10850410/PMID:10850410:rebuild:c_435_observation": "supported under open assumptions",
+    "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation": "supported under open assumptions",
+    "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast": "no surviving declared support",
+    "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity": "unassessed representation",
+    "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel": "no surviving declared support",
+    "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation": "supported under open assumptions",
+    "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation": "supported under open assumptions",
+    "PMID:8944003/PMID:8944003:rebuild:c_line_observation": "supported under open assumptions",
+    "PMID:8944003/PMID:8944003:rebuild:c_mel_met": "no surviving declared support",
+    "PMID:9192814/PMID:9192814:rebuild:c_breast_clono": "no surviving declared support",
+    "PMID:9192814/PMID:9192814:rebuild:c_breast_met": "no surviving declared support",
+    "PMID:9192814/PMID:9192814:rebuild:c_clono_observation": "supported under open assumptions",
+    "PMID:9192814/PMID:9192814:rebuild:c_met_line": "no surviving declared support",
+    "PMID:9192814/PMID:9192814:rebuild:c_met_observation": "supported under open assumptions",
+    "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation": "supported under open assumptions"
+  },
+  "changes": [
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/tag_artifact",
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect/exp_231/library::PERT-OVEREXPRESSION/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "PMID:10850410:rebuild:c_231_effect",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_effect",
+      "local_claim_id": "c_231_effect",
+      "paper_id": "PMID:10850410",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution/exp_435/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:10850410:rebuild:c_435_breast_attribution",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution",
+      "local_claim_id": "c_435_breast_attribution",
+      "paper_id": "PMID:10850410",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect/exp_435/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:10850410:rebuild:c_435_effect",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_effect",
+      "local_claim_id": "c_435_effect",
+      "paper_id": "PMID:10850410",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::candidate:PERT-OVEREXPRESSION",
+        "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/tag_artifact",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_231/library::PERT-OVEREXPRESSION/topic/vehicle_or_mock_control"
+        ],
+        [
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast/exp_435/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:10850410:rebuild:c_brms1_breast",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "local_claim_id": "c_brms1_breast",
+      "paper_id": "PMID:10850410",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::candidate:PERT-OVEREXPRESSION",
+        "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_c81619/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ],
+        [
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel/exp_meljuso/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:11822878:rebuild:c_brms1_mel",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "local_claim_id": "c_brms1_mel",
+      "paper_id": "PMID:11822878",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/tag_artifact",
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met/exp_c8161/library::PERT-OVEREXPRESSION/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "PMID:8944003:rebuild:c_mel_met",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_mel_met",
+      "local_claim_id": "c_mel_met",
+      "paper_id": "PMID:8944003",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/issue/orthogonal_death_or_cycle_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/issue/replicates_quantified",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/ISSUE:orthogonal_death_or_cycle_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/ISSUE:replicates_quantified",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/biological_replication",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/model_and_statistical_assumptions",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/selection_or_survival_bias",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::MEAS-PROLIFERATION-DEATH/topic/spatial_or_temporal_correspondence",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/tag_artifact",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono/exp_agar/library::PERT-OVEREXPRESSION/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "PMID:9192814:rebuild:c_breast_clono",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_clono",
+      "local_claim_id": "c_breast_clono",
+      "paper_id": "PMID:9192814",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met/exp_xeno/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:9192814:rebuild:c_breast_met",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_met",
+      "local_claim_id": "c_breast_met",
+      "paper_id": "PMID:9192814",
+      "relation_id": "can_induce"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::candidate:PERT-OVEREXPRESSION"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/assay_positive_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/blinded_assessment",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/issue/unit_of_analysis_declared",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:assay_positive_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:blinded_assessment",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/ISSUE:unit_of_analysis_declared",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:detection_resolution",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/schema/SCHEMA:interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/blinding",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/data_and_reporting_provenance",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::MEAS-PHYSIOLOGY-BIOASSAY/topic/unit_of_analysis_match",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/assumption/0",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/assumption/1",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/assumption/2",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/assumption/3",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/issue/empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/issue/level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/issue/level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/issue/tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:empty_vector_or_inactive_construct_control",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:level_measured_against_endogenous",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:level_regime_declared_for_each_readout",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/ISSUE:tag_neutrality",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:analysis",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:design",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:materials",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/schema/REPORTING:reporting",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/data_and_reporting_provenance",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/intervention_fidelity",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/material_identity_and_integrity",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/measurement_validity",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/mechanistic_interpretation",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/spatial_or_temporal_correspondence",
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line/exp_xeno/library::PERT-OVEREXPRESSION/topic/tag_artifact"
+        ]
+      ],
+      "claim_id": "PMID:9192814:rebuild:c_met_line",
+      "classification": "loses_all_support",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_line",
+      "local_claim_id": "c_met_line",
+      "paper_id": "PMID:9192814",
+      "relation_id": "can_induce"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 19,
+    "lose_all_support": [
+      {
+        "claim_occurrences": [
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_clono"
+        ],
+        "exact_key": "graph_exact_v1:0a8764f648348f520a902616dea41d010bbd5276516dc5a06b4435fce61ca3a6"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:9192814/PMID:9192814:rebuild:c_met_line"
+        ],
+        "exact_key": "graph_exact_v1:50786581b110eda3c7a7444a9e57befab68f22bb95b8839bb77af224fbbe4a2b"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:8944003/PMID:8944003:rebuild:c_mel_met"
+        ],
+        "exact_key": "graph_exact_v1:5893a2eee4c64d99ab1957cdd9e86a666f006b120c30116d08e72bf0ce8c8d13"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution"
+        ],
+        "exact_key": "graph_exact_v1:6cb6fc412c743b8890f0d0cda2559d21d51a25a38050c922f53b86695993d377"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:9192814/PMID:9192814:rebuild:c_breast_met"
+        ],
+        "exact_key": "graph_exact_v1:b6a4fd923175c35faf1850c9e91c08494435af236e368426ee600c9660adf26f"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast"
+        ],
+        "exact_key": "graph_exact_v1:c3a1c83e252ff5227f9ef95daf4ded0d78aeb01452c2bb09a54382b2c18d0488"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:10850410/PMID:10850410:rebuild:c_435_effect"
+        ],
+        "exact_key": "graph_exact_v1:ec840d8cbfa08a75fcdee11d852e1f324ad631c9a5d5c0391614aa523cbdc47e"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel"
+        ],
+        "exact_key": "graph_exact_v1:effac02c465d433020dd84f6ed7e25554790e3ddcb7622342670ff320eca67d0"
+      },
+      {
+        "claim_occurrences": [
+          "PMID:10850410/PMID:10850410:rebuild:c_231_effect"
+        ],
+        "exact_key": "graph_exact_v1:fc2b6e6d5cd8798b38307d54ac1ae741b089bc8d736bda03cc082295edde9bd6"
+      }
+    ],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_line_observation",
+      "experiment_id": "exp_c8161",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_line_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_line_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_line_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_mel_met",
+      "experiment_id": "exp_c8161",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_mel_met",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_mel_met",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:8944003/PMID:8944003:rebuild:c_mel_met",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_observation",
+      "experiment_id": "exp_xeno",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_line",
+      "experiment_id": "exp_xeno",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_line",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_line",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_met_line",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_met",
+      "experiment_id": "exp_xeno",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_met",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_met",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_met",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_clono_observation",
+      "experiment_id": "exp_agar",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_clono_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_clono_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_clono_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_clono",
+      "experiment_id": "exp_agar",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_clono",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_clono",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_breast_clono",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation",
+      "experiment_id": "exp_xeno",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_observation",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_effect",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_effect",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_effect",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_effect",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_observation",
+      "experiment_id": "exp_231",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_effect",
+      "experiment_id": "exp_231",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_effect",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_effect",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_231_effect",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_breast_attribution",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "experiment_id": "exp_231",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_breast",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "ARGUMENT_SIGNATURE_INADMISSIBLE",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "message": "Unknown argument role regime"
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "experiment_id": "exp_435",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "experiment_id": "exp_231",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation",
+      "experiment_id": "exp_meljuso",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation",
+      "experiment_id": "exp_c81619",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "experiment_id": "exp_meljuso",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "experiment_id": "exp_c81619",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:11822878/PMID:11822878:rebuild:c_brms1_mel",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [],
+    "contracts": [
+      "PERT-OVEREXPRESSION"
+    ],
+    "defeaters": [],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 9,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 9,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 19,
+    "fields": {
+      "unknown": {
+        "affected_claims": 9,
+        "classifications": {
+          "loses_all_support": 9
+        },
+        "denominator": 18,
+        "reach": 0.5
+      }
+    },
+    "supported_after": 9,
+    "supported_before": 18,
+    "unaffected_supported": 9
+  },
+  "unchanged": {
+    "supported": [
+      "PMID:10850410/PMID:10850410:rebuild:c_231_observation",
+      "PMID:10850410/PMID:10850410:rebuild:c_435_observation",
+      "PMID:10850410/PMID:10850410:rebuild:c_435_tumour_observation",
+      "PMID:11822878/PMID:11822878:rebuild:c_exp_c81619_observation",
+      "PMID:11822878/PMID:11822878:rebuild:c_exp_meljuso_observation",
+      "PMID:8944003/PMID:8944003:rebuild:c_line_observation",
+      "PMID:9192814/PMID:9192814:rebuild:c_clono_observation",
+      "PMID:9192814/PMID:9192814:rebuild:c_met_observation",
+      "PMID:9192814/PMID:9192814:rebuild:c_tumour_observation"
+    ],
+    "unsupported_before": [
+      "PMID:10850410/PMID:10850410:rebuild:c_brms1_tumourigenicity"
+    ]
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [],
+    "contracts": [
+      "PERT-OVEREXPRESSION"
+    ],
+    "defeaters": [],
+    "tokens": []
+  }
+}

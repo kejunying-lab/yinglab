@@ -1,0 +1,341 @@
+{
+  "corpus": "AGENT-RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_p53",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_surv_prom",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "Chromatin immunoprecipitations indicate that p53 binds",
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_chip_surv",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-CHIP-CHROMATIN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 620,
+                  "quote": "Chromatin immunoprecipitations",
+                  "start": 590
+                }
+              },
+              {
+                "span": {
+                  "end": 666,
+                  "quote": "binds the survivin promoter",
+                  "start": 639
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_chip_surv"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "hoffman2002_c1",
+        "occurrence_id": "AGENT-RECON:hoffman2002_c1",
+        "relation_family": "measurement",
+        "relation_id": "associates_in_assay",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "Chromatin immunoprecipitations indicate that p53 binds",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_p53",
+            "role": "factor"
+          },
+          {
+            "entity_id": "e_readout_surv",
+            "role": "readout"
+          },
+          {
+            "entity_id": "e_surv",
+            "role": "target"
+          }
+        ],
+        "author_wording": "The anti-apoptotic survivin gene is a",
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_chip_surv",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-CHIP-CHROMATIN",
+                "relation_id": "associates_in_assay",
+                "role": "prerequisite"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 620,
+                  "quote": "Chromatin immunoprecipitations",
+                  "start": 590
+                }
+              },
+              {
+                "span": {
+                  "end": 666,
+                  "quote": "binds the survivin promoter",
+                  "start": 639
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_reporter_surv",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-TRANSCRIPTIONAL-REPORTER",
+                "role": "irrelevant"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 997,
+                  "quote": "deletion of this spacer",
+                  "start": 974
+                }
+              },
+              {
+                "span": {
+                  "end": 1071,
+                  "quote": "a transactivating element",
+                  "start": 1046
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_chip_surv",
+          "exp_reporter_surv"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "hoffman2002_c2",
+        "occurrence_id": "AGENT-RECON:hoffman2002_c2",
+        "relation_family": "intervention",
+        "relation_id": "required_for",
+        "sign": "negative",
+        "span": {
+          "end": 0,
+          "quote": "The anti-apoptotic survivin gene is a",
+          "start": 0
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "wild type p53",
+          "start": 0
+        },
+        "head_term": "p53",
+        "id": "e_p53",
+        "modifiers": [
+          "wild type"
+        ],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "the survivin promoter",
+          "start": 0
+        },
+        "head_term": "survivin promoter",
+        "id": "e_surv_prom",
+        "modifiers": [],
+        "sort": "Locus"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "survivin",
+          "start": 0
+        },
+        "head_term": "survivin",
+        "id": "e_surv",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "survivin promoter activity",
+          "start": 0
+        },
+        "head_term": "survivin promoter reporter activity",
+        "id": "e_readout_surv",
+        "modifiers": [],
+        "sort": "Readout"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_chip_surv",
+        "method_span": {
+          "end": 0,
+          "quote": "chromatin immunoprecipitation for p53 at the",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "p53 enrichment at the survivin promoter",
+            "start": 0
+          },
+          "value": "p53 enrichment at the survivin promoter"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "chromatin immunoprecipitations indicate that p53 binds",
+              "start": 0
+            },
+            "id": "MEAS-CHIP-CHROMATIN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_reporter_surv",
+        "method_span": {
+          "end": 0,
+          "quote": "survivin promoter reporter with the p53",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "survivin promoter reporter activity with and",
+            "start": 0
+          },
+          "value": "survivin promoter reporter activity with and without wild-type p53"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "a spacer-deleted version of the same",
+              "start": 0
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "deletion of this spacer is sufficient",
+              "start": 0
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "AGENT-RECON:hoffman2002",
+    "schema_version": "2026-11-25",
+    "tokens": []
+  },
+  "field_id": "AGENT-RECON:field:transcriptional_control",
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:hoffman2002",
+  "provenance": {
+    "basis": [
+      "abstract of the paper; the publisher full text could not be read by the agent",
+      "the description of this report in Fischer et al. 2015"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "The experiment descriptions come from the abstract and from how Fischer et al. 2015 describe this report.",
+      "c1 uses associates_in_assay for the ChIP occupancy statement.",
+      "c2 uses required_for, the intervention relation, because the abstract states that survivin is a p53-repressed gene; this is the ceiling test for occupancy read as regulation.",
+      "Evidence spans have offsets 0, because no source file was indexed. The abstract was not among the files of this build, so the quotes, cut to six words, were not checked against it; the evidence quotes of the experiments are the agent's short descriptions. Reported controls hold only what the abstract states, so the open control assumptions of a certificate describe what this reconstruction read, not necessarily what the paper reports.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY and no PMCID; evidence quotes and the author's wording of each claim are cut to at most six words. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Hoffman WH et al., J Biol Chem 277, 3247-3257 (2002)",
+      "doi": "10.1074/jbc.M106643200",
+      "pmid": "11714700",
+      "read": "abstract"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "record_kind": "agent_reconstruction_of_published_claims",
+  "schema_version": "2026-11-25",
+  "source_sha256": "741442e237cc4cbb8bb5018fc749864e4197ec6e482b96263d35d974c459e908",
+  "state": "validated",
+  "subfield_id": "AGENT-RECON:subfield:p53_cell_cycle_genes"
+}

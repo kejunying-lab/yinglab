@@ -1,0 +1,9 @@
+/* Bench page (bench.html, livebench.js): the pickers. The board of three columns with proposition brackets is in
+   bench-page.css, since a case can have it too. */
+.lb-picks { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.lb-picks button { text-align: left; }
+.lb-seg { width: 14rem; max-width: 100%; }
+.lb-filter { display: flex; flex-direction: column; gap: 4px; }
+.lb-filter input { width: 100%; }
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

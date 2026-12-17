@@ -1,0 +1,343 @@
+{
+  "claim_annotations": {
+    "c_line_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_mel_met": {
+      "claim_type": "melanoma attribution",
+      "note": null,
+      "paraphrase": true
+    }
+  },
+  "corpus": "published_literature",
+  "dependency_evidence": [
+    {
+      "claim_id": "c_line_observation",
+      "evidence": {
+        "end": 2180,
+        "quote": "Transfection of a full-length KiSS-1 cDNA",
+        "start": 2056
+      },
+      "experiment_id": "exp_c8161",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1996_source_packet.txt"
+    },
+    {
+      "claim_id": "c_mel_met",
+      "evidence": {
+        "end": 2310,
+        "quote": "KiSS-1 expression may suppress the metastatic",
+        "start": 2226
+      },
+      "experiment_id": "exp_c8161",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1996_source_packet.txt"
+    }
+  ],
+  "display_claims": {
+    "c_line_observation": "Metastatic potential was lower in KiSS-1-transfected C8161 cells",
+    "c_mel_met": "KiSS-1 can suppress metastatic potential in malignant melanoma cells"
+  },
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "line",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_c8161",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 41,
+                  "quote": "Transfection of a full-length KiSS-1 cDNA",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_c8161"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_line_observation",
+        "occurrence_id": "PMID:8944003:rebuild:c_line_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 2180,
+          "quote": "Transfection of a full-length KiSS-1 cDNA",
+          "start": 2056
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "context",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_c8161",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 41,
+                  "quote": "Transfection of a full-length KiSS-1 cDNA",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 45,
+                  "quote": "KiSS-1 expression may suppress the metastatic",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_c8161"
+        ],
+        "hedging": {
+          "commitment": "hedged",
+          "cue": "may"
+        },
+        "id": "c_mel_met",
+        "occurrence_id": "PMID:8944003:rebuild:c_mel_met",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 2310,
+          "quote": "KiSS-1 expression may suppress the metastatic",
+          "start": 2226
+        }
+      }
+    ],
+    "entities": [
+      {
+        "evidence": {
+          "end": 73,
+          "quote": "KiSS-1",
+          "start": 67
+        },
+        "head_term": "KiSS-1",
+        "id": "factor",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 118,
+          "quote": "metastasis",
+          "start": 108
+        },
+        "head_term": "metastatic lesions",
+        "id": "met",
+        "modifiers": [],
+        "sort": "Phenotype"
+      },
+      {
+        "evidence": {
+          "end": 208,
+          "quote": "C8161",
+          "start": 203
+        },
+        "head_term": "C8161 cells",
+        "id": "line",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 1315,
+          "quote": "malignant melanoma cells",
+          "start": 1291
+        },
+        "head_term": "malignant melanoma cells",
+        "id": "context",
+        "modifiers": [],
+        "sort": "CellPopulation"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_c8161",
+        "method_span": {
+          "end": 2180,
+          "quote": "Transfection of a full-length KiSS-1 cDNA",
+          "start": 2056
+        },
+        "readout": {
+          "evidence": {
+            "end": 2180,
+            "quote": "Transfection of a full-length KiSS-1 cDNA",
+            "start": 2056
+          },
+          "value": "Metastasis after KiSS-1 transfection"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 2179,
+              "quote": "in an expression-dependent manner",
+              "start": 2146
+            },
+            "id": "ctl:typed:dose_or_time_series"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 208,
+              "quote": "C8161",
+              "start": 203
+            },
+            "value": "C8161"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 2097,
+              "quote": "Transfection of a full-length KiSS-1 cDNA",
+              "start": 2056
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 2145,
+              "quote": "suppressed metastasis",
+              "start": 2124
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "PMID:8944003",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 208,
+          "quote": "C8161",
+          "start": 203
+        },
+        "experiment_ids": [
+          "exp_c8161"
+        ],
+        "id": "tok_c8161",
+        "kind": "cell_line",
+        "text": "C8161"
+      }
+    ]
+  },
+  "label": "EXPLORATORY",
+  "paper_id": "PMID:8944003",
+  "provenance": {
+    "designation": "EXPLORATORY source-based reconstruction",
+    "mapper": "agent",
+    "notes": [
+      "Evidence offsets index the saved source packet. Source quotations have at most 25 whitespace-delimited words. Display claims are unquoted paraphrases.",
+      "No later challenge is asserted in the publication record. Tokens name the materials reported at publication; later identity information enters the withdrawal inputs."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 124,
+        "path": "sources/excerpt-001.txt",
+        "sha256": "f167a4bf7c57201b854600cb75a106e6c11eaec91afcabcc3bdc495643f2a372",
+        "start": 0
+      },
+      {
+        "end": 124,
+        "path": "sources/excerpt-001.txt",
+        "sha256": "f167a4bf7c57201b854600cb75a106e6c11eaec91afcabcc3bdc495643f2a372",
+        "start": 0
+      },
+      {
+        "end": 84,
+        "path": "sources/excerpt-002.txt",
+        "sha256": "365e77b7928e1bee0ae1c385bca5ab9e812e031c3bafcd50af65d4a8f2c2e812",
+        "start": 0
+      }
+    ],
+    "packet_sources": [
+      {
+        "packet_end": 2424,
+        "packet_start": 0,
+        "path": "lee1996_8944003_abstract.txt",
+        "role": "PRIMARY publication text"
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Lee JH et al., J Natl Cancer Inst 88:1731",
+      "doi": "10.1093/jnci/88.23.1731",
+      "pmid": "8944003",
+      "read": "PubMed abstract",
+      "text_file": "lee1996_source_packet.txt"
+    },
+    "written_by": "Codex",
+    "written_on": "2026-11-13"
+  },
+  "schema_version": "4",
+  "source_coverage": {
+    "abstract": true,
+    "full_text": false,
+    "supplement": false
+  },
+  "source_sha256": "9bd7ee2e02f20a908a6bcb8ca2227ac3b568ce3df58f8f430ed930dc7ef0fc77",
+  "state": "validated"
+}

@@ -1,0 +1,442 @@
+{
+  "added_fields_beyond_schema_v4": [
+    "extraction.experiments[exp_ihc_ppg510].reported_output_conditions",
+    "extraction.experiments[exp_tamoxifen_cohort].reported_output_conditions"
+  ],
+  "corpus": "AGENT_RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_erb",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_nuc",
+            "role": "readout"
+          }
+        ],
+        "author_wording": "Nuclear ER-beta1 protein is expressed across",
+        "direction": null,
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_ihc_ppg510",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-IMMUNOSTAINING",
+                "relation_id": "state",
+                "role": "outcome"
+              },
+              {
+                "contract": "MEAS-ANTIBODY-VALIDATION-IMAGING",
+                "relation_id": "identity",
+                "role": "prerequisite"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 7,
+                  "quote": "PPG5/10",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 27,
+                  "quote": "multiple cell model systems",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_ihc_ppg510"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "r1",
+        "occurrence_id": "reconstruction:reese-2014-bmc-cancer-749:v4:38794d2500dda291fba7d184baf26f7d1b3b6c8acb1d637eac2b1eb3b7526ada:98b8f62a1fc8116e7c96d9d4d7e433678a749a78b35d65120cabd93f1602a3eb",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "positive",
+        "span": {
+          "end": 2351,
+          "quote": "Nuclear ERβ1 was shown to be",
+          "start": 2190
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_erb_status",
+            "role": "x"
+          },
+          {
+            "entity_id": "e_outcome_tam",
+            "role": "y"
+          }
+        ],
+        "author_wording": "Nuclear ER-beta1 expression is associated with",
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_tamoxifen_cohort",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-IMMUNOSTAINING",
+                "relation_id": "state",
+                "role": "grouping"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 7,
+                  "quote": "PPG5/10",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 24,
+                  "quote": "recurrence-free interval",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_tamoxifen_cohort"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "r2",
+        "occurrence_id": "reconstruction:reese-2014-bmc-cancer-749:v4:38794d2500dda291fba7d184baf26f7d1b3b6c8acb1d637eac2b1eb3b7526ada:055419c3abd4583d134527c1af7144becb958068597d5d8b045c95e24268a38a",
+        "relation_family": "association",
+        "relation_id": "associated",
+        "sign": "positive",
+        "span": {
+          "end": 2451,
+          "quote": "was associated with significantly improved outcomes",
+          "start": 2357
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 2228,
+          "quote": "Nuclear ERβ1 was shown to be",
+          "start": 2190
+        },
+        "head_term": "ERbeta1",
+        "id": "e_erb",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 14125,
+          "quote": "Tissue microarrays (TMAs) were constructed for",
+          "start": 13961
+        },
+        "head_term": "nuclear immunoreactivity in invasive breast carcinoma",
+        "id": "e_nuc",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 2884,
+          "quote": "nuclear ERβ1 expression",
+          "start": 2861
+        },
+        "head_term": "nuclear ERbeta1 positivity",
+        "id": "e_erb_status",
+        "modifiers": [],
+        "sort": "Class"
+      },
+      {
+        "evidence": {
+          "end": 2451,
+          "quote": "was associated with significantly improved outcomes",
+          "start": 2357
+        },
+        "head_term": "breast cancer event under adjuvant tamoxifen",
+        "id": "e_outcome_tam",
+        "modifiers": [],
+        "sort": "Readout",
+        "sort_source_spans": [
+          {
+            "path": "record_reese2014_fulltext.txt",
+            "span": {
+              "end": 17247,
+              "start": 17203
+            }
+          }
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_ihc_ppg510",
+        "method_span": {
+          "end": 14125,
+          "quote": "Tissue microarrays (TMAs) were constructed for",
+          "start": 13961
+        },
+        "readout": {
+          "evidence": {
+            "end": 2351,
+            "quote": "Nuclear ERβ1 was shown to be",
+            "start": 2190
+          },
+          "value": "nuclear ERbeta1 immunoreactivity"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 15067,
+              "quote": "The monoclonal ERβ1 antibody used in",
+              "start": 14894
+            },
+            "id": "ctl:typed:specificity_control"
+          },
+          {
+            "evidence": {
+              "end": 15267,
+              "quote": "we have utilized multiple cell model",
+              "start": 15098
+            },
+            "id": "ctl:typed:measurement_validity"
+          }
+        ],
+        "reported_output_conditions": [
+          "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging"
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 14125,
+              "quote": "Tissue microarrays (TMAs) were constructed for",
+              "start": 13961
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": {
+            "evidence": {
+              "end": 14125,
+              "quote": "Tissue microarrays (TMAs) were constructed for",
+              "start": 13961
+            },
+            "value": "invasive breast carcinoma"
+          }
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 14587,
+              "quote": "A monoclonal ERβ1 PPG5/10 antibody; 1:75",
+              "start": 14505
+            },
+            "id": "MEAS-IMMUNOSTAINING"
+          },
+          {
+            "evidence": {
+              "end": 15267,
+              "quote": "we have utilized multiple cell model",
+              "start": 15098
+            },
+            "id": "MEAS-ANTIBODY-VALIDATION-IMAGING"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_tamoxifen_cohort",
+        "method_span": {
+          "end": 26041,
+          "quote": "A cohort of 177 postmenopausal women",
+          "start": 25932
+        },
+        "readout": {
+          "evidence": {
+            "end": 2451,
+            "quote": "was associated with significantly improved outcomes",
+            "start": 2357
+          },
+          "value": "breast cancer event rate"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 15067,
+              "quote": "The monoclonal ERβ1 antibody used in",
+              "start": 14894
+            },
+            "id": "ctl:typed:specificity_control"
+          },
+          {
+            "evidence": {
+              "end": 26041,
+              "quote": "A cohort of 177 postmenopausal women",
+              "start": 25932
+            },
+            "id": "ctl:typed:sample_size_or_power"
+          }
+        ],
+        "reported_output_conditions": [
+          "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+          "STAT-LOG-RANK/issue/endpoint",
+          "STAT-LOG-RANK/schema/ISSUE:endpoint"
+        ],
+        "statistical_test_contracts": [
+          {
+            "evidence": {
+              "end": 2451,
+              "quote": "was associated with significantly improved outcomes",
+              "start": 2357
+            },
+            "id": "STAT-LOG-RANK"
+          }
+        ],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 14125,
+              "quote": "Tissue microarrays (TMAs) were constructed for",
+              "start": 13961
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": {
+            "evidence": {
+              "end": 14125,
+              "quote": "Tissue microarrays (TMAs) were constructed for",
+              "start": 13961
+            },
+            "value": "invasive breast carcinoma"
+          }
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 14587,
+              "quote": "A monoclonal ERβ1 PPG5/10 antibody; 1:75",
+              "start": 14505
+            },
+            "id": "MEAS-IMMUNOSTAINING"
+          },
+          {
+            "evidence": {
+              "end": 26041,
+              "quote": "A cohort of 177 postmenopausal women",
+              "start": 25932
+            },
+            "id": "ASSOC-EPIDEMIOLOGY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "reconstruction:reese-2014-bmc-cancer-749",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 14587,
+          "quote": "A monoclonal ERβ1 PPG5/10 antibody; 1:75",
+          "start": 14505
+        },
+        "experiment_ids": [
+          "exp_ihc_ppg510",
+          "exp_tamoxifen_cohort"
+        ],
+        "id": "tok_ppg510",
+        "kind": "antibody_RRID",
+        "text": "PPG5/10 anti-ER-beta1 monoclonal"
+      }
+    ]
+  },
+  "field_id": "reconstruction:clinical_biomarker_pathology",
+  "label": "EXPLORATORY",
+  "paper_id": "reconstruction:reese-2014-bmc-cancer-749",
+  "provenance": {
+    "basis": [
+      "full text of the paper"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "Schema v4 has no field for reported output conditions, so reported_output_conditions on the experiments is added by hand and named in added_fields_beyond_schema_v4. The author_wording of the claims was written for this reconstruction.",
+      "Evidence spans are offsets into the full text the agent read.",
+      "Antibody tokens carry clone names, not RRIDs; the papers name the clone and vendor and give no RRID or catalogue number, and the clone is the identity that the later validation study keys on.",
+      "This paper cites its own transfected-cell validation of PPG5/10, so the imaging-validation condition of the immunostaining card is reported here and not in the 2008 record.",
+      "MEAS-ANTIBODY-VALIDATION-IMAGING is cited for that validation. It licenses only the identity relation, so it is not a candidate for the state claim; its conditions are still listed.",
+      "Correction of 2026-10-27: STAT-LOG-RANK/issue/endpoint and its schema name are reported here; the paper names the recurrence-free interval as its primary outcome and compares groups with a stratified log-rank test.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY, no PMCID, and evidence quotes and the author's wording of each claim cut to at most six words. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 7,
+        "path": "sources/excerpt-005.txt",
+        "sha256": "ed9548fe809c8cf9ec7f2551d5c7dd8e522cd0b9e83dffee4bc71951a1877c62",
+        "start": 0
+      },
+      {
+        "end": 27,
+        "path": "sources/excerpt-006.txt",
+        "sha256": "70e66a0871ad5413679dac8d15295e5389593da90cd7218eb9d57a0811aed9f0",
+        "start": 0
+      },
+      {
+        "end": 7,
+        "path": "sources/excerpt-005.txt",
+        "sha256": "ed9548fe809c8cf9ec7f2551d5c7dd8e522cd0b9e83dffee4bc71951a1877c62",
+        "start": 0
+      },
+      {
+        "end": 24,
+        "path": "sources/excerpt-007.txt",
+        "sha256": "1dba7078b87234459ff48d356b83527cd119e9f727fff4d29d666b7a818b70ff",
+        "start": 0
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Reese JM et al., BMC Cancer 14, 749 (2014)",
+      "doi": "10.1186/1471-2407-14-749",
+      "pmid": "25288324",
+      "read": "full text"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "schema_version": "4",
+  "source_sha256": "38794d2500dda291fba7d184baf26f7d1b3b6c8acb1d637eac2b1eb3b7526ada",
+  "state": "validated",
+  "subfield_id": "reconstruction:breast_cancer_receptor_ihc"
+}

@@ -1,0 +1,293 @@
+{
+  "corpus": "RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_wt_reporter",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_activity",
+            "role": "readout"
+          }
+        ],
+        "direction": "increase",
+        "experiment_ids": [
+          "exp_fluc_pair"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "d1",
+        "occurrence_id": "RECON:mcelroy2013:v4:5a610fcf912f51dc310bba4a03090cc66472baeb83684536c3e6cd24ae255bd7:d1",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "positive",
+        "span": {
+          "end": 1498,
+          "quote": "",
+          "start": 1384
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_bgal",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_readthrough",
+            "role": "readout"
+          }
+        ],
+        "direction": "no_reported_difference",
+        "experiment_ids": [
+          "exp_bgal"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "d2",
+        "occurrence_id": "RECON:mcelroy2013:v4:5a610fcf912f51dc310bba4a03090cc66472baeb83684536c3e6cd24ae255bd7:d2",
+        "relation_family": "negative",
+        "relation_id": "not_detected",
+        "sign": "unspecified",
+        "span": {
+          "end": 1595,
+          "quote": "",
+          "start": 1500
+        }
+      }
+    ],
+    "entities": [
+      {
+        "evidence": {
+          "end": 1440,
+          "quote": "Reporter activity of the wild-type firefly",
+          "start": 1388
+        },
+        "head_term": "wild-type firefly luciferase construct",
+        "id": "e_wt_reporter",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 1497,
+          "quote": "rose under the compound as it",
+          "start": 1441
+        },
+        "head_term": "reporter activity",
+        "id": "e_activity",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 1280,
+          "quote": "a lacZ construct with an in-frame",
+          "start": 1237
+        },
+        "head_term": "stop-codon beta-galactosidase construct",
+        "id": "e_bgal",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 1531,
+          "quote": "No readthrough was detected",
+          "start": 1504
+        },
+        "head_term": "readthrough of the premature termination codon",
+        "id": "e_readthrough",
+        "modifiers": [],
+        "sort": "Process"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_fluc_pair",
+        "method_span": {
+          "end": 784,
+          "quote": "AD293 cells stably carrying a firefly",
+          "start": 571
+        },
+        "readout": {
+          "evidence": {
+            "end": 784,
+            "quote": "and read as luminescence",
+            "start": 760
+          },
+          "value": "luminescence"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 1068,
+              "quote": "the comparison between the stop-codon line",
+              "start": 940
+            },
+            "id": "ctl:typed:measurement_validity"
+          },
+          {
+            "evidence": {
+              "end": 851,
+              "quote": "the aminoglycoside G418 as a positive",
+              "start": 806
+            },
+            "id": "ctl:typed:positive_control"
+          },
+          {
+            "evidence": {
+              "end": 871,
+              "quote": "a vehicle-only arm",
+              "start": 853
+            },
+            "id": "ctl:typed:vehicle_or_mock_control"
+          },
+          {
+            "evidence": {
+              "end": 1148,
+              "quote": "Five replicate wells per point are",
+              "start": 1070
+            },
+            "id": "ctl:typed:technical_replication"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 629,
+              "quote": "AD293 cells stably carrying a firefly",
+              "start": 571
+            },
+            "value": "AD293"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 784,
+              "quote": "read as luminescence",
+              "start": 764
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER"
+          },
+          {
+            "evidence": {
+              "end": 759,
+              "quote": "same promoter, were treated for 24",
+              "start": 719
+            },
+            "id": "PERT-CHEM-INHIBITOR"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_bgal",
+        "method_span": {
+          "end": 1346,
+          "quote": "AD293 cells stably carrying a lacZ",
+          "start": 1209
+        },
+        "readout": {
+          "evidence": {
+            "end": 1346,
+            "quote": "read as beta-galactosidase activity",
+            "start": 1311
+          },
+          "value": "beta-galactosidase activity"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 1381,
+              "quote": "with G418 as the positive control",
+              "start": 1348
+            },
+            "id": "ctl:typed:positive_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 1253,
+              "quote": "AD293 cells stably carrying a lacZ",
+              "start": 1209
+            },
+            "value": "AD293"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 1346,
+              "quote": "read as beta-galactosidase activity",
+              "start": 1311
+            },
+            "id": "MEAS-TRANSCRIPTIONAL-REPORTER"
+          },
+          {
+            "evidence": {
+              "end": 1337,
+              "quote": "TGA codon were treated for 24",
+              "start": 1271
+            },
+            "id": "PERT-CHEM-INHIBITOR"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "RECON:mcelroy2013",
+    "schema_version": "4",
+    "tokens": []
+  },
+  "field_id": "RECON:reporter-assays",
+  "label": "EXPLORATORY",
+  "paper_id": "RECON:mcelroy2013",
+  "provenance": {
+    "basis": [
+      "full text of the paper"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "Only the firefly and beta-galactosidase reporter experiments are typed; the Renilla and keratin-YFP experiments of the paper are not.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY, no PMCID, and evidence quotes and the author's wording of each claim cut to at most six words. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "McElroy SP et al., PLoS Biol 11, e1001593 (2013)",
+      "doi": "10.1371/journal.pbio.1001593",
+      "pmid": "23824517",
+      "read": "full text"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "schema_version": "4",
+  "source_sha256": "5a610fcf912f51dc310bba4a03090cc66472baeb83684536c3e6cd24ae255bd7",
+  "state": "validated",
+  "subfield_id": "RECON:nonsense-suppression"
+}

@@ -1,0 +1,37 @@
+/* Relations */
+.family-index { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; line-height: 20px; }
+.family-index .count { color: var(--ink-3); margin-left: 4px; }
+.family { gap: 12px; scroll-margin-top: 16px; }
+.family-meta, .graph-note { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.family-body { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.rel-panel[data-filled] { background: var(--panel); border-radius: 4px; padding: 16px; }
+.rel-panel:empty { display: none; }
+.graph-scroll { overflow-x: auto; max-width: 100%; min-width: 0; padding-bottom: 4px; }
+.sgraph { display: block; }
+.sgraph-v { display: none; }
+@media (max-width: 639px) { .sgraph-h { display: none; } .sgraph-v { display: block; } }
+.graph-scroll.is-narrow .sgraph-h { display: none; } .graph-scroll.is-narrow .sgraph-v { display: block; }
+.sgraph text { font-family: var(--mono); font-size: 12px; fill: var(--ink); }
+.sgraph .rank-label { font-family: var(--sans); font-size: 12px; fill: var(--ink-3); }
+.sgraph .redge { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.sgraph .rnode { cursor: pointer; outline: none; }
+.sgraph .rnode .box { fill: var(--ground); stroke: transparent; stroke-width: 1; }
+.sgraph .rnode:hover .box { stroke: var(--ink-3); }
+.sgraph .rnode.is-licensed .box { fill: var(--licensed); }
+.sgraph .rnode.is-licensed text { fill: var(--on-licensed); }
+.sgraph .rnode.is-selected .box { stroke: var(--ink); stroke-width: 1.5; }
+/* The focus ring is a separate rect 2 to 4 px outside the node, so focus and selection look different. */
+.sgraph .rnode .ring { fill: none; stroke: none; }
+.sgraph .rnode:focus-visible .ring { stroke: var(--ink); stroke-width: 2; }
+.sgraph .redge.is-near { stroke: var(--ink); stroke-width: 1.5; }
+.graph-key { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.rel-panel { font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.rel-panel h3 code { font-size: 16px; }
+.rel-panel dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; }
+.rel-panel dt { color: var(--ink-3); }
+.rel-panel dd { margin: 0; }
+.lic-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.lic-list code { font-size: 12px; }
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

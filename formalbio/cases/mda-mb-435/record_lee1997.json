@@ -1,0 +1,826 @@
+{
+  "claim_annotations": {
+    "c_breast_clono": {
+      "claim_type": "breast-carcinoma attribution",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_breast_met": {
+      "claim_type": "breast-carcinoma attribution",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_clono_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_met_line": {
+      "claim_type": "effect in named line",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_met_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_tumour_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    }
+  },
+  "corpus": "published_literature",
+  "dependency_evidence": [
+    {
+      "claim_id": "c_met_observation",
+      "evidence": {
+        "end": 858,
+        "quote": "Expression of KiSS-1 reduced metastatic potential",
+        "start": 739
+      },
+      "experiment_id": "exp_xeno",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    },
+    {
+      "claim_id": "c_met_line",
+      "evidence": {
+        "end": 858,
+        "quote": "Expression of KiSS-1 reduced metastatic potential",
+        "start": 739
+      },
+      "experiment_id": "exp_xeno",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    },
+    {
+      "claim_id": "c_breast_met",
+      "evidence": {
+        "end": 1577,
+        "quote": "KiSS-1 also functions as a metastasis",
+        "start": 1485
+      },
+      "experiment_id": "exp_xeno",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    },
+    {
+      "claim_id": "c_clono_observation",
+      "evidence": {
+        "end": 960,
+        "quote": "Metastasis suppression correlated with a decreased",
+        "start": 859
+      },
+      "experiment_id": "exp_agar",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    },
+    {
+      "claim_id": "c_breast_clono",
+      "evidence": {
+        "end": 960,
+        "quote": "Metastasis suppression correlated with a decreased",
+        "start": 859
+      },
+      "experiment_id": "exp_agar",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    },
+    {
+      "claim_id": "c_tumour_observation",
+      "evidence": {
+        "end": 858,
+        "quote": "did not suppress",
+        "start": 826
+      },
+      "experiment_id": "exp_xeno",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "lee1997_source_packet.txt"
+    }
+  ],
+  "display_claims": {
+    "c_breast_clono": "KiSS-1 can lower agar clonogenicity in the cells attributed to breast carcinoma",
+    "c_breast_met": "KiSS-1 can suppress metastasis in some human breast cancers",
+    "c_clono_observation": "Agar clonogenicity was lower in KiSS-1-transfected MDA-MB-435 cells",
+    "c_met_line": "KiSS-1 can suppress metastasis in MDA-MB-435 cells",
+    "c_met_observation": "Metastatic potential was lower in KiSS-1-transfected MDA-MB-435 cells",
+    "c_tumour_observation": "KiSS-1 transfectants retained tumorigenicity in the MDA-MB-435 xenograft assay"
+  },
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "line",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_xeno",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 49,
+                  "quote": "Expression of KiSS-1 reduced metastatic potential",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_xeno"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_met_observation",
+        "occurrence_id": "PMID:9192814:rebuild:c_met_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 858,
+          "quote": "Expression of KiSS-1 reduced metastatic potential",
+          "start": 739
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "line",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_xeno",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 49,
+                  "quote": "Expression of KiSS-1 reduced metastatic potential",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_xeno"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_met_line",
+        "occurrence_id": "PMID:9192814:rebuild:c_met_line",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 858,
+          "quote": "Expression of KiSS-1 reduced metastatic potential",
+          "start": 739
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "breast",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_xeno",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 37,
+                  "quote": "KiSS-1 also functions as a metastasis",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_xeno"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_breast_met",
+        "identity_requirements": [
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_xeno"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 37,
+                  "quote": "KiSS-1 also functions as a metastasis",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0417",
+            "value": "breast carcinoma"
+          }
+        ],
+        "occurrence_id": "PMID:9192814:rebuild:c_breast_met",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 1577,
+          "quote": "KiSS-1 also functions as a metastasis",
+          "start": 1485
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "line",
+            "role": "target"
+          },
+          {
+            "entity_id": "clono",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_agar",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PROLIFERATION-DEATH",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 50,
+                  "quote": "Metastasis suppression correlated with a decreased",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_agar"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_clono_observation",
+        "occurrence_id": "PMID:9192814:rebuild:c_clono_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 960,
+          "quote": "Metastasis suppression correlated with a decreased",
+          "start": 859
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "breast",
+            "role": "target"
+          },
+          {
+            "entity_id": "clono",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_agar",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PROLIFERATION-DEATH",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 50,
+                  "quote": "Metastasis suppression correlated with a decreased",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_agar"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_breast_clono",
+        "identity_requirements": [
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_agar"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 50,
+                  "quote": "Metastasis suppression correlated with a decreased",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0417",
+            "value": "breast carcinoma"
+          }
+        ],
+        "occurrence_id": "PMID:9192814:rebuild:c_breast_clono",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 960,
+          "quote": "Metastasis suppression correlated with a decreased",
+          "start": 859
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "line",
+            "role": "target"
+          },
+          {
+            "entity_id": "tumour",
+            "role": "readout"
+          }
+        ],
+        "direction": "no_reported_difference",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_xeno",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 16,
+                  "quote": "did not suppress",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_xeno"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_tumour_observation",
+        "occurrence_id": "PMID:9192814:rebuild:c_tumour_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "unspecified",
+        "span": {
+          "end": 858,
+          "quote": "did not suppress",
+          "start": 826
+        }
+      }
+    ],
+    "entities": [
+      {
+        "evidence": {
+          "end": 198,
+          "quote": "KiSS-1",
+          "start": 192
+        },
+        "head_term": "KiSS-1",
+        "id": "factor",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 92,
+          "quote": "metastasis",
+          "start": 82
+        },
+        "head_term": "metastatic lesions",
+        "id": "met",
+        "modifiers": [],
+        "sort": "Phenotype"
+      },
+      {
+        "evidence": {
+          "end": 129,
+          "quote": "MDA-MB-435",
+          "start": 119
+        },
+        "head_term": "MDA-MB-435 cells",
+        "id": "line",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 118,
+          "quote": "human breast carcinoma",
+          "start": 96
+        },
+        "head_term": "human breast carcinoma cells",
+        "id": "breast",
+        "modifiers": [],
+        "sort": "CellPopulation"
+      },
+      {
+        "evidence": {
+          "end": 923,
+          "quote": "clonogenicity",
+          "start": 910
+        },
+        "head_term": "agar clonogenicity",
+        "id": "clono",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 857,
+          "quote": "tumorigenicity",
+          "start": 843
+        },
+        "head_term": "tumorigenicity",
+        "id": "tumour",
+        "modifiers": [],
+        "sort": "Phenotype"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_xeno",
+        "method_span": {
+          "end": 646,
+          "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+          "start": 519
+        },
+        "readout": {
+          "evidence": {
+            "end": 646,
+            "quote": "Parental, vector-only transfectants and KiSS-1 transfectant",
+            "start": 519
+          },
+          "value": "Spontaneous metastasis to lymph nodes and lungs"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 554,
+              "quote": "vector-only transfectants",
+              "start": 529
+            },
+            "id": "ctl:typed:vehicle_or_mock_control"
+          },
+          {
+            "evidence": {
+              "end": 554,
+              "quote": "Parental, vector-only transfectants",
+              "start": 519
+            },
+            "id": "ctl:typed:negative_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 129,
+              "quote": "MDA-MB-435",
+              "start": 119
+            },
+            "value": "MDA-MB-435"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 625,
+              "quote": "injected into the mammary fat pads",
+              "start": 591
+            },
+            "value": "Mammary-fat-pad xenograft"
+          },
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 585,
+              "quote": "KiSS-1 transfectant clones",
+              "start": 559
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 737,
+              "quote": "spontaneous metastasis to regional lymph nodes",
+              "start": 681
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_agar",
+        "method_span": {
+          "end": 960,
+          "quote": "Metastasis suppression correlated with a decreased",
+          "start": 859
+        },
+        "readout": {
+          "evidence": {
+            "end": 960,
+            "quote": "Metastasis suppression correlated with a decreased",
+            "start": 859
+          },
+          "value": "Agar clonogenicity"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 129,
+              "quote": "MDA-MB-435",
+              "start": 119
+            },
+            "value": "MDA-MB-435"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 1075,
+              "quote": "KiSS-1 transfectants",
+              "start": 1055
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 959,
+              "quote": "clonogenicity in soft (0.3%) and hard",
+              "start": 910
+            },
+            "id": "MEAS-PROLIFERATION-DEATH"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "PMID:9192814",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 129,
+          "quote": "MDA-MB-435",
+          "start": 119
+        },
+        "experiment_ids": [
+          "exp_xeno",
+          "exp_agar"
+        ],
+        "id": "tok_mb435",
+        "kind": "cell_line",
+        "text": "MDA-MB-435"
+      }
+    ]
+  },
+  "label": "EXPLORATORY",
+  "paper_id": "PMID:9192814",
+  "provenance": {
+    "designation": "EXPLORATORY source-based reconstruction",
+    "mapper": "agent",
+    "notes": [
+      "Evidence offsets index the saved source packet. Source quotations have at most 25 whitespace-delimited words. Display claims are unquoted paraphrases.",
+      "No later challenge is asserted in the publication record. Tokens name the materials reported at publication; later identity information enters the withdrawal inputs."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 127,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "935812d383c80df9a5bd210dff68d59990f2c9f55443c9ec5b3effc3f09b8142",
+        "start": 0
+      },
+      {
+        "end": 119,
+        "path": "sources/excerpt-004.txt",
+        "sha256": "1d6fcefc1e4d1af80caaf9e149b414af82770415189afc477f243fb78069451a",
+        "start": 0
+      },
+      {
+        "end": 127,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "935812d383c80df9a5bd210dff68d59990f2c9f55443c9ec5b3effc3f09b8142",
+        "start": 0
+      },
+      {
+        "end": 119,
+        "path": "sources/excerpt-004.txt",
+        "sha256": "1d6fcefc1e4d1af80caaf9e149b414af82770415189afc477f243fb78069451a",
+        "start": 0
+      },
+      {
+        "end": 92,
+        "path": "sources/excerpt-005.txt",
+        "sha256": "d7d1a952e5f9ec2f46fd09d996175d4d8548f001a01aeef1aee7f33d284203c9",
+        "start": 0
+      },
+      {
+        "end": 127,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "935812d383c80df9a5bd210dff68d59990f2c9f55443c9ec5b3effc3f09b8142",
+        "start": 0
+      },
+      {
+        "end": 92,
+        "path": "sources/excerpt-006.txt",
+        "sha256": "d7d1a952e5f9ec2f46fd09d996175d4d8548f001a01aeef1aee7f33d284203c9",
+        "start": 0
+      },
+      {
+        "end": 101,
+        "path": "sources/excerpt-007.txt",
+        "sha256": "4aeff493a5fcde77208dfd7c723f76fd52bfb43441d99d14e99074264e830239",
+        "start": 0
+      },
+      {
+        "end": 101,
+        "path": "sources/excerpt-008.txt",
+        "sha256": "4aeff493a5fcde77208dfd7c723f76fd52bfb43441d99d14e99074264e830239",
+        "start": 0
+      },
+      {
+        "end": 101,
+        "path": "sources/excerpt-007.txt",
+        "sha256": "4aeff493a5fcde77208dfd7c723f76fd52bfb43441d99d14e99074264e830239",
+        "start": 0
+      },
+      {
+        "end": 127,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "935812d383c80df9a5bd210dff68d59990f2c9f55443c9ec5b3effc3f09b8142",
+        "start": 0
+      },
+      {
+        "end": 32,
+        "path": "sources/excerpt-009.txt",
+        "sha256": "e28f06da9748ba7aee774c5e03508b4860d62c99950db97ad0dbf4600ed6d990",
+        "start": 0
+      }
+    ],
+    "packet_sources": [
+      {
+        "packet_end": 1578,
+        "packet_start": 0,
+        "path": "lee1997_9192814_abstract.txt",
+        "role": "PRIMARY publication text"
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Lee JH and Welch DR, Cancer Res 57:2384",
+      "pmid": "9192814",
+      "read": "PubMed abstract",
+      "text_file": "lee1997_source_packet.txt"
+    },
+    "written_by": "Codex",
+    "written_on": "2026-11-13"
+  },
+  "schema_version": "4",
+  "source_coverage": {
+    "abstract": true,
+    "full_text": false,
+    "supplement": false
+  },
+  "source_sha256": "f914c935a1cc512952060cccbaea1fbfd0a42e5c5b071ffea73884cbb2d31c62",
+  "state": "validated"
+}

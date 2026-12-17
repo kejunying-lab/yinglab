@@ -1,0 +1,69 @@
+<!doctype html>
+<html data-theme="light" lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>One antibody clone under two papers</title>
+<meta name="description" content="If the PPG5/10 antibody does not detect ER-beta specifically, what falls across two papers that used it? A case from published papers worked on the formalbio bench, from agent-written reconstructions of the papers.">
+<!-- build:site-meta --><link rel="icon" href="data:,"><meta property="og:site_name" content="Formalizing biology"><meta property="og:title" content="One antibody clone under two papers"><meta property="og:type" content="website"><meta property="og:description" content="If the PPG5/10 antibody does not detect ER-beta specifically, what falls across two papers that used it? A case from published papers worked on the formalbio bench, from agent-written reconstructions of the papers."><!-- /build:site-meta -->
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/bench-page.css">
+<link rel="stylesheet" href="../assets/jobs.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<!-- build:site-head --><header class="site-head"><a class="wordmark" href="../index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="../check.html">Check a claim</a></li><li><a href="../trace.html">Trace a reagent</a></li><li><a href="../agents.html">Agents</a></li><li><a href="../whole.html">Whole papers</a></li><li><a href="../how.html">How it decides</a></li><li><a href="../library.html">Library</a></li><li><a href="../cases/index.html" aria-current="true">Cases</a></li></ul></nav></header><!-- /build:site-head -->
+<main id="main" tabindex="-1" class="case-page">
+  <div class="page-head">
+    <h1><!-- build:case:er-beta:title -->One antibody clone under two papers<!-- /build:case:er-beta:title --></h1>
+    <p class="standfirst"><!-- build:case:er-beta:standfirst -->If the PPG5/10 antibody does not detect ER-beta specifically, what falls across two papers that used it? Andersson et al. 2017 found that PPG5/10 stained ER-beta-negative control cells in immunohistochemistry. Clone 14C8 passed that first step but stained tissues without ER-beta transcript and bound POU2F1 in preference to ER-beta, and of the thirteen antibodies tested only PPZ0506 was specific.<!-- /build:case:er-beta:standfirst --></p>
+    <p class="recon"><!-- build:case:er-beta:reconstruction -->The records on this page are agent-written reconstructions of published claims, labelled EXPLORATORY; no output here is a result of the cited studies.<!-- /build:case:er-beta:reconstruction --></p>
+    <!-- build:case:er-beta:atlas-link --><p class="atlas-link"><a href="../index.html#sel=i:er-beta" data-atlas-sel="i:er-beta">See this case in the dependency map</a>, the network of every case this site serves.</p><!-- /build:case:er-beta:atlas-link -->
+  </div>
+
+  <section class="bench-sec" id="bench" data-bench="er-beta" data-place="case" aria-labelledby="bench-h">
+    <h2 id="bench-h" class="sr-only">Bench of this case</h2>
+    <details class="provenance" open><summary>Where these records come from</summary><p><!-- build:case:er-beta:provenance -->Agent-written reconstructions of Novelli et al. 2008 and Reese et al. 2014, formalized from the full texts. The antibody identifiers are local identifiers in the namespace <code>antibody_<wbr>clone</code>, written by the agent from the clone names, because the papers name each clone and its vendor and give no RRID or catalogue number; their rows are marked <code>agent_<wbr>asserted</code>. Both records add <code>reported_<wbr>output_<wbr>conditions</code>, a field of the current record format that format 4 lacks; Reese&#x27;s imaging-validation condition and both papers&#x27; log-rank endpoint condition are discharged through it. Every count is a formalbio output on these records.<!-- /build:case:er-beta:provenance --></p></details>
+    <!-- build:bench:er-beta --><div class="bench" data-case="er-beta" data-state="p=library&amp;r=asis&amp;on="><div class="table-scroll"><table class="board-table stack"><caption>Terms of the board</caption><thead><tr><th scope="col">Paper</th><th scope="col">Reagent</th><th scope="col">Experiment</th><th scope="col">Candidate rules</th><th scope="col">Conclusion</th><th scope="col">Term</th></tr></thead><tbody><tr><td>Novelli et al. 2008</td><td>PPG5/10, 14C8</td><td>Novelli immunostaining</td><td><code>MEAS-IMMUNOSTAINING</code></td><td>ER-beta is present in the tumour tissue</td><td>holds</td></tr><tr><td>Reese et al. 2014</td><td>PPG5/10</td><td>Reese immunostaining</td><td><code>MEAS-IMMUNOSTAINING</code></td><td>ER-beta is present in the tumour tissue</td><td>holds</td></tr><tr><td>Novelli et al. 2008</td><td></td><td></td><td></td><td>ER-beta status relates to disease-free survival</td><td>no support: unassessed representation, so no term</td></tr><tr><td>Reese et al. 2014</td><td></td><td></td><td></td><td>ER-beta status relates to outcome under tamoxifen</td><td>no support: unassessed representation, so no term</td></tr></tbody></table></div></div><!-- /build:bench:er-beta -->
+    <div id="limits" class="limits" data-role="limits">
+      <h3>Limits in this case</h3>
+      <p><!-- build:case:er-beta:limits -->Nothing in the output says that PPG5/10 fails to detect ER-beta specifically. The presence claims of both papers are supported under open assumptions, because standing assumptions stay open, the survival claims are unassessed, and the 2017 finding enters only because a person or an agent writes it into a withdrawal. The two presence claims form one proposition because the two records use the same words for the protein, the readout entity and the experiment readout, and neither states a context; no rows tie the entities to database identifiers, so different wording would have split them. Of the <span data-src="nv1_controls">22</span> open control assumptions of Novelli&#x27;s presence claim, <span data-src="nv1_unreportable">22</span> lie outside the control keys of record format 4, so their appearance in the certificate says nothing about what the paper reported. Without the added field, a record in format 4 could not report the conditions these records discharge through <code>reported_<wbr>output_<wbr>conditions</code>, and they would stay open as Novelli&#x27;s imaging-validation condition does. No withdrawal reaches the survival conclusions, because the library leaves them unassessed and they have no term.<!-- /build:case:er-beta:limits --></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="sources-h">
+    <h2 id="sources-h">Sources</h2>
+    <!-- build:case:er-beta:sources --><ol class="sources"><li><span class="source-role">Original paper.</span> Novelli F et al., Breast Cancer Res 10, R74 (2008), <a href="https://doi.org/10.1186/bcr2139">doi 10.1186/bcr2139</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/18771580/">PMID 18771580</a>.</li><li><span class="source-role">Original paper.</span> Reese JM et al., BMC Cancer 14, 749 (2014), <a href="https://doi.org/10.1186/1471-2407-14-749">doi 10.1186/1471-2407-14-749</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/25288324/">PMID 25288324</a>.</li><li><span class="source-role">Correction.</span> Andersson S et al., Nat Commun 8, 15840 (2017), <a href="https://doi.org/10.1038/ncomms15840">doi 10.1038/ncomms15840</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/28643774/">PMID 28643774</a>.</li></ol><!-- /build:case:er-beta:sources -->
+  </section>
+
+  <section id="run" aria-labelledby="run-h">
+    <h2 id="run-h">Run it yourself</h2>
+    <p>The folder <code>cases/er-beta/</code> of this site holds the records as served, the reagent rows, a <code>commands.sh</code> that rebuilds every graph of the bench and compares the digest of every state with the site, and the outputs the page names. Install the package build of this site in a fresh environment, after checking its sha256 on the <a href="../install.html">Install page</a>, and run <code>bash commands.sh</code> in a copy of the folder. The commands block above gives the same state as a command line, as Python and as a call of the <code>withdraw</code> tool, which agents call.</p>
+    <!-- build:files:er-beta --><ul class="file-list"><li><a href="er-beta/README.txt"><code>README.txt</code></a> <span class="file-sha">sha256 <code class="sha" title="8f4ee71e1337710e9e2607d79c10a59a406973708d9ff9cf28c1f72372b6c447">8f4ee71e1337</code></span></li><li><a href="er-beta/commands.sh"><code>commands.sh</code></a> <span class="file-sha">sha256 <code class="sha" title="2032fdb78413ddf5f6952b27dcc3b5ba6dd0445a80d0616e161d094d6b5ba7fd">2032fdb78413</code></span></li><li><a href="er-beta/record_novelli2008.json"><code>record_novelli2008.json</code></a> <span class="file-sha">sha256 <code class="sha" title="b367702c63b1046ba0b295fc3bbe1c1346aed9fde483b1488e93a296907c6125">b367702c63b1</code></span></li><li><a href="er-beta/record_reese2014.json"><code>record_reese2014.json</code></a> <span class="file-sha">sha256 <code class="sha" title="d3af1e0a16bfb7d26bd337489fa309a46185c79fa68750625ad5e35c304ae161">d3af1e0a16bf</code></span></li><li><a href="er-beta/tokens_agent_asserted.json"><code>tokens_agent_asserted.json</code></a> <span class="file-sha">sha256 <code class="sha" title="c73d76b1c57fc71b36690cb0396bcf209b6bb8c4ee9f07855282c6af4adf81ca">c73d76b1c57f</code></span></li><li><code>outputs/</code> holds the judge outputs of every record, the graph of the formalized records and the withdrawals the page names, and <a href="er-beta/outputs/states.sha256"><code>states.sha256</code></a> lists the digest of every state of the bench. Served graph and withdrawal files omit the graph semantics text, the definition of support without an intervention and per-field reach; commands.sh rebuilds the full outputs.</li></ul><!-- /build:files:er-beta -->
+  </section>
+
+  <section aria-labelledby="ask-h">
+    <h2 id="ask-h">Ask your agent</h2>
+    <blockquote class="prompt" id="prompt"><p><!-- build:case:er-beta:ask_agent -->Using the formalbio tools, build one support graph from the two records and the reagent rows in <code>cases/<wbr>er-beta/<wbr></code>, withdraw <code>antibody_<wbr>clone:PPG5-10</code>, then <code>antibody_<wbr>clone:14C8</code>, then the condition <code>MEAS-IMMUNOSTAINING/<wbr>issue/<wbr>antibody_<wbr>validated_<wbr>for_<wbr>imaging</code>, and report which conclusions and which propositions keep support. Say that the records and the antibody identifiers were written by an agent.<!-- /build:case:er-beta:ask_agent --></p></blockquote>
+    <div class="btn-row"><button type="button" class="quiet" data-copy="prompt">Copy the prompt</button></div>
+  </section>
+</main>
+<footer class="site-foot"><!-- build:footer --><p>formalbio 0.1.0.dev0, EXPLORATORY; practice examples SIMULATED. Rule library of 25 November 2026. Data version 2026.10.29-1, manifest sha256 <code class="sha" title="e6c995e718785862f26e8532deb656c63afb2613a6bd526b909b00913892a7a1">e6c995e71878</code>, package build sha256 <code class="sha" title="8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95">8df792feca4c</code>.</p><p>Case records are agent-written reconstructions of published claims. Cellosaurus entries are from release 57.0 under CC BY 4.0 (Bairoch 2018, PMID 29805321).</p><p>Vendored scripts d3 7.9.0 (ISC) and scrollama 3.2.0 (MIT). Their licences and sha256 are in the <a href="../third_party/NOTICE.txt">third-party notice</a>. The Lean statements behind the checks are on the <a href="../kernel.html">Kernel theorems</a> page, and the ontology terms mapped to each rule on <a href="../databases.html">Rules mapped to database identifiers</a>.</p><p>Licence to be decided. Not for redistribution.</p><!-- /build:footer --></footer>
+</div>
+<script src="../data/meta.js"></script>
+<script src="../data/links.js"></script>
+<script src="../data/cases/er-beta.js"></script>
+<script src="../data/cases/er-beta.certificates.js"></script>
+<script src="../data/cases/er-beta.cli.js"></script>
+<script src="../data/cases/er-beta.minsets.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../data/words.js"></script>
+<script src="../assets/js/words.js"></script>
+<script src="../assets/js/runtime.js"></script>
+<script src="../assets/js/board.js"></script>
+<script src="../assets/js/bench.js"></script>
+<script src="../assets/js/page.js"></script>
+</body>
+</html>

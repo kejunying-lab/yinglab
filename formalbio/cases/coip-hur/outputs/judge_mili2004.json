@@ -1,0 +1,794 @@
+{
+  "judgements": [
+    {
+      "candidates": [
+        {
+          "asserted_defeaters": [
+            "MEAS-COIP-PULLDOWN/defeater/0"
+          ],
+          "contract": "MEAS-COIP-PULLDOWN",
+          "missing_conditions": [
+            "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+            "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+            "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+            "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+            "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+            "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+            "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+            "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+            "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+            "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+            "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting"
+          ],
+          "missing_controls": [
+            "MEAS-COIP-PULLDOWN/topic/biological_replication",
+            "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+            "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+            "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+            "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+            "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+            "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+            "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+            "MEAS-COIP-PULLDOWN/topic/specificity_control",
+            "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+            "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+          ],
+          "open_assumptions_by_kind": {
+            "auxiliary": [
+              "MEAS-COIP-PULLDOWN/assumption/0",
+              "MEAS-COIP-PULLDOWN/assumption/1",
+              "MEAS-COIP-PULLDOWN/assumption/2"
+            ],
+            "control": [
+              "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+              "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+              "MEAS-COIP-PULLDOWN/topic/biological_replication",
+              "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+              "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+              "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+              "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+              "MEAS-COIP-PULLDOWN/topic/specificity_control",
+              "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+            ]
+          },
+          "open_counts": {
+            "auxiliary": 3,
+            "control_names": 28,
+            "control_requirements": 22,
+            "identification": 0
+          }
+        }
+      ],
+      "ceiling": 4,
+      "checklist": {
+        "asserted_output_defeaters": [
+          "MEAS-COIP-PULLDOWN/defeater/0"
+        ],
+        "ceiling": 4,
+        "control_completeness": false,
+        "coverage_like": true,
+        "exceeds_ceiling": false,
+        "explicit_license_status": "blocked",
+        "explicit_license_within_ceiling": false,
+        "explicit_relation_license": true,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "measurement": 4
+        },
+        "licensing_candidates": [
+          {
+            "absence_variables": [
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/cross_reactivity",
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/fixation_or_detection_artifact",
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/measurement_validity",
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/mechanistic_interpretation",
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/overexpression_artifact",
+              "absent:MEAS-COIP-PULLDOWN/defeater-topic/tag_artifact",
+              "absent:MEAS-COIP-PULLDOWN/defeater/0",
+              "absent:MEAS-COIP-PULLDOWN/defeater/1",
+              "absent:MEAS-COIP-PULLDOWN/defeater/2",
+              "absent:MEAS-COIP-PULLDOWN/defeater/3",
+              "absent:MEAS-COIP-PULLDOWN/defeater/4"
+            ],
+            "asserted_defeaters": [
+              "MEAS-COIP-PULLDOWN/defeater/0"
+            ],
+            "condition_ids": [
+              "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+              "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+              "MEAS-COIP-PULLDOWN/topic/biological_replication",
+              "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+              "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+              "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+              "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+              "MEAS-COIP-PULLDOWN/topic/specificity_control",
+              "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+            ],
+            "contract": "MEAS-COIP-PULLDOWN",
+            "defeater_names": [
+              "MEAS-COIP-PULLDOWN/defeater-topic/cross_reactivity",
+              "MEAS-COIP-PULLDOWN/defeater-topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/defeater-topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/defeater-topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/defeater-topic/overexpression_artifact",
+              "MEAS-COIP-PULLDOWN/defeater-topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/defeater/0",
+              "MEAS-COIP-PULLDOWN/defeater/1",
+              "MEAS-COIP-PULLDOWN/defeater/2",
+              "MEAS-COIP-PULLDOWN/defeater/3",
+              "MEAS-COIP-PULLDOWN/defeater/4"
+            ],
+            "identification_gap": false,
+            "missing_conditions": [
+              "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+              "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting"
+            ],
+            "missing_controls": [
+              "MEAS-COIP-PULLDOWN/topic/biological_replication",
+              "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+              "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+              "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+              "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+              "MEAS-COIP-PULLDOWN/topic/specificity_control",
+              "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+            ],
+            "open_assumptions": [
+              {
+                "id": "MEAS-COIP-PULLDOWN/assumption/0",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/assumption/1",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/assumption/2",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control",
+                "kind": "control"
+              }
+            ],
+            "open_names": [
+              "MEAS-COIP-PULLDOWN/assumption/0",
+              "MEAS-COIP-PULLDOWN/assumption/1",
+              "MEAS-COIP-PULLDOWN/assumption/2",
+              "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+              "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+              "MEAS-COIP-PULLDOWN/topic/biological_replication",
+              "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+              "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+              "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+              "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+              "MEAS-COIP-PULLDOWN/topic/specificity_control",
+              "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+            ],
+            "own_requirements": {
+              "absence_variables": [
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/cross_reactivity",
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/fixation_or_detection_artifact",
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/measurement_validity",
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/mechanistic_interpretation",
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/overexpression_artifact",
+                "absent:MEAS-COIP-PULLDOWN/defeater-topic/tag_artifact",
+                "absent:MEAS-COIP-PULLDOWN/defeater/0",
+                "absent:MEAS-COIP-PULLDOWN/defeater/1",
+                "absent:MEAS-COIP-PULLDOWN/defeater/2",
+                "absent:MEAS-COIP-PULLDOWN/defeater/3",
+                "absent:MEAS-COIP-PULLDOWN/defeater/4"
+              ],
+              "asserted_defeaters": [
+                "MEAS-COIP-PULLDOWN/defeater/0"
+              ],
+              "condition_ids": [
+                "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+                "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+              ],
+              "contract": "MEAS-COIP-PULLDOWN",
+              "defeater_names": [
+                "MEAS-COIP-PULLDOWN/defeater-topic/cross_reactivity",
+                "MEAS-COIP-PULLDOWN/defeater-topic/fixation_or_detection_artifact",
+                "MEAS-COIP-PULLDOWN/defeater-topic/measurement_validity",
+                "MEAS-COIP-PULLDOWN/defeater-topic/mechanistic_interpretation",
+                "MEAS-COIP-PULLDOWN/defeater-topic/overexpression_artifact",
+                "MEAS-COIP-PULLDOWN/defeater-topic/tag_artifact",
+                "MEAS-COIP-PULLDOWN/defeater/0",
+                "MEAS-COIP-PULLDOWN/defeater/1",
+                "MEAS-COIP-PULLDOWN/defeater/2",
+                "MEAS-COIP-PULLDOWN/defeater/3",
+                "MEAS-COIP-PULLDOWN/defeater/4"
+              ],
+              "identification_gap": false,
+              "missing_conditions": [
+                "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting"
+              ],
+              "missing_controls": [
+                "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+              ],
+              "open_assumptions": [
+                {
+                  "id": "MEAS-COIP-PULLDOWN/assumption/0",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/assumption/1",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/assumption/2",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control",
+                  "kind": "control"
+                }
+              ],
+              "open_names": [
+                "MEAS-COIP-PULLDOWN/assumption/0",
+                "MEAS-COIP-PULLDOWN/assumption/1",
+                "MEAS-COIP-PULLDOWN/assumption/2",
+                "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+                "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+              ],
+              "required_names": [
+                "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+                "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+                "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+                "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+                "MEAS-COIP-PULLDOWN/topic/biological_replication",
+                "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+                "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+                "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+                "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+                "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+                "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+                "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+                "MEAS-COIP-PULLDOWN/topic/specificity_control",
+                "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+                "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+              ],
+              "standing_assumptions": [
+                "MEAS-COIP-PULLDOWN/assumption/0",
+                "MEAS-COIP-PULLDOWN/assumption/1",
+                "MEAS-COIP-PULLDOWN/assumption/2"
+              ]
+            },
+            "readout_inheritance": [],
+            "required_names": [
+              "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+              "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+              "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+              "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+              "MEAS-COIP-PULLDOWN/topic/biological_replication",
+              "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+              "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+              "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+              "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+              "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+              "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+              "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+              "MEAS-COIP-PULLDOWN/topic/specificity_control",
+              "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+              "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+            ],
+            "standing_assumptions": [
+              "MEAS-COIP-PULLDOWN/assumption/0",
+              "MEAS-COIP-PULLDOWN/assumption/1",
+              "MEAS-COIP-PULLDOWN/assumption/2"
+            ]
+          }
+        ],
+        "missing_controls": [
+          "MEAS-COIP-PULLDOWN/topic/biological_replication",
+          "MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+          "MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+          "MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+          "MEAS-COIP-PULLDOWN/topic/measurement_validity",
+          "MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+          "MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+          "MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+          "MEAS-COIP-PULLDOWN/topic/specificity_control",
+          "MEAS-COIP-PULLDOWN/topic/tag_artifact",
+          "MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+        ],
+        "missing_measurement_rule": false,
+        "missing_output_conditions": [
+          "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+          "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting"
+        ],
+        "no_family_license": false,
+        "output_required_conditions": [
+          "MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+          "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+          "MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "MEAS-COIP-PULLDOWN/schema/REPORTING:reporting"
+        ],
+        "overclaim_like": false,
+        "readout_measurement_rule_sets": [
+          "MEAS-COIP-PULLDOWN"
+        ],
+        "signature_valid": true,
+        "stated_rank": 4
+      },
+      "claim_id": "AGENT-RECON:mili2004_c1",
+      "exceeds_ceiling": false,
+      "experiment_id": "exp_cellmix",
+      "local_claim_id": "mili2004_c1",
+      "relation_id": "associates_in_assay",
+      "representation_diagnostics": [
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 4,
+      "status": "blocked"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:mili2004",
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102
+  },
+  "schema": "formalbio-judge-1",
+  "scope": "Local signature and rule-set checks; complete declared support uses the graph interface.",
+  "spec": "support",
+  "summary": {
+    "claim_experiment_pairs": 1,
+    "claim_status_rule": "best status over the claim's supporting experiments, in the order licensed > conditional > blocked > unlicensed",
+    "claims": 1,
+    "claims_by_best_status": {
+      "blocked": 1
+    },
+    "pairs_by_status": {
+      "blocked": 1
+    }
+  }
+}

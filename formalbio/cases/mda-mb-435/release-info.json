@@ -1,0 +1,47 @@
+{
+  "accessions": [
+    "CVCL_0417",
+    "CVCL_0062",
+    "CVCL_6813",
+    "CVCL_1403",
+    "CVCL_0196"
+  ],
+  "attribution": "Cellosaurus, CC BY 4.0 (Bairoch 2018, PMID 29805321, doi 10.7171/jbt.18-2902-002).",
+  "cell_lines_in_release": "169026",
+  "excerpt": {
+    "bytes": 8642,
+    "file": "cellosaurus_excerpt_57.0.txt.gz",
+    "form": "one Cellosaurus flat-file entry per accession, from its ID line to its // line",
+    "sha256": "d5aa337a20b320601269b9aa76ba1247294acb5fd2fd8f235206875458918ed8"
+  },
+  "fetched_by": "tools/fetch_cellosaurus_excerpt.py",
+  "label": "EXPLORATORY",
+  "licence": "CC BY 4.0",
+  "read": "2026-10-27",
+  "release": "57.0",
+  "requests": [
+    "https://api.cellosaurus.org/release-info?format=json",
+    "https://api.cellosaurus.org/cell-line/CVCL_0417?format=txt",
+    "https://api.cellosaurus.org/cell-line/CVCL_0062?format=txt",
+    "https://api.cellosaurus.org/cell-line/CVCL_6813?format=txt",
+    "https://api.cellosaurus.org/cell-line/CVCL_1403?format=txt",
+    "https://api.cellosaurus.org/cell-line/CVCL_0196?format=txt"
+  ],
+  "same_pass": {
+    "accessions": [
+      "CVCL_0419",
+      "CVCL_0062",
+      "CVCL_1092",
+      "CVCL_0417",
+      "CVCL_6813",
+      "CVCL_1403",
+      "CVCL_0196"
+    ],
+    "cases": [
+      "melk",
+      "mda-mb-435"
+    ]
+  },
+  "source": "https://api.cellosaurus.org",
+  "updated": "2026-10-22"
+}

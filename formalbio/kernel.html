@@ -1,0 +1,42 @@
+<!doctype html>
+<html data-theme="light" lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Kernel theorems</title>
+<meta name="description" content="The Lean theorems about the formalbio kernel, with their statements as written in the source.">
+<!-- build:site-meta --><link rel="icon" href="data:,"><meta property="og:site_name" content="Formalizing biology"><meta property="og:title" content="Kernel theorems"><meta property="og:type" content="website"><meta property="og:description" content="The Lean theorems about the formalbio kernel, with their statements as written in the source."><!-- /build:site-meta -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/kernel-page.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<!-- build:site-head --><header class="site-head"><a class="wordmark" href="index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="check.html">Check a claim</a></li><li><a href="trace.html">Trace a reagent</a></li><li><a href="agents.html">Agents</a></li><li><a href="whole.html">Whole papers</a></li><li><a href="how.html">How it decides</a></li><li><a href="library.html">Library</a></li><li><a href="cases/index.html">Cases</a></li></ul></nav></header><!-- /build:site-head -->
+<main id="main" tabindex="-1">
+  <div class="page-head">
+    <h1>Kernel theorems</h1>
+    <p>The checker is implemented twice, in Python and in Lean. The <!-- build:count-theorems --><span data-n="theorems">6</span><!-- /build:count-theorems --> theorems below are statements about the functions of the Lean checker in <code>Support.lean</code>: how it compiles a dependency declaration into derivations, how a withdrawal changes them and when a derivation admits an outcome measurement. Lean confirms that each depends only on the axioms <code>propext</code> and <code>Quot.sound</code>. The theorems concern the checker, not the biological content of the rules.</p>
+    <p>The file shows the first 12 characters of its sha256; the full values are in <a href="data/kernel.json"><code>data/kernel.json</code></a>.</p>
+  </div>
+  <!-- build:kernel-groups --><section class="kgroup" id="k-implementation"><h2>Lean implementation of the checker</h2><ul class="kfiles"><li><code>Support.lean</code> sha256 <code class="sha" title="c92594f8814fa99979dd3c64dc9ebf77bd3469068dc62a209b5d23246214f140">c92594f8814f</code></li></ul><ol class="thm-list"><li class="thm" id="Support.compile_correct"><h3 class="thm-name"><code>Support.compile_correct</code></h3><p class="thm-note">A dependency declaration combines requirements that must all hold with alternatives of which one must hold. The list of derivations the checker compiles from it has one whose elements all hold exactly when the declaration holds.</p><pre class="lean"><code>theorem compile_correct (resolve : α → List β) (live : β → Bool) (e : Expr α) :
+    ((compile resolve e).any (·.all live)) = declared (fun x =&gt; (resolve x).any live) e</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 23</p></li><li class="thm" id="Support.withdrawal_monotone"><h3 class="thm-name"><code>Support.withdrawal_monotone</code></h3><p class="thm-note">Failing more elements never restores a derivation: a derivation that survives a larger set of failures also survives any smaller one.</p><pre class="lean"><code>theorem withdrawal_monotone (old new : α → Bool)
+    (h : ∀ a, old a = true → new a = true) (active : Bool) (atoms : List α) :
+    survives active atoms new = true → survives active atoms old = true</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 43</p></li><li class="thm" id="Support.conclusion_withdrawal_monotone"><h3 class="thm-name"><code>Support.conclusion_withdrawal_monotone</code></h3><p class="thm-note">The same holds for a conclusion: if it keeps a surviving derivation under a larger set of failures, it keeps one under any smaller set.</p><pre class="lean"><code>theorem conclusion_withdrawal_monotone (old new : α → Bool)
+    (h : ∀ a, old a = true → new a = true) (ts : List β)
+    (active : β → Bool) (inputs : β → List α) :
+    supported ts active inputs new = true → supported ts active inputs old = true</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 56</p></li><li class="thm" id="Support.scoped_withdrawal_preserves"><h3 class="thm-name"><code>Support.scoped_withdrawal_preserves</code></h3><p class="thm-note">Failing elements that a derivation does not use leaves that derivation unchanged.</p><pre class="lean"><code>theorem scoped_withdrawal_preserves (old added : α → Bool) (active : Bool) (atoms : List α)
+    (h : ∀ a ∈ atoms, added a = false) :
+    survives active atoms (fun a =&gt; old a || added a) = survives active atoms old</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 69</p></li><li class="thm" id="Support.missing_exactly"><h3 class="thm-name"><code>Support.missing_exactly</code></h3><p class="thm-note">An outcome measurement is missing exactly when the rule requires one and none of the declared measurement roles is admissible.</p><pre class="lean"><code>theorem missing_exactly (r : Bool) (roles : List α) (p : α → Bool) :
+    missingOutcome r roles p = true ↔ r = true ∧ ∀ x ∈ roles, p x = false</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 81</p></li><li class="thm" id="Support.admitted_iff"><h3 class="thm-name"><code>Support.admitted_iff</code></h3><p class="thm-note">A candidate derivation is admitted exactly when it is among the candidates and either the rule requires no outcome measurement or a declared measurement role is admissible.</p><pre class="lean"><code>theorem admitted_iff (r : Bool) (roles : List α) (p : α → Bool) (xs : List β) (x : β) :
+    x ∈ admitCandidates r roles p xs ↔ x ∈ xs ∧ (r = false ∨ ∃ m ∈ roles, p m = true)</code></pre><p class="thm-axioms">Axioms <code>Quot.sound, propext</code></p><p class="thm-src">line 88</p></li></ol></section><!-- /build:kernel-groups -->
+  <!-- build:lean-parity --><p class="kernel-parity-note">When the site is built, the Lean and Python implementations of the checker run on every record the site serves, under every withdrawal its pages offer, and the build compares their output for each conclusion in each state.</p><dl class="kernel-parity"><dt>Lean and Python comparison</dt><dd>12,913 conclusion–state pairs</dd><dd>0 differences</dd></dl><!-- /build:lean-parity -->
+</main>
+<footer class="site-foot"><!-- build:footer --><p>formalbio 0.1.0.dev0, EXPLORATORY; practice examples SIMULATED. Rule library of 25 November 2026. Data version 2026.10.29-1, manifest sha256 <code class="sha" title="e6c995e718785862f26e8532deb656c63afb2613a6bd526b909b00913892a7a1">e6c995e71878</code>, package build sha256 <code class="sha" title="8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95">8df792feca4c</code>.</p><p>Case records are agent-written reconstructions of published claims. Cellosaurus entries are from release 57.0 under CC BY 4.0 (Bairoch 2018, PMID 29805321).</p><p>Vendored scripts d3 7.9.0 (ISC) and scrollama 3.2.0 (MIT). Their licences and sha256 are in the <a href="third_party/NOTICE.txt">third-party notice</a>. The Lean statements behind the checks are on the <a href="kernel.html">Kernel theorems</a> page, and the ontology terms mapped to each rule on <a href="databases.html">Rules mapped to database identifiers</a>.</p><p>Licence to be decided. Not for redistribution.</p><!-- /build:footer --></footer>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="data/words.js"></script>
+<script src="assets/js/words.js"></script>
+</body>
+</html>

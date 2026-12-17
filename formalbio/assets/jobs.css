@@ -1,0 +1,138 @@
+/* The Trace page, the Agents page and the case-page additions of the third site (WP5). Colours, strokes and
+   durations are the tokens of site.css; the network marks are styled by atlas.css, which every page with a network
+   links before this file. This file adds no colour and no new size, gap or radius outside the recorded scales. */
+
+/* ---------------------------------------------------------------- shared */
+
+.job-page .key { font-size: 18px; line-height: 28px; max-width: 68ch; }
+.job-page .tr-sec .recon, .job-page .ag-sec .recon { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.tr-sec { border-top: 2px solid var(--ink); padding-top: 24px; }
+.tr-sec .bench-sec { border-top: 0; padding-top: 0; }
+.tr-index ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px;
+  font-size: 14px; line-height: 20px; }
+.tr-index a { display: inline-flex; align-items: center; min-height: 44px; }
+.tr-links, .atlas-link { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.case-page .atlas-link { margin: 0; }
+
+/* The line under a bench that names the presses taking all support from the selected conclusion (board.js). */
+.b-falls { font-size: 14px; line-height: 20px; color: var(--ink-2); max-width: 68ch; margin: 0; }
+
+/* A network instance on a working page: a band of two reserved sentences, the canvas and its controls. The
+   canvas takes the area and runs to the window's right edge from 1024 px; the controls sit in the column. */
+.j-stage { display: grid; grid-template-columns: 22rem minmax(0, 1fr); column-gap: 24px; row-gap: 12px;
+  align-items: start; }
+.j-band { display: flex; flex-direction: column; gap: 4px; }
+.j-band .r { font-size: 16px; line-height: 24px; min-height: calc(4 * 24px); margin: 0; }
+.j-band .l { font-size: 14px; line-height: 20px; min-height: calc(3 * 20px); color: var(--ink-2); margin: 0; }
+.j-canvas { position: relative; min-width: 0; height: 560px;
+  margin-right: calc(-1 * ((100vw - min(72rem, 100vw)) / 2 + 16px)); }
+.j-canvas > svg.net { height: 100%; }
+.j-zoom { position: absolute; right: 16px; bottom: 12px; display: flex; gap: 8px; }
+.j-zoom button { min-width: 44px; min-height: 44px; padding: 0 12px; background: var(--ground); }
+
+/* ---------------------------------------------------------------- Trace page */
+
+.tr-stage { grid-template-areas: "ctl band" "ctl canvas" "sel canvas"; grid-template-rows: auto auto 1fr; }
+.tr-stage .j-band .r { min-height: calc(3 * 24px); }
+.tr-stage .j-band .l { min-height: calc(2 * 20px); }
+.tr-stage .tr-band { grid-area: band; }
+.tr-stage .tr-canvas { grid-area: canvas; }
+.tr-stage .tr-controls { grid-area: ctl; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.tr-stage .tr-sel { grid-area: sel; font-size: 14px; line-height: 20px; margin: 0; }
+.tr-legend { font-size: 14px; line-height: 20px; color: var(--ink-2); margin: 0; }
+.tr-fails { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.tr-fails button { text-align: left; min-height: 44px; }
+.tr-sel-k { color: var(--ink-3); margin-right: 4px; }
+.tr-sel button { margin-left: 8px; }
+.tr-reach .caption { max-width: 68ch; }
+.reach-table th[scope="row"] { font-weight: 400; text-align: left; }
+.reach-table td { font-variant-numeric: tabular-nums; }
+.tr-limits p { max-width: 68ch; }
+
+/* ---------------------------------------------------------------- Agents page */
+
+.ag-line { font-size: 14px; line-height: 20px; color: var(--ink-2); max-width: 68ch; }
+.agents-page code.sha-full { overflow-wrap: anywhere; }
+/* The top of the Agents page: the text column holds the H1, the standfirst and the calls; the stage beside it holds
+   the atlas on the case's island, the rail of the calls and their controls, and stays in view while the calls
+   scroll. It starts level with the H1, so the network is on the first screen. */
+.ag-top { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); column-gap: 24px; row-gap: 48px;
+  align-items: start; }
+.ag-top > .ag-head { grid-column: 1; grid-row: 1; }
+.ag-top > .ag-calls { grid-column: 1; grid-row: 2; }
+.ag-top > .ag-stage { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 16px; display: flex;
+  flex-direction: column; gap: 12px; min-width: 0; background: var(--ground);
+  margin-right: calc(-1 * ((100vw - min(72rem, 100vw)) / 2 + 16px)); padding-right: 16px; }
+.ag-stage .j-canvas { height: 460px; margin-right: 0; }
+.ag-stage .j-band .r { min-height: calc(2 * 24px); }
+.ag-stage .j-band .l { min-height: calc(2 * 20px); }
+.ag-calls .call-list { gap: 12px; }
+.ag-calls .call-sum code, .ag-stage .j-band code { font-size: 14px; }
+.ag-after { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.ag-after:empty { display: none; }
+
+/* The rail of the calls: one station per call in call order, named by its tool. */
+.ag-rail { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  column-gap: 4px; font-size: 12px; line-height: 18px; position: relative; }
+.ag-rail::before { content: ""; position: absolute; left: 4px; right: 4px; top: 4px; border-top: 2px solid var(--ink-2); }
+.ag-rail li { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; color: var(--ink-3); }
+.ag-rail .stop { width: 8px; height: 8px; border-radius: 4px; border: 1.5px solid var(--ink-3); background: var(--ground);
+  position: relative; transition: background-color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.ag-rail .nm { font-family: var(--mono); font-size: 12px; font-variant-ligatures: none; overflow-wrap: anywhere; }
+.ag-rail .st { color: var(--ink-3); }
+.ag-rail li.is-done { color: var(--ink-2); }
+.ag-rail li.is-done .stop { background: var(--ink-2); border-color: var(--ink-2); }
+.ag-rail li.is-current { color: var(--ink); }
+.ag-rail li.is-current .nm { font-weight: 700; }
+.ag-rail li.is-current .stop { background: var(--ink); border-color: var(--ink); }
+
+/* Stages of the calls on the network: before resolve_tokens the cell lines, before build_graph the terms and
+   their wires, and before a record's judge_record its status rings are not yet results. */
+.net.cl-notokens .nd.tok, .net.cl-notokens .w.rx { opacity: 0; }
+.net.cl-noterms .nd.term, .net.cl-noterms .w.xt, .net.cl-noterms .w.qn { opacity: 0; }
+.net .nd.con-n.cl-unjudged .ring { stroke: none; }
+
+/* The tool-labelled station map under the calls lights the stop of the current call. */
+.ag-map [data-tool].is-current { font-weight: 700; }
+
+.tool-table td:last-child, .tool-table td:nth-child(3) { overflow-wrap: anywhere; }
+.tool-table .tool-title { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.tool-table .tool-station { white-space: nowrap; }
+.skill-rules { margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 8px; }
+.prompts { display: flex; flex-direction: column; gap: 24px; }
+.prompt-item { display: flex; flex-direction: column; gap: 8px; }
+.prompt-for { font-weight: 700; margin: 0; }
+.routes { margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 12px; }
+.files-list { margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 8px; }
+
+/* ---------------------------------------------------------------- narrower windows */
+
+@media (max-width: 1023px) {
+  .j-stage { grid-template-columns: minmax(0, 1fr); }
+  /* The presses come first, so the result line under them is in view after a press. */
+  .tr-stage { grid-template-areas: "ctl" "band" "canvas" "sel"; grid-template-rows: none; }
+  .tr-stage .j-band .r { min-height: calc(5 * 24px); }
+  .tr-stage .j-band .l { min-height: calc(3 * 20px); }
+  .j-canvas { height: min(70svh, 520px); margin-right: -16px; margin-left: -16px; }
+  .tr-fails { flex-direction: row; flex-wrap: wrap; }
+  .ag-top { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
+  .ag-top > .ag-stage { grid-column: 1; grid-row: 2; position: static; margin-right: 0; padding-right: 0; }
+  .ag-top > .ag-calls { grid-row: 3; }
+  .ag-stage .j-canvas { height: min(56svh, 460px); margin-right: -16px; }
+}
+@media (max-width: 719px) {
+  /* On a phone the zoom buttons sit under the canvas, where they cover no node. */
+  .j-canvas, .ag-stage .j-canvas { height: auto; }
+  .j-canvas > svg.net { height: 340px; }
+  .j-zoom { position: static; justify-content: flex-end; padding: 8px 16px 0; }
+  .j-band .r { min-height: calc(5 * 24px); }
+  .j-band .l { min-height: calc(3 * 20px); }
+  .ag-rail { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .ag-rail .nm, .ag-rail .st { display: none; }
+  .ag-rail li.is-current .nm { display: block; position: absolute; top: 16px; left: 0; white-space: nowrap; }
+  .ag-rail { padding-bottom: 24px; }
+  .ag-rail li:nth-last-child(-n+3).is-current .nm { left: auto; right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ag-rail .stop { transition: none; }
+}

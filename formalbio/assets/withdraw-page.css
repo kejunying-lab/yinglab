@@ -1,0 +1,45 @@
+/* Withdraw */
+.wd-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }
+@media (min-width: 1000px) { .wd-layout { grid-template-columns: 19rem minmax(0, 1fr); } }
+.elements { display: flex; flex-direction: column; gap: 16px; font-size: 14px; line-height: 20px; min-width: 0; }
+.elements fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.elements legend { font-weight: 700; padding: 0; margin-bottom: 8px; }
+.elements label { display: flex; gap: 8px; align-items: baseline; }
+.elements label code { font-size: 12px; overflow-wrap: anywhere; }
+.el-note { color: var(--ink-3); font-size: 12px; line-height: 18px; }
+.elements input[type="search"] { width: 100%; }
+.el-scroll { max-height: 18rem; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-right: 4px; }
+.wd-graph-wrap { overflow-x: auto; max-width: 100%; min-width: 0; }
+.wgraph text { font-family: var(--sans); font-size: 12px; fill: var(--ink); }
+.wgraph .mono { font-family: var(--mono); font-size: 12px; }
+.wgraph .col-label { fill: var(--ink-3); font-size: 12px; }
+.wgraph .wedge { fill: none; stroke: var(--ink-3); stroke-width: 1; transition: stroke var(--t-edge), opacity var(--t-edge); }
+.wgraph .wedge.is-removed { stroke: var(--ink-3); stroke-dasharray: 3 3; }
+.wgraph .wjoin { fill: var(--ink-3); }
+.wgraph .wjoin.is-removed { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1; }
+.wgraph .wnode rect { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1; }
+.wgraph .wnode.is-withdrawn rect { fill: var(--withheld); stroke: var(--withheld); }
+.wgraph .wnode.is-withdrawn text { text-decoration: line-through; fill: var(--ink); }
+.wgraph .term circle { fill: var(--ink-3); }
+.wgraph .term.is-removed circle { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1.5; }
+.wgraph .term-num { fill: var(--ink-3); font-size: 12px; }
+.wgraph .concl rect { fill: var(--ground); stroke: var(--licensed); stroke-width: 1.5; }
+.wgraph .concl.is-lost rect { stroke: var(--withheld); fill: var(--panel); }
+.wgraph .concl.is-lost text { fill: var(--ink-3); }
+.wgraph .concl.is-none rect { fill: none; stroke: none; }
+.wgraph .concl.is-none text { fill: var(--ink-3); }
+.wgraph .prop-label { fill: var(--ink-3); font-size: 12px; }
+.wd-terms-head { font-size: 14px; line-height: 20px; }
+.wd-terms { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; }
+.wd-terms li { display: flex; flex-direction: column; gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); min-width: 0; }
+.wd-terms .from { color: var(--ink-2); overflow-wrap: anywhere; }
+.wd-terms code { font-size: 12px; overflow-wrap: anywhere; }
+.wd-terms li.is-removed, .wd-terms li.is-removed .from { color: var(--ink-3); }
+.wd-summary { font-size: 16px; }
+.change-word { white-space: nowrap; }
+.change-lost { color: var(--ink-3); }
+.wd-table .wording { color: var(--ink-2); display: block; }
+.unmatched { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

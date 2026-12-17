@@ -1,0 +1,109 @@
+<!doctype html>
+<html data-theme="light" lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Your record on the bench</title>
+<meta name="description" content="Open or paste a record, or start from one of the six cases or a SIMULATED practice record, and run formalbio judge, check, graph and withdraw on it in your browser.">
+<!-- build:site-meta --><link rel="icon" href="data:,"><meta property="og:site_name" content="Formalizing biology"><meta property="og:title" content="Your record on the bench"><meta property="og:type" content="website"><meta property="og:description" content="Open or paste a record, or start from one of the six cases or a SIMULATED practice record, and run formalbio judge, check, graph and withdraw on it in your browser."><!-- /build:site-meta -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/bench-page.css">
+<link rel="stylesheet" href="assets/livebench-page.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<!-- build:site-head --><header class="site-head"><a class="wordmark" href="index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="check.html" aria-current="true">Check a claim</a></li><li><a href="trace.html">Trace a reagent</a></li><li><a href="agents.html">Agents</a></li><li><a href="whole.html">Whole papers</a></li><li><a href="how.html">How it decides</a></li><li><a href="library.html">Library</a></li><li><a href="cases/index.html">Cases</a></li></ul></nav></header><!-- /build:site-head -->
+<main id="main" tabindex="-1" data-livebench>
+  <div class="page-head">
+    <h1>Your record on the bench</h1>
+    <p class="standfirst">Paste or open a record, or start from one of the six cases or a SIMULATED practice record, and run <code>judge</code>, <code>check</code>, <code>graph</code> and <code>withdraw</code> on it in this browser. Nothing you paste leaves the page; the only download is the Python runtime.</p>
+  </div>
+
+  <section class="run-panel" aria-labelledby="pick-h">
+    <h2 id="pick-h" class="sr-only">Record set</h2>
+    <div class="control-row">
+      <span class="control-label" id="lbl-case">Start from a case</span>
+      <div class="lb-picks" role="group" aria-labelledby="lbl-case"><!-- build:bench:case-picks --><button type="button" data-pick="case:coip-hur" aria-pressed="false">Co-immunoprecipitation read as direct binding</button><button type="button" data-pick="case:p53-chip" aria-pressed="false">ChIP occupancy read as binding and regulation</button><button type="button" data-pick="case:ptc124" aria-pressed="false">PTC124 and the firefly luciferase reporter</button><button type="button" data-pick="case:melk" aria-pressed="false">MELK as a basal-like breast cancer dependency</button><button type="button" data-pick="case:er-beta" aria-pressed="false">One antibody clone under two papers</button><button type="button" data-pick="case:mda-mb-435" aria-pressed="false">Breast metastasis-suppressor claims made in a melanoma line</button><!-- /build:bench:case-picks --></div>
+    </div>
+    <p class="caption">The case records are agent-written reconstructions of published claims, labelled EXPLORATORY; no output here is a result of the cited studies. Each case page shows the same records with every state computed when the site was built.</p>
+    <div class="control-row">
+      <span class="control-label" id="lbl-practice">Practice set</span>
+      <div class="record-choices" role="group" aria-labelledby="lbl-practice">
+        <button type="button" data-pick="practice:ABCD" aria-pressed="false">Papers A to D</button>
+        <button type="button" data-pick="practice:A" aria-pressed="false">A</button>
+        <button type="button" data-pick="practice:B" aria-pressed="false">B</button>
+        <button type="button" data-pick="practice:C" aria-pressed="false">C</button>
+        <button type="button" data-pick="practice:D" aria-pressed="false">D</button>
+      </div>
+      <span class="caption">SIMULATED: every paper, entity and cell line here is invented</span>
+    </div>
+    <p class="caption" id="lb-record-note" hidden>In SIMULATED record D, experiment exp1, the only experiment behind claim d1, reports the known failure confounding under the name the library gives it. Record format 4 has no field for reported failures; the record adds this one and lists it in <code>simulated_fields</code>. <code>judge</code> reports d1 as undermined by a reported failure, and the support graph gives d1 no term.</p>
+    <div class="control-row">
+      <button type="button" id="lb-paste" aria-expanded="false" aria-controls="lb-paste-box">Paste a record</button>
+      <button type="button" id="lb-open">Open a file</button>
+      <button type="button" id="lb-tokens" aria-expanded="false" aria-controls="lb-token-box">Add reagent rows (optional)</button>
+      <input type="file" id="lb-file" accept=".json,application/json" hidden>
+      <input type="file" id="lb-token-file" accept=".json,.jsonl,application/json" hidden>
+    </div>
+    <div class="paste-box" id="lb-paste-box" hidden>
+      <label for="lb-record-text">A record as JSON, in the current record format or in format 4, or a JSON list of records with one record per paper</label>
+      <textarea id="lb-record-text" spellcheck="false" autocomplete="off"></textarea>
+    </div>
+    <div class="paste-box" id="lb-token-box" hidden>
+      <label for="lb-token-text">Reagent rows as <code>formalbio graph --tokens</code> reads them: a JSON list of rows, an object whose <code>tokens</code> field is that list, or one row per line</label>
+      <textarea id="lb-token-text" spellcheck="false" autocomplete="off"></textarea>
+      <div class="btn-row"><button type="button" class="quiet" id="lb-token-open">Open a reagent file</button></div>
+    </div>
+    <div class="control-row" id="lb-run-row" hidden><button type="button" class="primary" id="lb-run">Run formalbio on this record</button></div>
+    <p class="status-line" id="lb-runtime" aria-live="polite"></p>
+    <button type="button" class="retry" id="lb-retry" hidden>Try again</button>
+    <p class="status-line" id="lb-result"></p>
+  </section>
+
+  <div class="error" id="lb-error" role="alert" hidden></div>
+
+  <section class="bench-sec" id="bench" aria-labelledby="bench-h">
+    <h2 id="bench-h">Board of the record set</h2>
+    <p id="lb-placeholder">Open or paste a record to build its board. The six cases above are complete records you can edit.</p>
+    <noscript><p>The Bench runs formalbio in this browser and needs JavaScript. Each case page shows its records with every state computed when the site was built.</p></noscript>
+    <div class="bench" id="lb-bench" hidden></div>
+  </section>
+
+  <section id="lb-claims-sec" aria-labelledby="claims-h" hidden>
+    <h2 id="claims-h">Claims and their status</h2>
+    <div class="table-scroll"><table class="claims-table stack" id="lb-claims"></table></div>
+    <p class="caption">A claim's status is the best status over the experiments that support it, in the order supported, supported under open assumptions, undermined by a reported failure, not supported. Select a claim to show its certificate.</p>
+  </section>
+
+  <section id="lb-raw-sec" aria-labelledby="raw-h" hidden>
+    <h2 id="raw-h">Raw JSON</h2>
+    <p class="caption">formalbio's output as the package returns it.</p>
+    <div class="raw-json" id="lb-raw"></div>
+  </section>
+
+  <section aria-labelledby="own-h">
+    <h2 id="own-h">A record of your own paper</h2>
+    <p><code>formalbio map</code> prints the record-authoring instructions for a paper on the command line, with the record format, the relation list and the paper's source passages when asked for JSON. A person or an agent writes the record from them and checks it with <code>formalbio validate</code>. The <a href="install.html">Install</a> page gives the commands and the <a href="agents.html">Agents</a> page the steps through an agent. A record from either opens here as it is.</p>
+  </section>
+</main>
+<footer class="site-foot"><!-- build:footer --><p>formalbio 0.1.0.dev0, EXPLORATORY; practice examples SIMULATED. Rule library of 25 November 2026. Data version 2026.10.29-1, manifest sha256 <code class="sha" title="e6c995e718785862f26e8532deb656c63afb2613a6bd526b909b00913892a7a1">e6c995e71878</code>, package build sha256 <code class="sha" title="8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95">8df792feca4c</code>.</p><p>Case records are agent-written reconstructions of published claims. Cellosaurus entries are from release 57.0 under CC BY 4.0 (Bairoch 2018, PMID 29805321).</p><p>Vendored scripts d3 7.9.0 (ISC) and scrollama 3.2.0 (MIT). Their licences and sha256 are in the <a href="third_party/NOTICE.txt">third-party notice</a>. The Lean statements behind the checks are on the <a href="kernel.html">Kernel theorems</a> page, and the ontology terms mapped to each rule on <a href="databases.html">Rules mapped to database identifiers</a>.</p><p>Licence to be decided. Not for redistribution.</p><!-- /build:footer --></footer>
+</div>
+<script src="data/meta.js"></script>
+<script src="data/links.js"></script>
+<script src="data/library.js"></script>
+<script src="data/relations.js"></script>
+<script src="data/examples_SIMULATED.js"></script>
+<script src="data/outputs_SIMULATED.js"></script>
+<script src="data/livebench.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="data/words.js"></script>
+<script src="assets/js/words.js"></script>
+<script src="assets/js/runtime.js"></script>
+<script src="wheels/formalbio_wheel.js" id="wheel-data" async></script>
+<script src="assets/js/board.js"></script>
+<script src="assets/js/bench.js"></script>
+<script src="assets/js/livebench.js"></script>
+</body>
+</html>

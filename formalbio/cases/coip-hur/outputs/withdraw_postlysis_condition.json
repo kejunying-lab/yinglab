@@ -1,0 +1,498 @@
+{
+  "assessment_states": {
+    "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1": "no surviving declared support",
+    "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2": "unassessed representation",
+    "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3": "no surviving declared support",
+    "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4": "no surviving declared support",
+    "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c5": "supported under open assumptions",
+    "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c1": "supported under open assumptions",
+    "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c2": "unassessed representation",
+    "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c3": "supported under open assumptions",
+    "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1": "no surviving declared support"
+  },
+  "changes": [
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::candidate:MEAS-COIP-PULLDOWN",
+        "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::candidate:MEAS-COIP-PULLDOWN"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/assumption/1",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/assumption/2",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/measurement_validity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/specificity_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/tag_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/assumption/1",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/issue/compartment_markers_per_fraction",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/issue/equivalent_loading_across_fractions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/issue/replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/fixation_or_detection_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/loading_or_normalization_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/material_identity_and_integrity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/measurement_validity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/mechanistic_interpretation",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/selection_or_survival_bias",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_gradient_coip/library::MEAS-FRACTIONATION/topic/spatial_or_temporal_correspondence"
+        ],
+        [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/assumption/1",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/assumption/2",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/measurement_validity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/tag_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1/exp_wce_coip/library::MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "AGENT-RECON:brennan2000_c1",
+      "classification": "loses_all_support",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "local_claim_id": "brennan2000_c1",
+      "paper_id": "AGENT-RECON:brennan2000",
+      "relation_id": "associates_in_assay"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::candidate:MEAS-COIP-PULLDOWN"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/assumption/1",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/assumption/2",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/measurement_validity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/specificity_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/tag_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3/exp_crm1_coip/library::MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "AGENT-RECON:brennan2000_c3",
+      "classification": "loses_all_support",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3",
+      "local_claim_id": "brennan2000_c3",
+      "paper_id": "AGENT-RECON:brennan2000",
+      "relation_id": "associates_in_assay"
+    },
+    {
+      "active_derivations_after": [],
+      "active_derivations_before": [
+        "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::candidate:ASSOC-GROUP-COMPARISON"
+      ],
+      "assumption_sets_after": [],
+      "assumption_sets_before": [
+        [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/issue/matched_or_adjusted_groups",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/issue/unit_at_biological_replicate",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/ISSUE:matched_or_adjusted_groups",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/ISSUE:unit_at_biological_replicate",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/REPORTING:analysis",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/REPORTING:design",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/REPORTING:materials",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/schema/REPORTING:reporting",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/topic/confounding",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/topic/data_and_reporting_provenance",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::ASSOC-GROUP-COMPARISON/topic/unit_of_analysis_match",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/assumption/0",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/assumption/1",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/assumption/2",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/issue/replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:antibody_validation_pillar",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:bait_independent_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:endogenous_or_near_endogenous_levels",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:input_lanes_shown",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:nuclease_control_when_nucleic_acid_bridge_possible",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:postlysis_reassociation_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/ISSUE:replicates_quantified",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/REPORTING:analysis",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/REPORTING:design",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/REPORTING:materials",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/schema/REPORTING:reporting",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/biological_replication",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/fixation_or_detection_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/isotype_or_nonspecific_binding_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/loading_or_normalization_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/measurement_validity",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/mechanistic_interpretation",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/model_and_statistical_assumptions",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/selection_or_survival_bias",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/specificity_control",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/tag_artifact",
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4/exp_lmb_coip/arm/lmb_vs_control/library::MEAS-COIP-PULLDOWN/topic/vehicle_or_mock_control"
+        ]
+      ],
+      "claim_id": "AGENT-RECON:brennan2000_c4",
+      "classification": "loses_all_support",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4",
+      "local_claim_id": "brennan2000_c4",
+      "paper_id": "AGENT-RECON:brennan2000",
+      "relation_id": "differs"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 9,
+    "lose_all_support": [
+      {
+        "claim_occurrences": [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3"
+        ],
+        "exact_key": "graph_exact_v1:54520d0b8341381a04ff6b784bb23843b643ff0c5b824eb2f2e99fed19be2105"
+      },
+      {
+        "claim_occurrences": [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4"
+        ],
+        "exact_key": "graph_exact_v1:b952ccef02492b8be352b9ac4522c302df9c6d64273e0e45c17ee478653dd6ed"
+      },
+      {
+        "claim_occurrences": [
+          "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1"
+        ],
+        "exact_key": "graph_exact_v1:f312a8659f71e9ef5304b46625082af5ce9d3576f692c0d6c8489f4991292782"
+      }
+    ],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "experiment_id": "exp_wce_coip",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "experiment_id": "exp_gradient_coip",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "experiment_id": "exp_gradient_coip",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "experiment_id": "exp_gst_pulldown",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3",
+      "experiment_id": "exp_crm1_coip",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c3",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c4",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c5",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c5",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c5",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c3",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c3",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c3",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "KNOWN_FAILURE_BLOCKS_DERIVATION",
+      "conclusion": "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1",
+      "experiment_id": "exp_cellmix",
+      "message": "A declared known failure blocks this candidate."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [
+      "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control"
+    ],
+    "contracts": [],
+    "defeaters": [],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 3,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 3,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 9,
+    "fields": {
+      "AGENT-RECON:field:rna_binding_proteins": {
+        "affected_claims": 3,
+        "classifications": {
+          "loses_all_support": 3
+        },
+        "denominator": 6,
+        "reach": 0.5
+      }
+    },
+    "supported_after": 3,
+    "supported_before": 6,
+    "unaffected_supported": 3
+  },
+  "unchanged": {
+    "supported": [
+      "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c5",
+      "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c1",
+      "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c3"
+    ],
+    "unsupported_before": [
+      "AGENT-RECON:brennan2000/AGENT-RECON:brennan2000_c2",
+      "AGENT-RECON:gallouzi2000/AGENT-RECON:gallouzi2000_c2",
+      "AGENT-RECON:mili2004/AGENT-RECON:mili2004_c1"
+    ]
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [
+      "MEAS-COIP-PULLDOWN|MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control"
+    ],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  }
+}

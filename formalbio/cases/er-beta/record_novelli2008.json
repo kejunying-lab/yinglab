@@ -1,0 +1,538 @@
+{
+  "added_fields_beyond_schema_v4": [
+    "extraction.experiments[exp_dfs_cohort].reported_output_conditions"
+  ],
+  "corpus": "AGENT_RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_erb",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_nuc",
+            "role": "readout"
+          }
+        ],
+        "author_wording": "ER-beta1 protein is present in 56%",
+        "direction": null,
+        "evidence_uses": [
+          {
+            "arm_id": "ppg510_reported",
+            "experiment_id": "exp_ihc_ppg510",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-IMMUNOSTAINING",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 7,
+                  "quote": "PPG5/10",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_ihc_ppg510"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "v1",
+        "occurrence_id": "reconstruction:novelli-2008-bcr2139:v4:50f6fc8af49ea85e6c54079da4f06767ae1a03552426878e0ce9a1899d5304eb:845ea47d917f63ef95de0dbc22fde47def3ff1f1e73f0d947f610f0d743a8ea9",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "positive",
+        "span": {
+          "end": 16986,
+          "quote": "In our series of 936 BC",
+          "start": 16880
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_erb_status",
+            "role": "x"
+          },
+          {
+            "entity_id": "e_dfs_np",
+            "role": "y"
+          }
+        ],
+        "author_wording": "ER-beta positivity is associated with poorer",
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_dfs_cohort",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-IMMUNOSTAINING",
+                "relation_id": "state",
+                "role": "grouping"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 7,
+                  "quote": "PPG5/10",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 21,
+                  "quote": "disease-free survival",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_dfs_cohort"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "v2",
+        "occurrence_id": "reconstruction:novelli-2008-bcr2139:v4:50f6fc8af49ea85e6c54079da4f06767ae1a03552426878e0ce9a1899d5304eb:6c9f8e95163deae9a3b3ab361b27fcfd85f4a51f01ce43673635997401e8930d",
+        "relation_family": "association",
+        "relation_id": "associated",
+        "sign": "negative",
+        "span": {
+          "end": 25109,
+          "quote": "ER-β positivity correlated with significantly poorer",
+          "start": 24997
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 16958,
+          "quote": "56% of the tumors stained positive",
+          "start": 16914
+        },
+        "head_term": "ERbeta1",
+        "id": "e_erb",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 18769,
+          "quote": "936 invasive breast carcinomas in an",
+          "start": 18701
+        },
+        "head_term": "nuclear immunoreactivity in invasive breast carcinoma",
+        "id": "e_nuc",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 2059,
+          "quote": "ER-β positivity",
+          "start": 2044
+        },
+        "head_term": "nuclear ERbeta1 positivity",
+        "id": "e_erb_status",
+        "modifiers": [],
+        "sort": "Class"
+      },
+      {
+        "evidence": {
+          "end": 25087,
+          "quote": "poorer DFS in the 278 node-positive",
+          "start": 25043
+        },
+        "head_term": "disease-free survival in node-positive breast cancer",
+        "id": "e_dfs_np",
+        "modifiers": [],
+        "sort": "Readout",
+        "sort_source_spans": [
+          {
+            "path": "record_novelli2008_fulltext.txt",
+            "span": {
+              "end": 1178,
+              "start": 1157
+            }
+          }
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "arms": [
+          {
+            "id": "ppg510_reported",
+            "material_tokens": [
+              "antibody_clone:PPG5-10"
+            ],
+            "reported_controls": [
+              {
+                "evidence": {
+                  "end": 10807,
+                  "quote": "Positive and negative controls were included",
+                  "start": 10715
+                },
+                "id": "ctl:typed:negative_control"
+              }
+            ],
+            "reported_output_conditions": [],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 41,
+                  "quote": "Results reported hereafter refer to those",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "These data were also confirmed using",
+                  "start": 0
+                }
+              }
+            ],
+            "statistical_test_contracts": [],
+            "technique_contracts": [
+              {
+                "evidence": {
+                  "end": 10247,
+                  "quote": "Sections were incubated with the anti-ER-β",
+                  "start": 10189
+                },
+                "id": "MEAS-IMMUNOSTAINING"
+              }
+            ]
+          },
+          {
+            "id": "clone14c8_confirmation",
+            "material_tokens": [
+              "antibody_clone:14C8"
+            ],
+            "reported_controls": [
+              {
+                "evidence": {
+                  "end": 10807,
+                  "quote": "Positive and negative controls were included",
+                  "start": 10715
+                },
+                "id": "ctl:typed:negative_control"
+              }
+            ],
+            "reported_output_conditions": [],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 41,
+                  "quote": "Results reported hereafter refer to those",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "These data were also confirmed using",
+                  "start": 0
+                }
+              }
+            ],
+            "statistical_test_contracts": [],
+            "technique_contracts": [
+              {
+                "evidence": {
+                  "end": 10247,
+                  "quote": "Sections were incubated with the anti-ER-β",
+                  "start": 10189
+                },
+                "id": "MEAS-IMMUNOSTAINING"
+              }
+            ]
+          }
+        ],
+        "id": "exp_ihc_ppg510",
+        "method_span": {
+          "end": 10247,
+          "quote": "Sections were incubated with the anti-ER-β",
+          "start": 10189
+        },
+        "readout": {
+          "evidence": {
+            "end": 16986,
+            "quote": "In our series of 936 BC",
+            "start": 16880
+          },
+          "value": "nuclear ERbeta1 immunoreactivity"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 10807,
+              "quote": "Positive and negative controls were included",
+              "start": 10715
+            },
+            "id": "ctl:typed:negative_control"
+          }
+        ],
+        "reported_output_conditions": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 18769,
+              "quote": "936 invasive breast carcinomas in an",
+              "start": 18701
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": {
+            "evidence": {
+              "end": 18769,
+              "quote": "936 invasive breast carcinomas in an",
+              "start": 18701
+            },
+            "value": "invasive breast carcinoma"
+          }
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 10247,
+              "quote": "Sections were incubated with the anti-ER-β",
+              "start": 10189
+            },
+            "id": "MEAS-IMMUNOSTAINING"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_dfs_cohort",
+        "method_span": {
+          "end": 6598,
+          "quote": "ER-β was analyzed by IHC in",
+          "start": 6478
+        },
+        "readout": {
+          "evidence": {
+            "end": 25109,
+            "quote": "ER-β positivity correlated with significantly poorer",
+            "start": 24997
+          },
+          "value": "disease-free survival"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 10807,
+              "quote": "Positive and negative controls were included",
+              "start": 10715
+            },
+            "id": "ctl:typed:negative_control"
+          },
+          {
+            "evidence": {
+              "end": 1767,
+              "quote": "the 728 patients with complete follow-up",
+              "start": 1727
+            },
+            "id": "ctl:typed:sample_size_or_power"
+          },
+          {
+            "evidence": {
+              "end": 21979,
+              "quote": "Thirty-nine patients who received no systemic",
+              "start": 21879
+            },
+            "id": "ctl:typed:selection_or_survival_bias"
+          }
+        ],
+        "reported_output_conditions": [
+          "STAT-LOG-RANK/issue/endpoint",
+          "STAT-LOG-RANK/schema/ISSUE:endpoint"
+        ],
+        "statistical_test_contracts": [
+          {
+            "evidence": {
+              "end": 24161,
+              "quote": "When the entire series of 728",
+              "start": 24000
+            },
+            "id": "STAT-LOG-RANK"
+          }
+        ],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 18769,
+              "quote": "936 invasive breast carcinomas in an",
+              "start": 18701
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": {
+            "evidence": {
+              "end": 18769,
+              "quote": "936 invasive breast carcinomas in an",
+              "start": 18701
+            },
+            "value": "invasive breast carcinoma"
+          }
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 10247,
+              "quote": "Sections were incubated with the anti-ER-β",
+              "start": 10189
+            },
+            "id": "MEAS-IMMUNOSTAINING"
+          },
+          {
+            "evidence": {
+              "end": 6598,
+              "quote": "ER-β was analyzed by IHC in",
+              "start": 6478
+            },
+            "id": "ASSOC-EPIDEMIOLOGY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "reconstruction:novelli-2008-bcr2139",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 10247,
+          "quote": "Sections were incubated with the anti-ER-β",
+          "start": 10189
+        },
+        "experiment_ids": [
+          "exp_ihc_ppg510",
+          "exp_dfs_cohort"
+        ],
+        "id": "tok_ppg510",
+        "kind": "antibody_RRID",
+        "text": "PPG5/10 anti-ER-beta1 monoclonal"
+      },
+      {
+        "evidence": {
+          "end": 17152,
+          "quote": "These data were also confirmed using",
+          "start": 16988
+        },
+        "experiment_ids": [
+          "exp_ihc_ppg510"
+        ],
+        "id": "tok_14c8",
+        "kind": "antibody_RRID",
+        "text": "14C8 anti-total-ER-beta monoclonal"
+      }
+    ]
+  },
+  "field_id": "reconstruction:clinical_biomarker_pathology",
+  "label": "EXPLORATORY",
+  "paper_id": "reconstruction:novelli-2008-bcr2139",
+  "provenance": {
+    "basis": [
+      "full text of the paper"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "Schema v4 has no field for reported output conditions, so reported_output_conditions on the experiments is added by hand and named in added_fields_beyond_schema_v4. The author_wording of the claims was written for this reconstruction.",
+      "Evidence spans are offsets into the full text the agent read.",
+      "Antibody tokens carry clone names, not RRIDs; the papers name the clone and vendor and give no RRID or catalogue number, and the clone is the identity that the later validation study keys on.",
+      "Entity head terms and the experiment context and readout are written in the same words as in the record of Reese et al. 2014, so that the two measurement occurrences carry one graph_v1 exact key.",
+      "Correction of 2026-10-27: the 14C8 token is attached to exp_ihc_ppg510 only. The paper reports the 14C8 confirmation as data not shown and states that the results it reports are those obtained with PPG5/10, so the disease-free-survival analysis does not rest on 14C8.",
+      "Correction of 2026-10-27: ASSOC-EPIDEMIOLOGY/issue/strobe_items_reported was removed from the reported output conditions; the paper does not mention STROBE.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY, no PMCID, and evidence quotes and the author's wording of each claim cut to at most six words. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 7,
+        "path": "sources/excerpt-001.txt",
+        "sha256": "ed9548fe809c8cf9ec7f2551d5c7dd8e522cd0b9e83dffee4bc71951a1877c62",
+        "start": 0
+      },
+      {
+        "end": 7,
+        "path": "sources/excerpt-001.txt",
+        "sha256": "ed9548fe809c8cf9ec7f2551d5c7dd8e522cd0b9e83dffee4bc71951a1877c62",
+        "start": 0
+      },
+      {
+        "end": 21,
+        "path": "sources/excerpt-002.txt",
+        "sha256": "de36a211aa656b6d9c99ffb3a8cb29b5fd963f5b5f0a2ec7bc7d2f44a616be10",
+        "start": 0
+      },
+      {
+        "end": 73,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "a5e72ff52c4a123c464f12023d36606eb9d4d4c3f0cf999ac90968773a9c3e66",
+        "start": 0
+      },
+      {
+        "end": 92,
+        "path": "sources/excerpt-004.txt",
+        "sha256": "19a9b88997ffcf54502ec1e318b38f0fa35031005ceccde8431225e714f2d9da",
+        "start": 0
+      },
+      {
+        "end": 73,
+        "path": "sources/excerpt-003.txt",
+        "sha256": "a5e72ff52c4a123c464f12023d36606eb9d4d4c3f0cf999ac90968773a9c3e66",
+        "start": 0
+      },
+      {
+        "end": 92,
+        "path": "sources/excerpt-004.txt",
+        "sha256": "19a9b88997ffcf54502ec1e318b38f0fa35031005ceccde8431225e714f2d9da",
+        "start": 0
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Novelli F et al., Breast Cancer Res 10, R74 (2008)",
+      "doi": "10.1186/bcr2139",
+      "pmid": "18771580",
+      "read": "full text"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "schema_version": "4",
+  "source_sha256": "50f6fc8af49ea85e6c54079da4f06767ae1a03552426878e0ce9a1899d5304eb",
+  "state": "validated",
+  "subfield_id": "reconstruction:breast_cancer_receptor_ihc"
+}

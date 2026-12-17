@@ -1,0 +1,80 @@
+/* The database page, databases.html (V4_PLAN.md 3.1). A working surface in the recorded system of site.css: the
+   lookup opens the page and its result takes the main column; the path of parent terms is an indented list joined by
+   --rule connectors, with no boxes; match types are words, not chips. Sizes, gaps and the radius come from the
+   scales of DESIGN.md. */
+
+.db-main .page-head { gap: 12px; }
+.db-byline { font-size: 12px; line-height: 18px; color: var(--ink-2); max-width: 90ch; }
+.db-byline code { font-size: 12px; }
+.db-main caption code { font-size: 12px; }
+
+/* The lookup: the controls and the list of matching terms beside the result, which takes the wider column. */
+.db-grid { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 32px; align-items: start; }
+.db-side, .db-controls { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.db-mode { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; min-width: 0; }
+.db-mode label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.db-field { display: flex; flex-direction: column; gap: 4px; }
+.db-field label { font-weight: 700; }
+.db-field input { width: 100%; }
+.db-count { min-height: 18px; }
+.db-matches { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column;
+  font-size: 14px; line-height: 20px; border-top: 1px solid var(--rule); }
+.db-matches:empty { display: none; }
+.db-matches li { border-bottom: 1px solid var(--rule); }
+.db-matches a { display: block; padding: 8px 4px; text-decoration: none; overflow-wrap: anywhere; }
+@media (max-width: 719px) { .db-matches a { min-height: 44px; padding: 12px 4px; } }
+.db-matches a:hover .db-m-label { text-decoration: underline; }
+.db-matches a[aria-current] { background: var(--highlight); font-weight: 700; }
+.db-matches code { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+
+/* A result: the term or rule, its ontology and version, the assignment in words, then one path per item reached. */
+.db-out { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
+.db-result { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.db-head { font-size: 18px; line-height: 26px; font-weight: 700; overflow-wrap: anywhere; }
+.db-head code { font-size: 14px; font-weight: 400; color: var(--ink-2); white-space: nowrap; }
+.db-meta { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.db-sub { font-weight: 700; font-size: 14px; line-height: 20px; }
+.db-reach-row { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.db-item { font-size: 14px; line-height: 20px; }
+.db-adds { color: var(--ink-2); }
+.db-item code, .db-node code, .db-cand code { font-size: 12px; }
+.db-node code, .db-cand code, .db-matches code, .db-head code { font-variant-ligatures: none; }
+
+/* The path of parent terms: the linked term at the top, one indent and one connector per step down to the term. */
+.db-path { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 20px; }
+.db-path .db-path { margin-left: 8px; padding-left: 16px; border-left: 1px solid var(--rule); }
+.db-path li { padding-top: 4px; min-width: 0; }
+.db-node { display: inline; overflow-wrap: anywhere; }
+.db-node code { color: var(--ink-2); }
+.db-note { font-size: 12px; line-height: 18px; color: var(--ink-3); white-space: nowrap; }
+.db-note::before { content: "· "; }
+.db-cand { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 20px; display: flex;
+  flex-direction: column; gap: 4px; }
+
+/* Tables of terms, the SIMULATED example and the reach of each term set. */
+.db-terms td:nth-child(2), .db-terms td:nth-child(5) { white-space: nowrap; }
+.db-example td { min-width: 7rem; }
+.db-example .status { display: block; margin-bottom: 4px; }
+.db-outcome { display: block; }
+.db-sha { display: block; margin-top: 4px; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.db-sha code { font-size: 12px; }
+/* Paths and file names in the prose and lists of the page wrap inside the column on a phone. */
+.db-main .plain-list code, .db-main p code { overflow-wrap: anywhere; }
+.db-simulated { font-weight: 700; }
+.db-reach th[scope="row"] { font-weight: 400; }
+.db-reach td.num, .db-reach th.num { text-align: right; padding-left: 12px; }
+.db-uses th[scope="row"] { font-weight: 400; }
+
+@media (max-width: 899px) {
+  .db-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 639px) {
+  .db-head { font-size: 16px; line-height: 24px; }
+  .db-path .db-path { margin-left: 4px; padding-left: 12px; }
+  .db-reach td.num, .db-reach th.num { text-align: left; padding-left: 0; }
+  .db-example td { min-width: 0; }
+  .db-terms td:nth-child(2), .db-terms td:nth-child(5) { white-space: normal; }
+}
+@media (max-width: 639px) {
+  table.stack th[scope="row"] { display: block; border: 0; padding: 4px 0; font-weight: 700; }
+}

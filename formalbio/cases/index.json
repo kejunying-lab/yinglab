@@ -1,0 +1,1524 @@
+{
+ "label": "EXPLORATORY",
+ "what_these_are": "Agent-written reconstructions of published claims, labelled EXPLORATORY. The co-immunoprecipitation and ChIP records were completed in the current record format, which declares evidence uses, measurement roles, arms and the dependencies between them, each with the source span it rests on. The PTC124, MELK, ER-beta and MDA-MB-435 records remain in record format 4; the ER-beta records add reported output conditions, a field the current format has and format 4 does not. No formalbio output computed from these records is a result of the cited studies or of the formalbio study.",
+ "cases": [
+  {
+   "slug": "coip-hur",
+   "order": 1,
+   "title": "Co-immunoprecipitation read as direct binding",
+   "page": "cases/coip-hur.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "brennan2000",
+     "citation": "Brennan CM et al., J Cell Biol 151, 1-14 (2000)",
+     "year": 2000,
+     "pmid": "11018049",
+     "doi": "10.1083/jcb.151.1.1",
+     "read": "full text"
+    },
+    {
+     "id": "gallouzi2000",
+     "citation": "Gallouzi IE et al., Proc Natl Acad Sci USA 97, 3073-3078 (2000)",
+     "year": 2000,
+     "pmid": "10737787",
+     "doi": "10.1073/pnas.97.7.3073",
+     "read": "abstract"
+    },
+    {
+     "id": "mili2004",
+     "citation": "Mili S and Steitz JA, RNA 10, 1692-1694 (2004)",
+     "year": 2004,
+     "pmid": "15388877",
+     "doi": "10.1261/rna.7151404",
+     "read": "PubMed abstract"
+    }
+   ],
+   "commands": {
+    "folder": "cases/coip-hur/",
+    "graph": {
+     "asis|library": "formalbio graph record_brennan2000.json record_gallouzi2000.json record_mili2004.json --tokens tokens_cellosaurus_57.0.json --outside-l1 --out graph_asis.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "coippl": "--defeater MEAS-COIP-PULLDOWN/defeater/0",
+     "plc": "--condition MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control",
+     "card": "--contract MEAS-COIP-PULLDOWN",
+     "chela": "--token cellosaurus:CVCL_0030"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/coip-hur/record_brennan2000.json",
+     "kind": "record",
+     "sha256": "772f911c68621ba6147a69b55922d0dd736cc96247648d1658e0c680c1f06f3e",
+     "bytes": 33518
+    },
+    {
+     "path": "cases/coip-hur/record_gallouzi2000.json",
+     "kind": "record",
+     "sha256": "8371c089a88aecc840dcf1a2a8a6d3d9bb7d383fb945fb1e932f3372838b3359",
+     "bytes": 14315
+    },
+    {
+     "path": "cases/coip-hur/record_mili2004.json",
+     "kind": "record",
+     "sha256": "3db32a821f1fd199f071c64f96193ecce9a358b63034386fc7209fced24293cb",
+     "bytes": 6316
+    },
+    {
+     "path": "cases/coip-hur/cellosaurus_excerpt_57.0.txt.gz",
+     "kind": "Cellosaurus excerpt",
+     "sha256": "a3a593661f42ee326fcb787af500e59a7d86140a57f596c5e2b79ba98a7c537a",
+     "bytes": 20349
+    },
+    {
+     "path": "cases/coip-hur/release-info.json",
+     "kind": "Cellosaurus release",
+     "sha256": "d48d8ba8889faf60a3c5ffaada8532351ba2633a15bfbf010c782471e48b267e",
+     "bytes": 953
+    },
+    {
+     "path": "cases/coip-hur/tokens_cellosaurus_57.0.json",
+     "kind": "token rows",
+     "sha256": "69e40e6fa5c18062b973f11563cae34bc914508be8b38bb793eae7927b6801c1",
+     "bytes": 1762
+    },
+    {
+     "path": "cases/coip-hur/outputs/judge_brennan2000.json",
+     "kind": "output",
+     "sha256": "9437a00d9b15e170bfdcea1cc0c295a458db3c5e0400524a1db499519785aee6",
+     "bytes": 241705
+    },
+    {
+     "path": "cases/coip-hur/outputs/judge_gallouzi2000.json",
+     "kind": "output",
+     "sha256": "70428885c56d334f639204297216fea7d2d1da42add8746bf608e04ce5118d91",
+     "bytes": 70063
+    },
+    {
+     "path": "cases/coip-hur/outputs/judge_mili2004.json",
+     "kind": "output",
+     "sha256": "b701e1290617771abd75be0aeccacac8640c73b208ae67f2a72d318a63bb7e7b",
+     "bytes": 40746
+    },
+    {
+     "path": "cases/coip-hur/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "ed8e52a9f7d84c0e4b1b8828705627375e6ee2b53c8a337290cc21c927029511",
+     "bytes": 270439
+    },
+    {
+     "path": "cases/coip-hur/outputs/withdraw_cellosaurus_CVCL_0030.json",
+     "kind": "output",
+     "sha256": "cc5f092011881c90fda14c868eb801442426ef62e3c0d9f7c1bcc7213011e795",
+     "bytes": 42995
+    },
+    {
+     "path": "cases/coip-hur/outputs/withdraw_coip_contract.json",
+     "kind": "output",
+     "sha256": "9a67b0dd7554be7a330a28f3ebca3d9244058548e622cb0540a4381249f5162d",
+     "bytes": 35953
+    },
+    {
+     "path": "cases/coip-hur/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "ca461fd82bff9884a224bd5686aec6d376068471de132b32bede0783a3e567dd",
+     "bytes": 11016
+    },
+    {
+     "path": "cases/coip-hur/outputs/withdraw_postlysis_condition.json",
+     "kind": "output",
+     "sha256": "6cd030e8da1f9b56a8c9629e5b181e5392d2540678a9c20b03c29815bf762e3a",
+     "bytes": 36048
+    },
+    {
+     "path": "cases/coip-hur/outputs/withdraw_postlysis_defeater.json",
+     "kind": "output",
+     "sha256": "8cc890111f19545c92efed2e54af654e66a18ff4d55126d6d9d37e066b223ebd",
+     "bytes": 35994
+    },
+    {
+     "path": "cases/coip-hur/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "b200290555d25cdb390d8b43bb54c82d09419d1ba7bdd15430b34e4064e333c4",
+     "bytes": 1553
+    },
+    {
+     "path": "cases/coip-hur/commands.sh",
+     "kind": "commands",
+     "sha256": "d2823c40b97a639b2a74083c195fe6a670bc6e0f92949ac8924ec70d3f872cc3",
+     "bytes": 2001
+    },
+    {
+     "path": "cases/coip-hur/README.txt",
+     "kind": "readme",
+     "sha256": "72dec75ad9f30a1e1f409f4a11b2f7cfd7e7378b270c3653a39237b5dfb93978",
+     "bytes": 992
+    },
+    {
+     "path": "data/cases/coip-hur.json",
+     "kind": "site data",
+     "sha256": "6785c2becf38a54bf55bcb88c66ac00bd95060fa82b13e12328dd953d3c9cf6d",
+     "bytes": 32774
+    },
+    {
+     "path": "data/cases/coip-hur.certificates.json",
+     "kind": "site data",
+     "sha256": "ea051d7b9e36e0b87fc361f6af777f5a9b4266da6b019514ac48771917700d8c",
+     "bytes": 8483
+    },
+    {
+     "path": "data/cases/coip-hur.digests.json",
+     "kind": "site data",
+     "sha256": "8edd950debeee4fbda41e128abc18362da3c0bcf02c6226b694754f14837a366",
+     "bytes": 1175
+    },
+    {
+     "path": "data/cases/coip-hur.cli.json",
+     "kind": "CLI text data",
+     "sha256": "9f6386d0482b238d85b682ec696979cb3229681f81157239e756af1be686bd50",
+     "bytes": 1157
+    },
+    {
+     "path": "data/cases/coip-hur.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "3cccbd42c74efc4455f8a645f662872140a8f73f71e0e1aebb51a87a85921fa7",
+     "bytes": 31762
+    },
+    {
+     "path": "data/cases/coip-hur.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "70e071e7ffdb570494121751184e62c98d67ff63b2267285b2a6be4d11eb1967",
+     "bytes": 665
+    }
+   ]
+  },
+  {
+   "slug": "p53-chip",
+   "order": 2,
+   "title": "ChIP occupancy read as binding and regulation",
+   "page": "cases/p53-chip.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "hoffman2002",
+     "citation": "Hoffman WH et al., J Biol Chem 277, 3247-3257 (2002)",
+     "year": 2002,
+     "pmid": "11714700",
+     "doi": "10.1074/jbc.M106643200",
+     "read": "abstract"
+    },
+    {
+     "id": "stclair2004",
+     "citation": "St Clair S et al., Mol Cell 16, 725-736 (2004)",
+     "year": 2004,
+     "pmid": "15574328",
+     "doi": "10.1016/j.molcel.2004.11.002",
+     "read": "abstract"
+    },
+    {
+     "id": "fischer2015",
+     "citation": "Fischer M et al., Oncotarget 6, 41402-41417 (2015)",
+     "year": 2015,
+     "pmid": "26595675",
+     "doi": "10.18632/oncotarget.6356",
+     "read": "full text"
+    }
+   ],
+   "commands": {
+    "folder": "cases/p53-chip/",
+    "graph": {
+     "asis|library": "formalbio graph record_hoffman2002.json record_stclair2004.json record_fischer2015.json --tokens tokens_cellosaurus_57.0.json --outside-l1 --out graph_asis.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "chipocc": "--defeater MEAS-CHIP-CHROMATIN/defeater/3",
+     "hyper": "--defeater MEAS-CHIP-CHROMATIN/defeater/1",
+     "card": "--contract MEAS-CHIP-CHROMATIN",
+     "chct116": "--token cellosaurus:CVCL_0291"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/p53-chip/record_fischer2015.json",
+     "kind": "record",
+     "sha256": "5e739e8fd8dc48a35ba636f3de8941262e43163dc3a6c97d367b79dcff5b8914",
+     "bytes": 29530
+    },
+    {
+     "path": "cases/p53-chip/record_hoffman2002.json",
+     "kind": "record",
+     "sha256": "7a62e566cd5e233219c3480dae3c5af5c64dfe953aff3fc53f379ec82938fcfc",
+     "bytes": 10305
+    },
+    {
+     "path": "cases/p53-chip/record_stclair2004.json",
+     "kind": "record",
+     "sha256": "cc021f94f1b24cae32f2fdf8b8ced8e969afe91a68c8218bbf8ececc020cf2d0",
+     "bytes": 11324
+    },
+    {
+     "path": "cases/p53-chip/cellosaurus_excerpt_57.0.txt.gz",
+     "kind": "Cellosaurus excerpt",
+     "sha256": "93424f0e14791067be7b5eb22ae91b9a60617b2e82f69e83cfc2b5b500b38616",
+     "bytes": 19118
+    },
+    {
+     "path": "cases/p53-chip/release-info.json",
+     "kind": "Cellosaurus release",
+     "sha256": "48e37d2b78646f1e651b2f457efb94d32472ee6f101a835dcb501863cdf3ec5c",
+     "bytes": 953
+    },
+    {
+     "path": "cases/p53-chip/tokens_cellosaurus_57.0.json",
+     "kind": "token rows",
+     "sha256": "864c8eac132379ad867e4d315a85280510492eb9d8a28061f15ce5ea17d8f0ed",
+     "bytes": 1724
+    },
+    {
+     "path": "cases/p53-chip/outputs/judge_fischer2015.json",
+     "kind": "output",
+     "sha256": "c125ff32fbed824e4e84f3b9761fc0ae18d7786f77b1b2672214bdd0a9a5408d",
+     "bytes": 82716
+    },
+    {
+     "path": "cases/p53-chip/outputs/judge_hoffman2002.json",
+     "kind": "output",
+     "sha256": "eabda52a327ceb8c07f0be0a95fc9e060b50cb9ed148ef8ac7b9e671a39aadb5",
+     "bytes": 43954
+    },
+    {
+     "path": "cases/p53-chip/outputs/judge_stclair2004.json",
+     "kind": "output",
+     "sha256": "280a52b43e61e6a2a00478fcd01d8a92cbe8a39f7f6503a918a82e39618e1300",
+     "bytes": 5641
+    },
+    {
+     "path": "cases/p53-chip/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "94582ca8e9a78de67d2e978c149086ab67b9605e182cf75a607dc89f30aa439d",
+     "bytes": 111944
+    },
+    {
+     "path": "cases/p53-chip/outputs/withdraw_cellosaurus_CVCL_0291.json",
+     "kind": "output",
+     "sha256": "52f4efc99b8fb61d1d3d5b24f1a54c441e7c6bb2e64bbf6ee848fa2bab37f4aa",
+     "bytes": 21468
+    },
+    {
+     "path": "cases/p53-chip/outputs/withdraw_chip_contract.json",
+     "kind": "output",
+     "sha256": "505752bf8e669336d19cb53772a4fd1cf512af39204c3ee7f1f26bf737dc8b20",
+     "bytes": 21178
+    },
+    {
+     "path": "cases/p53-chip/outputs/withdraw_hyperchipable_defeater.json",
+     "kind": "output",
+     "sha256": "9176afccf83d65ffd8ac8a60cff369e3e95e551118df15b60de178501e72ceee",
+     "bytes": 21220
+    },
+    {
+     "path": "cases/p53-chip/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "b9aa3da5e021ff014c634e22e3a89d1304498d8bc7f1d8c7fec613ce35bd9191",
+     "bytes": 9670
+    },
+    {
+     "path": "cases/p53-chip/outputs/withdraw_occupancy_defeater.json",
+     "kind": "output",
+     "sha256": "5bcabfc8e3098ffe4e94701d19ab89fe35b8794ffa63c468122c2a2ce4a51a66",
+     "bytes": 21220
+    },
+    {
+     "path": "cases/p53-chip/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "570e9e0940b15352bf20d5faa35d03234dee9b443bbd2fbdc01bc870fa6195b8",
+     "bytes": 1593
+    },
+    {
+     "path": "cases/p53-chip/commands.sh",
+     "kind": "commands",
+     "sha256": "38f6a62ffb004dadedb36cc96cbf0604cbcc112892f00249c196c1c83acabbfa",
+     "bytes": 1978
+    },
+    {
+     "path": "cases/p53-chip/README.txt",
+     "kind": "readme",
+     "sha256": "d822e1c5b35ade85bd40a9e5ed716c8c2744d78e54af01dfdf6439cfc8e89e1c",
+     "bytes": 992
+    },
+    {
+     "path": "data/cases/p53-chip.json",
+     "kind": "site data",
+     "sha256": "ca73395a03ce6e2ec718df9b9ca295ad490abdb59c89563e948d1d553c818821",
+     "bytes": 29690
+    },
+    {
+     "path": "data/cases/p53-chip.certificates.json",
+     "kind": "site data",
+     "sha256": "aa7989eb6204050a925ee3df80dd73127438c1a0d26d3562e942e69057f6ccc5",
+     "bytes": 5812
+    },
+    {
+     "path": "data/cases/p53-chip.digests.json",
+     "kind": "site data",
+     "sha256": "3f52357ab76d21b9e5d22dd6a10ae0e6c0859845d37bcc5bf03bb27c4414243d",
+     "bytes": 1175
+    },
+    {
+     "path": "data/cases/p53-chip.cli.json",
+     "kind": "CLI text data",
+     "sha256": "cf3fe44a7c0a31a09fdc158bc57476c50873fded0dab0e167da82d84ef250341",
+     "bytes": 1093
+    },
+    {
+     "path": "data/cases/p53-chip.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "3025f1a0853440a7a86360cd9e31e055e50ebe66746917e492f1bcf16602cf7c",
+     "bytes": 30302
+    },
+    {
+     "path": "data/cases/p53-chip.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "0acbee81bb43b26bd3d72b99d3aae0e1cb93ab86a6ff80e3cb31bbdc56ac95fd",
+     "bytes": 628
+    }
+   ]
+  },
+  {
+   "slug": "ptc124",
+   "order": 3,
+   "title": "PTC124 and the firefly luciferase reporter",
+   "page": "cases/ptc124.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "welch2007",
+     "citation": "Welch EM et al., Nature 447, 87-91 (2007)",
+     "year": 2007,
+     "pmid": "17450125",
+     "doi": "10.1038/nature05756",
+     "read": "abstract, with the assay described in Auld et al. 2009 and McElroy et al. 2013"
+    },
+    {
+     "id": "mcelroy2013",
+     "citation": "McElroy SP et al., PLoS Biol 11, e1001593 (2013)",
+     "year": 2013,
+     "pmid": "23824517",
+     "doi": "10.1371/journal.pbio.1001593",
+     "read": "full text"
+    }
+   ],
+   "commands": {
+    "folder": "cases/ptc124/",
+    "graph": {
+     "asis|library": "formalbio graph record_welch2007.json --outside-l1 --out graph_asis.json",
+     "m2013|library": "formalbio graph record_welch2007.json record_mcelroy2013.json --outside-l1 --out graph_m2013.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "def0": "--defeater MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0",
+     "eic": "--condition MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+     "card": "--contract MEAS-TRANSCRIPTIONAL-REPORTER"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/ptc124/record_mcelroy2013.json",
+     "kind": "record",
+     "sha256": "1069d041794094ead7d1c62ebffdf826469aedf387185be0ee4d13e2035a1148",
+     "bytes": 8270
+    },
+    {
+     "path": "cases/ptc124/record_welch2007.json",
+     "kind": "record",
+     "sha256": "bbb3448b0c7345a1c459c754852920cf697ac2a75bda0be4a49f732f4157be83",
+     "bytes": 37977
+    },
+    {
+     "path": "cases/ptc124/outputs/judge_mcelroy2013.json",
+     "kind": "output",
+     "sha256": "809889fab41e5b64c9b7fb935eb4e00da61e2d9167802fbd11abeb2d0ccdafcb",
+     "bytes": 36445
+    },
+    {
+     "path": "cases/ptc124/outputs/judge_welch2007.json",
+     "kind": "output",
+     "sha256": "b951a5f426c86b0545fb2e9f5de9047f8361abd6b2165dccc47aeb117d0e6844",
+     "bytes": 318590
+    },
+    {
+     "path": "cases/ptc124/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "02732191c5a0d1126d768b2440d8410e6741e324fd27402bb00c576fca83923a",
+     "bytes": 235053
+    },
+    {
+     "path": "cases/ptc124/outputs/withdraw_both_fluc_stabilisation.json",
+     "kind": "output",
+     "sha256": "d2afecf3ec2a7e53faadd8590a413201cebd9d4d1d0aa593dab339636563a874",
+     "bytes": 45917
+    },
+    {
+     "path": "cases/ptc124/outputs/withdraw_enzyme_interference_condition.json",
+     "kind": "output",
+     "sha256": "e73a31e623184236561daf5875f10072f8dc9512a8fa77383d9f89293da66ce0",
+     "bytes": 37177
+    },
+    {
+     "path": "cases/ptc124/outputs/withdraw_fluc_stabilisation_defeater.json",
+     "kind": "output",
+     "sha256": "6934f697510e5be290be81815724dd5c081af68cd04ecfea3c65b3b7b5364244",
+     "bytes": 37129
+    },
+    {
+     "path": "cases/ptc124/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "32eebf9171cdb2a926802e4ae960613e84636364a8a3c2ba28e9df124db846ad",
+     "bytes": 11677
+    },
+    {
+     "path": "cases/ptc124/outputs/withdraw_reporter_contract.json",
+     "kind": "output",
+     "sha256": "91128bbb663f9f17d16f7e327821fd56e874d7da1bd60932e21ae95df35a013f",
+     "bytes": 38796
+    },
+    {
+     "path": "cases/ptc124/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "acdfa4bbc376f42d14b13b1b902752f886630382c72d60ef913d5a182aadc013",
+     "bytes": 1498
+    },
+    {
+     "path": "cases/ptc124/commands.sh",
+     "kind": "commands",
+     "sha256": "4b941e2927f1344a42cc177683196c01c56c836510c9f22ee246f6ce2f1fba23",
+     "bytes": 2652
+    },
+    {
+     "path": "cases/ptc124/README.txt",
+     "kind": "readme",
+     "sha256": "b42310fb21a1fcfb6bce3e31f7b49e169dc8079ce6bfcc5b59a6cd7741ab3d4b",
+     "bytes": 899
+    },
+    {
+     "path": "data/cases/ptc124.json",
+     "kind": "site data",
+     "sha256": "d63e3c33ebc6dfae49586ca7cae57151e30a35a0c3c770518fcc256b679a97cd",
+     "bytes": 39586
+    },
+    {
+     "path": "data/cases/ptc124.certificates.json",
+     "kind": "site data",
+     "sha256": "9bbf198041569a87d79e0a9c210d2baaaf1ab681cef7e58eb06c49db59721c95",
+     "bytes": 9667
+    },
+    {
+     "path": "data/cases/ptc124.digests.json",
+     "kind": "site data",
+     "sha256": "c3348cc12491cd69bbdeb8da059f4c59ed43c0165602f15473c4fe22a8d2fd4c",
+     "bytes": 1171
+    },
+    {
+     "path": "data/cases/ptc124.cli.json",
+     "kind": "CLI text data",
+     "sha256": "7c34748dc1866b45d3bf5cf6c61764aec64130e4550dd8e4acb46013290108cc",
+     "bytes": 1847
+    },
+    {
+     "path": "data/cases/ptc124.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "fa55b536e207bec0b2d1c3bc7707137006864d25bdf4c933a1c20a1527316a33",
+     "bytes": 28421
+    },
+    {
+     "path": "data/cases/ptc124.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "56540082d6d8a5c69479d1a2ac9b4c663dae6676b0bf48b60c337746aef9b91c",
+     "bytes": 703
+    }
+   ]
+  },
+  {
+   "slug": "melk",
+   "order": 4,
+   "title": "MELK as a basal-like breast cancer dependency",
+   "page": "cases/melk.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "wang2014",
+     "citation": "Wang Y et al., eLife 3, e01763 (2014)",
+     "year": 2014,
+     "pmid": "24844244",
+     "doi": "10.7554/eLife.01763",
+     "read": "full text"
+    }
+   ],
+   "commands": {
+    "folder": "cases/melk/",
+    "graph": {
+     "asis|library": "formalbio graph record_wang2014.json --tokens tokens_cellosaurus_57.0.json --outside-l1 --out graph_asis.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "hp": "--defeater PERT-SHRNA/defeater/3",
+     "so": "--defeater PERT-SECOND-REAGENT/defeater/0",
+     "cmp": "--defeater PERT-CHEM-INHIBITOR/defeater/0",
+     "tt": "--defeater STAT-STUDENT-T/defeater/2",
+     "gr": "--defeater MEAS-PROLIFERATION-DEATH/defeater/0",
+     "prob": "--problematic"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/melk/record_wang2014.json",
+     "kind": "record",
+     "sha256": "9d754d3630a301826979ba444492aa0dcb884c46d60318a807886499442d7fa5",
+     "bytes": 142097
+    },
+    {
+     "path": "cases/melk/cellosaurus_excerpt_57.0.txt.gz",
+     "kind": "Cellosaurus excerpt",
+     "sha256": "b1a71510d72af203e71231cf88ea39242694f060053dabebd5ce143bb93b254e",
+     "bytes": 9058
+    },
+    {
+     "path": "cases/melk/release-info.json",
+     "kind": "Cellosaurus release",
+     "sha256": "745078f9c022da60c25c1055cfe65510a99d8c43ec8594e7c7de6e5bcaef8ba4",
+     "bytes": 1211
+    },
+    {
+     "path": "cases/melk/tokens_cellosaurus_57.0.json",
+     "kind": "token rows",
+     "sha256": "90218e2e716ff22256e93504bd3862c768a5e78fda7962e83b9f10c755c3a7a7",
+     "bytes": 186
+    },
+    {
+     "path": "cases/melk/outputs/judge_wang2014.json",
+     "kind": "output",
+     "sha256": "f1394d0c9f836057ae58329fd703348f2befac9a68e1cdd9b7cd93e385e40aac",
+     "bytes": 1107390
+    },
+    {
+     "path": "cases/melk/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "a8949c9cde049a9f895aef94ac28497573f63264f4bc311823dddf5e54781e03",
+     "bytes": 1885819
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_compound_offtarget_defeater.json",
+     "kind": "output",
+     "sha256": "353c1bed83aabae96ccfd378d4cac1c71ba611c44e7d721b7260c950d71853ea",
+     "bytes": 77659
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_fitness_as_phenotype_defeater.json",
+     "kind": "output",
+     "sha256": "344c3a0a6969cf6cfb318454d1fb5a7a36d37d91d196012596bae0fd6b73bed1",
+     "bytes": 438367
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_hairpin_and_shared_offtarget.json",
+     "kind": "output",
+     "sha256": "511b19f4c27b92466d8cd1af111b25b419faf26c0b85b076498138c7b259d962",
+     "bytes": 330472
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_hairpin_offtarget_defeater.json",
+     "kind": "output",
+     "sha256": "68337b3d5fd02fd3cb24c86098400704ddad9d9367492ceca9367713b1ca1615",
+     "bytes": 330372
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "bb36dbfcb96f1c8bfd8e3afcc39803a4df86f62ed17c69165d342f24acffbee2",
+     "bytes": 44625
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_later_work_combined.json",
+     "kind": "output",
+     "sha256": "2e3f9a469cbaf1c1c0cc98ce7f6b88105faa5c39a53689debdb66e1a5e2e5e92",
+     "bytes": 363267
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_problematic_lines.json",
+     "kind": "output",
+     "sha256": "f306a9d0c84ac2bc89b330230e095b9538735c408e26349410cd929c8ac96721",
+     "bytes": 44624
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_shared_offtarget_defeater.json",
+     "kind": "output",
+     "sha256": "8e52e9231adaa7d0770059787785ec4dfe008a08e221fa7bdfda8d61e1f56200",
+     "bytes": 313092
+    },
+    {
+     "path": "cases/melk/outputs/withdraw_technical_repeats_defeater.json",
+     "kind": "output",
+     "sha256": "54a8322806d8ce10db15fb82890d3ce071b3cadbf0b34450356a98567f030e76",
+     "bytes": 44703
+    },
+    {
+     "path": "cases/melk/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "9aaef9ba381fc12a7ed83939006aa78b28cc1147f6b4fefffab1cecacb175a92",
+     "bytes": 6177
+    },
+    {
+     "path": "cases/melk/commands.sh",
+     "kind": "commands",
+     "sha256": "3dd35400291ab900cd8eda3c97b199f0dc2c1bbca8aec79d112fd6b1c359220a",
+     "bytes": 2085
+    },
+    {
+     "path": "cases/melk/README.txt",
+     "kind": "readme",
+     "sha256": "93f60dc56e53abf753d86c4c25418a42f2dcfe0047c128671b4257fd44aaeb7f",
+     "bytes": 992
+    },
+    {
+     "path": "data/cases/melk.json",
+     "kind": "site data",
+     "sha256": "2f367b104b8771fe39f6097a9e92c92fb7bd0815e0bc2fd718f8c7c8d7115904",
+     "bytes": 45365
+    },
+    {
+     "path": "data/cases/melk.certificates.json",
+     "kind": "site data",
+     "sha256": "64c304291194df8f0be8f239c40bb64826e12b387bf03c5ee9f3507d1d83e9cc",
+     "bytes": 22917
+    },
+    {
+     "path": "data/cases/melk.digests.json",
+     "kind": "site data",
+     "sha256": "5203dca2592a8250910150c21f1bbd811b2736e1ef5b881d61de128b82da8c20",
+     "bytes": 4383
+    },
+    {
+     "path": "data/cases/melk.cli.json",
+     "kind": "CLI text data",
+     "sha256": "41eaaf9aaa625abe764098c9595e6661c2079ab7ce71ab07369082797da6151c",
+     "bytes": 2530
+    },
+    {
+     "path": "data/cases/melk.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "380705ad15516f754fa47410f8992c3a96a9c75d1863dd2ac2da7266f07e0d1b",
+     "bytes": 78947
+    },
+    {
+     "path": "data/cases/melk.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "95e6fb67385a66d40b1a4194a6054c0ba955513b523d77d89f5b347860d19be6",
+     "bytes": 912
+    }
+   ]
+  },
+  {
+   "slug": "er-beta",
+   "order": 5,
+   "title": "One antibody clone under two papers",
+   "page": "cases/er-beta.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "novelli2008",
+     "citation": "Novelli F et al., Breast Cancer Res 10, R74 (2008)",
+     "year": 2008,
+     "pmid": "18771580",
+     "doi": "10.1186/bcr2139",
+     "read": "full text"
+    },
+    {
+     "id": "reese2014",
+     "citation": "Reese JM et al., BMC Cancer 14, 749 (2014)",
+     "year": 2014,
+     "pmid": "25288324",
+     "doi": "10.1186/1471-2407-14-749",
+     "read": "full text"
+    }
+   ],
+   "commands": {
+    "folder": "cases/er-beta/",
+    "graph": {
+     "asis|library": "formalbio graph record_novelli2008.json record_reese2014.json --tokens tokens_agent_asserted.json --outside-l1 --out graph_asis.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "cppg": "--token antibody_clone:PPG5-10",
+     "c14c8": "--token antibody_clone:14C8",
+     "aval": "--condition MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+     "xr": "--defeater MEAS-IMMUNOSTAINING/defeater-topic/cross_reactivity",
+     "prob": "--problematic"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/er-beta/record_novelli2008.json",
+     "kind": "record",
+     "sha256": "b367702c63b1046ba0b295fc3bbe1c1346aed9fde483b1488e93a296907c6125",
+     "bytes": 16609
+    },
+    {
+     "path": "cases/er-beta/record_reese2014.json",
+     "kind": "record",
+     "sha256": "d3af1e0a16bfb7d26bd337489fa309a46185c79fa68750625ad5e35c304ae161",
+     "bytes": 14069
+    },
+    {
+     "path": "cases/er-beta/tokens_agent_asserted.json",
+     "kind": "token rows",
+     "sha256": "c73d76b1c57fc71b36690cb0396bcf209b6bb8c4ee9f07855282c6af4adf81ca",
+     "bytes": 1500
+    },
+    {
+     "path": "cases/er-beta/outputs/judge_novelli2008.json",
+     "kind": "output",
+     "sha256": "08cd1db0de04b56ecfbd07d2dd96407a1ec9326d6a70601a209db887a052c8fe",
+     "bytes": 37695
+    },
+    {
+     "path": "cases/er-beta/outputs/judge_reese2014.json",
+     "kind": "output",
+     "sha256": "42a165eb90e56f367bb3c5218dc676e37e57cacb0875f33b071ee3837b1b73f6",
+     "bytes": 53785
+    },
+    {
+     "path": "cases/er-beta/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "50339ea8a3065a95e2c9e43d2d169af219aece41cea9a5f82d6ea4f91e38909d",
+     "bytes": 113923
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_condition_antibody_validation.json",
+     "kind": "output",
+     "sha256": "d396e210ae33bccc884933cc6a27bf01f83803b7c0dec10f5670d0c8d3b41ba3",
+     "bytes": 31728
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_defeater_cross_reactivity.json",
+     "kind": "output",
+     "sha256": "076785c2dfb60aff36988edd449473ca300bdd3fac3a7384ad053977f01fbc0e",
+     "bytes": 31718
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "e4faca7790d937aed08ce8dcda4211008cca17c91a05283bbb4f072cf0f0ed72",
+     "bytes": 10577
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_problematic.json",
+     "kind": "output",
+     "sha256": "92b13b26df99496314b735ee39f1b251dc5a0e4e41291808701ef9decd28abda",
+     "bytes": 10576
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_token_14c8.json",
+     "kind": "output",
+     "sha256": "b671582584314c9ffc96d28a1efa5e06c9020371542c038cce625f588dcc9fde",
+     "bytes": 10643
+    },
+    {
+     "path": "cases/er-beta/outputs/withdraw_token_ppg510.json",
+     "kind": "output",
+     "sha256": "b1c85dcc687e3ef970ea0a2fe673306e79b693727011565ebeae53b68ee555ae",
+     "bytes": 31640
+    },
+    {
+     "path": "cases/er-beta/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "56f0fe1fb8d451db36285d4d1717f0b6e967326a5224ed2b50d5c0a08b6992d9",
+     "bytes": 3137
+    },
+    {
+     "path": "cases/er-beta/commands.sh",
+     "kind": "commands",
+     "sha256": "2032fdb78413ddf5f6952b27dcc3b5ba6dd0445a80d0616e161d094d6b5ba7fd",
+     "bytes": 2054
+    },
+    {
+     "path": "cases/er-beta/README.txt",
+     "kind": "readme",
+     "sha256": "8f4ee71e1337710e9e2607d79c10a59a406973708d9ff9cf28c1f72372b6c447",
+     "bytes": 892
+    },
+    {
+     "path": "data/cases/er-beta.json",
+     "kind": "site data",
+     "sha256": "967f5c92478eec76f5abbe277340c2a66280470f510871d8e05696587b528a0e",
+     "bytes": 22691
+    },
+    {
+     "path": "data/cases/er-beta.certificates.json",
+     "kind": "site data",
+     "sha256": "ed101f3d642989f1341c4214fcc43f5b0de1689a6bc1c765ca68a3f99c457482",
+     "bytes": 3383
+    },
+    {
+     "path": "data/cases/er-beta.digests.json",
+     "kind": "site data",
+     "sha256": "ff8a98fb91a51c1562a438f5149c2b6fdc8acc5e7b6b3082e5bcb1eed8dec807",
+     "bytes": 2245
+    },
+    {
+     "path": "data/cases/er-beta.cli.json",
+     "kind": "CLI text data",
+     "sha256": "8aafb09eaddca91dd1c55a0ee255e6dc5b128b7b3bc3fac2c78f6a2d24925b28",
+     "bytes": 1037
+    },
+    {
+     "path": "data/cases/er-beta.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "39dc0da5b20ce7eb6ef8a9f517d2b94bb81728b554fa2293244cbcc7954fd74d",
+     "bytes": 20495
+    },
+    {
+     "path": "data/cases/er-beta.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "1b7b12c25379fc3e75aa785a1e30e7d3e967f4aad6ee6213fe214899b006544b",
+     "bytes": 550
+    }
+   ]
+  },
+  {
+   "slug": "mda-mb-435",
+   "order": 6,
+   "title": "Breast metastasis-suppressor claims made in a melanoma line",
+   "page": "cases/mda-mb-435.html",
+   "label": "EXPLORATORY",
+   "papers": [
+    {
+     "id": "lee1996",
+     "citation": "Lee JH et al., J Natl Cancer Inst 88:1731",
+     "year": 1996,
+     "pmid": "8944003",
+     "doi": "10.1093/jnci/88.23.1731",
+     "read": "PubMed abstract"
+    },
+    {
+     "id": "lee1997",
+     "citation": "Lee JH and Welch DR, Cancer Res 57:2384",
+     "year": 1997,
+     "pmid": "9192814",
+     "doi": null,
+     "read": "PubMed abstract"
+    },
+    {
+     "id": "seraj2000",
+     "citation": "Seraj MJ et al., Cancer Res 60:2764",
+     "year": 2000,
+     "pmid": "10850410",
+     "doi": null,
+     "read": "PubMed abstract"
+    },
+    {
+     "id": "shevde2002",
+     "citation": "Shevde LA et al., Exp Cell Res 273:229",
+     "year": 2002,
+     "pmid": "11822878",
+     "doi": "10.1006/excr.2001.5452",
+     "read": "PubMed abstract"
+    }
+   ],
+   "commands": {
+    "folder": "cases/mda-mb-435/",
+    "graph": {
+     "asis|library": "formalbio graph record_lee1996.json record_lee1997.json record_seraj2000.json record_shevde2002.json --tokens tokens_cellosaurus_57.0.json --outside-l1 --out graph_asis.json"
+    },
+    "withdraw": "formalbio withdraw graph_{variant}.json",
+    "flags": {
+     "prob": "--problematic",
+     "c435": "--token cellosaurus:CVCL_0417",
+     "c231": "--token cellosaurus:CVCL_0062",
+     "c8161": "--token cellosaurus:CVCL_6813",
+     "cmeljuso": "--token cellosaurus:CVCL_1403",
+     "c81619": "--token cellosaurus:CVCL_0196",
+     "card": "--contract PERT-OVEREXPRESSION",
+     "mid": "--condition PERT-OVEREXPRESSION/topic/material_identity_and_integrity"
+    },
+    "mcp_arguments": {
+     "token": "fail_tokens",
+     "contract": "withdraw_contracts",
+     "condition": "fail_conditions",
+     "defeater": "assert_defeaters",
+     "problematic": "problematic"
+    }
+   },
+   "files": [
+    {
+     "path": "cases/mda-mb-435/record_lee1996.json",
+     "kind": "record",
+     "sha256": "6edd70429c7c5f8c9810187495d876d49641fbf9efe7381ffe53f78bd9f5f0ff",
+     "bytes": 9202
+    },
+    {
+     "path": "cases/mda-mb-435/record_lee1997.json",
+     "kind": "record",
+     "sha256": "56b2ce8ac8f24350dad5d67c9fcad331db00ffd9814403670e7e6c0a572b5953",
+     "bytes": 22891
+    },
+    {
+     "path": "cases/mda-mb-435/record_seraj2000.json",
+     "kind": "record",
+     "sha256": "7bb85dd9dbe6f60ffb468e1ea56929fc70bb7db5f058325902f54a80bc5a7b04",
+     "bytes": 35118
+    },
+    {
+     "path": "cases/mda-mb-435/record_shevde2002.json",
+     "kind": "record",
+     "sha256": "bc8d6a6c7e96fcd4ebafec9e16a57a1ab475a0a730097b59cbddee4be6945243",
+     "bytes": 14756
+    },
+    {
+     "path": "cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz",
+     "kind": "Cellosaurus excerpt",
+     "sha256": "d5aa337a20b320601269b9aa76ba1247294acb5fd2fd8f235206875458918ed8",
+     "bytes": 8642
+    },
+    {
+     "path": "cases/mda-mb-435/release-info.json",
+     "kind": "Cellosaurus release",
+     "sha256": "bc0ead01bb86632325e85ad1fc1365b0488c6e8457b4252c4374fa14262b6870",
+     "bytes": 1377
+    },
+    {
+     "path": "cases/mda-mb-435/tokens_cellosaurus_57.0.json",
+     "kind": "token rows",
+     "sha256": "f022b393775fdf522ed5e5bbdc328a6416922d0a4586e99e910793e453e89fe1",
+     "bytes": 12148
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/resolve_tokens.json",
+     "kind": "output",
+     "sha256": "5f7e11b879aab82e44b44c16cffa91534e7e3f31f3b587780442eb428bab1625",
+     "bytes": 10570
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/judge_lee1996.json",
+     "kind": "output",
+     "sha256": "b6b48871b3d3a76ddb3702382b0c0e92ab867817f1402378e01b022aafe72650",
+     "bytes": 78287
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/judge_lee1997.json",
+     "kind": "output",
+     "sha256": "ccafc2d0b2ba6a9c3ad749ec29997f2923d1246056c54b615cf4625c28e95aa7",
+     "bytes": 224155
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/judge_seraj2000.json",
+     "kind": "output",
+     "sha256": "793b3e650b848a6cf8e08d33d6a480991a7d6f62c1d6a711ed5e849ae3d1b536",
+     "bytes": 338359
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/judge_shevde2002.json",
+     "kind": "output",
+     "sha256": "9559993fbff49b2a9dd46b6c746d6ec7e442cefb71e26e41c12c57e39163bdb5",
+     "bytes": 154123
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/graph_asis.json",
+     "kind": "output",
+     "sha256": "e13e9424ba6cfd1658a66eddc95d307786c2e3e29eb2461ce8cf1ea2ef431e9d",
+     "bytes": 593021
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_breast_lines.json",
+     "kind": "output",
+     "sha256": "37c049a5c511fa1146a111d805981f47c218315c5aca3e83eca5889e49e40eea",
+     "bytes": 92612
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_cellosaurus_CVCL_0417.json",
+     "kind": "output",
+     "sha256": "7ec12547d0a2a34fbd61ce4b55c9d5009d3764e806b6c85f8e2b93ed0dac1815",
+     "bytes": 88629
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_condition_material_identity.json",
+     "kind": "output",
+     "sha256": "66cb9db5725e377b2261514c4393d9a1a120a8b5c4fa6cbf47bb6eb5d93623b3",
+     "bytes": 91308
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_idle.json",
+     "kind": "output",
+     "sha256": "0d6767cb863c9760b1caf0674aadcdaa3e7542e61924cc42e0f5ffa1e698bdd4",
+     "bytes": 24039
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_overexpression_contract.json",
+     "kind": "output",
+     "sha256": "3eb77cb550aa799d7e1a10e8f6e9461a7c9a1f58dc4ecec2f6e13bafbe9b77ed",
+     "bytes": 91212
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/withdraw_problematic.json",
+     "kind": "output",
+     "sha256": "34f1ac5eb6c15fd119ea956fd8c72bfb4642ed5156161e162815e119eed9482f",
+     "bytes": 88593
+    },
+    {
+     "path": "cases/mda-mb-435/outputs/states.sha256",
+     "kind": "state digests",
+     "sha256": "e0669835c287f9b832a6d8d85648e8c77d84315f926295860ea7f64163202c6f",
+     "bytes": 27905
+    },
+    {
+     "path": "cases/mda-mb-435/commands.sh",
+     "kind": "commands",
+     "sha256": "0c0aaf04dd27bc23a7cff693b858020fc6517e474700bced37ede7adbe678e2b",
+     "bytes": 2300
+    },
+    {
+     "path": "cases/mda-mb-435/README.txt",
+     "kind": "readme",
+     "sha256": "0f8b67d8e4ab2c57592821cd936e8a8e7c1b05d25be913ec26b1419f88ea0f7c",
+     "bytes": 1006
+    },
+    {
+     "path": "data/cases/mda-mb-435.json",
+     "kind": "site data",
+     "sha256": "189cd93c95660055bd29951a2a66389a8507a0e3be251804f35d91af06a3e054",
+     "bytes": 59378
+    },
+    {
+     "path": "data/cases/mda-mb-435.certificates.json",
+     "kind": "site data",
+     "sha256": "a6cfd9e785cf22c204be1bdfb2b63caca9ed7c4d3611891203d053bdbf115169",
+     "bytes": 11356
+    },
+    {
+     "path": "data/cases/mda-mb-435.digests.json",
+     "kind": "site data",
+     "sha256": "92e66423889f1037449f3108a8c1557aebd793f0f7010c102c88a995150419c9",
+     "bytes": 17259
+    },
+    {
+     "path": "data/cases/mda-mb-435.cli.json",
+     "kind": "CLI text data",
+     "sha256": "f51242be3ebfd1c859450179825d64694c1c84fa9404ef43c403f088ed28ce98",
+     "bytes": 2085
+    },
+    {
+     "path": "data/cases/mda-mb-435.live.json",
+     "kind": "Recompute inputs",
+     "sha256": "d45712366b10595f01e7d815c5f314163a62f92bc6bd66d94a1baeab2ac3b2ed",
+     "bytes": 57908
+    },
+    {
+     "path": "data/cases/mda-mb-435.minsets.json",
+     "kind": "minimal sets",
+     "sha256": "caa098a24d4a3c4dadfa1da07daa118eb587e617cde227070529e63aa8fec5cc",
+     "bytes": 933
+    },
+    {
+     "path": "data/cases/mda-mb-435.calls.json",
+     "kind": "call log",
+     "sha256": "56092df70de3ffed1dd0a8304962205de57b6dd9b83651ac790b5765e8bf58cf",
+     "bytes": 18047
+    }
+   ],
+   "calls": {
+    "question": "Which conclusions in these four papers rested on a cell line that Cellosaurus flags?",
+    "question_label": "question written for this page",
+    "digest_rule": "Each sha256 is that of the result as JSON with sorted keys, no spaces and UTF-8 text.",
+    "calls": [
+     {
+      "tool": "resolve_tokens",
+      "arguments": {
+       "cellosaurus_path": "cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz",
+       "paper_taxa": [
+        "9606"
+       ],
+       "record_paths": [
+        "cases/mda-mb-435/record_lee1996.json",
+        "cases/mda-mb-435/record_lee1997.json",
+        "cases/mda-mb-435/record_seraj2000.json",
+        "cases/mda-mb-435/record_shevde2002.json"
+       ]
+      },
+      "cli": "formalbio tokens cases/mda-mb-435/record_lee1996.json cases/mda-mb-435/record_lee1997.json cases/mda-mb-435/record_seraj2000.json cases/mda-mb-435/record_shevde2002.json --cellosaurus cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz --json",
+      "python": "formalbio.tokens.resolve_record_tokens(record, formalbio.tokens.load_cellosaurus('cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz'), paper_taxa=['9606'])",
+      "digest": "d534c07fc6a2c5554a67c4fee4d6420de3a4aa2f30f7353a8651863c24e8e4e3",
+      "output": "cases/mda-mb-435/outputs/resolve_tokens.json",
+      "output_field": "tokens"
+     },
+     {
+      "tool": "judge_record",
+      "arguments": {
+       "profile": "library",
+       "record_path": "cases/mda-mb-435/record_lee1996.json"
+      },
+      "cli": "formalbio judge cases/mda-mb-435/record_lee1996.json --json",
+      "python": "formalbio.judge(record).to_json()",
+      "digest": "f19a90ce43afe2ca5eac9445e8126de9f4586868ea56c8d27c10e519d3366f2d",
+      "output": "cases/mda-mb-435/outputs/judge_lee1996.json",
+      "output_field": null
+     },
+     {
+      "tool": "judge_record",
+      "arguments": {
+       "profile": "library",
+       "record_path": "cases/mda-mb-435/record_lee1997.json"
+      },
+      "cli": "formalbio judge cases/mda-mb-435/record_lee1997.json --json",
+      "python": "formalbio.judge(record).to_json()",
+      "digest": "ae01565c53410a4f65260e86b0e4f44cfb230668c8e40cbde951066fb86845c0",
+      "output": "cases/mda-mb-435/outputs/judge_lee1997.json",
+      "output_field": null
+     },
+     {
+      "tool": "judge_record",
+      "arguments": {
+       "profile": "library",
+       "record_path": "cases/mda-mb-435/record_seraj2000.json"
+      },
+      "cli": "formalbio judge cases/mda-mb-435/record_seraj2000.json --json",
+      "python": "formalbio.judge(record).to_json()",
+      "digest": "3a89a29704641ff3074e681afed9746394719261ebb89e0076dfaee388a409ef",
+      "output": "cases/mda-mb-435/outputs/judge_seraj2000.json",
+      "output_field": null
+     },
+     {
+      "tool": "judge_record",
+      "arguments": {
+       "profile": "library",
+       "record_path": "cases/mda-mb-435/record_shevde2002.json"
+      },
+      "cli": "formalbio judge cases/mda-mb-435/record_shevde2002.json --json",
+      "python": "formalbio.judge(record).to_json()",
+      "digest": "8ffd98f20530c3e8d8484e21f4037248cac11f350495d86c77aa94c381b8b041",
+      "output": "cases/mda-mb-435/outputs/judge_shevde2002.json",
+      "output_field": null
+     },
+     {
+      "tool": "build_graph",
+      "arguments": {
+       "outside_l1": true,
+       "profile": "library",
+       "record_paths": [
+        "cases/mda-mb-435/record_lee1996.json",
+        "cases/mda-mb-435/record_lee1997.json",
+        "cases/mda-mb-435/record_seraj2000.json",
+        "cases/mda-mb-435/record_shevde2002.json"
+       ],
+       "token_rows_path": "cases/mda-mb-435/tokens_cellosaurus_57.0.json"
+      },
+      "cli": "formalbio graph cases/mda-mb-435/record_lee1996.json cases/mda-mb-435/record_lee1997.json cases/mda-mb-435/record_seraj2000.json cases/mda-mb-435/record_shevde2002.json --tokens cases/mda-mb-435/tokens_cellosaurus_57.0.json --outside-l1 --out graph.json",
+      "python": "formalbio.build_graph(records, tokens=rows, include_outside_l1=True).to_json()",
+      "digest": "0e8f4bafe6cb5bd2974b1c24e5945c4ed8ae33106ff2f8f4c57582b884fce5b0",
+      "output": "cases/mda-mb-435/outputs/graph_asis.json",
+      "output_field": null
+     },
+     {
+      "tool": "withdraw",
+      "arguments": {
+       "graph_ref": "the graph_ref of build_graph",
+       "problematic": true
+      },
+      "cli": "formalbio withdraw graph.json --problematic",
+      "python": "formalbio.withdraw(graph, problematic=True).to_json()",
+      "digest": "153774531e86ca1cd7f6795ebe665c27472ea1843077b3107ff584dd7df54298",
+      "output": "cases/mda-mb-435/outputs/withdraw_problematic.json",
+      "output_field": null
+     }
+    ]
+   }
+  }
+ ],
+ "atlas": {
+  "label": "EXPLORATORY",
+  "what": "The site's dependency map of the records it serves: every served case record formalized against the library, with the library on the rim. Records are agent-written reconstructions of published claims.",
+  "papers": [
+   "brennan2000",
+   "gallouzi2000",
+   "mili2004",
+   "hoffman2002",
+   "stclair2004",
+   "fischer2015",
+   "welch2007",
+   "mcelroy2013",
+   "wang2014",
+   "novelli2008",
+   "reese2014",
+   "lee1996",
+   "lee1997",
+   "seraj2000",
+   "shevde2002"
+  ],
+  "controls": [
+   {
+    "id": "prob",
+    "label": "Every line Cellosaurus flags",
+    "whatif": false
+   },
+   {
+    "id": "c231",
+    "label": "MDA-MB-231, a what-if",
+    "whatif": true
+   },
+   {
+    "id": "kchem",
+    "label": "The rules for chemical inhibition",
+    "whatif": false
+   },
+   {
+    "id": "ppg510",
+    "label": "Antibody clone PPG5/10",
+    "whatif": false
+   },
+   {
+    "id": "coippl",
+    "label": "The known post-lysis failure of co-immunoprecipitation",
+    "whatif": false
+   },
+   {
+    "id": "chipocc",
+    "label": "The known occupancy failure of ChIP",
+    "whatif": false
+   }
+  ],
+  "commands": "atlas/commands.sh",
+  "files": [
+   {
+    "path": "atlas/README.txt",
+    "sha256": "eb0f491396bde26a07551c664f429d2305eab5598cd4e6213ead37e78832a02d",
+    "bytes": 1327
+   },
+   {
+    "path": "atlas/commands.sh",
+    "sha256": "38877ca106a97e7000f1c40068a21bd7127bf0fde9a0985f434640803a62daf2",
+    "bytes": 2279
+   },
+   {
+    "path": "atlas/outputs/graph_all.json",
+    "sha256": "b3c767f1ecf856eed12dfb155b9fde8dac5006b989d372d5af14adaeb4439b82",
+    "bytes": 2956599
+   },
+   {
+    "path": "atlas/outputs/graphs.sha256",
+    "sha256": "d2599ef6efbd2e97ce62e52b63304dbe889b26b5c82e35067e97f507cc0888ae",
+    "bytes": 81
+   },
+   {
+    "path": "atlas/outputs/states.sha256",
+    "sha256": "2c28b37092edfaf41308baac85e2e4ea7c8b27e400b464e7aca600a4ea4a3443",
+    "bytes": 6273
+   },
+   {
+    "path": "atlas/outputs/withdraw_all.txt",
+    "sha256": "a1fd5fa5161d5cdbfb8f9e71fb305644ef67fce766c6ff9e8b549d9fb45214d1",
+    "bytes": 6486
+   },
+   {
+    "path": "atlas/outputs/withdraw_c231.txt",
+    "sha256": "3c85cc037f51b0d93d0293daa3d55726d5f5edf6ced1c08b9a655663439c8ca0",
+    "bytes": 6307
+   },
+   {
+    "path": "atlas/outputs/withdraw_chipocc.txt",
+    "sha256": "47dc81c4ff97aa5ecb3212962fc2648f36308cc7929e8639dd21dc15a353027a",
+    "bytes": 6336
+   },
+   {
+    "path": "atlas/outputs/withdraw_coippl.txt",
+    "sha256": "3c956078ffcd7676649e2cd6005df0debb1cfa6abbad4c612d09f61abbe60628",
+    "bytes": 6334
+   },
+   {
+    "path": "atlas/outputs/withdraw_idle.txt",
+    "sha256": "2afb24a474e60c6ffe6768a532678d7fb84ba3e63a391d5cb6e9493f65adf04c",
+    "bytes": 6284
+   },
+   {
+    "path": "atlas/outputs/withdraw_kchem.txt",
+    "sha256": "103e6458d60e37eab947870b002687a4a569cb38fc6f9d29b0c6d4fbcaf11a4d",
+    "bytes": 6305
+   },
+   {
+    "path": "atlas/outputs/withdraw_ppg510.txt",
+    "sha256": "36a2466fd4c678d5e22d087c4a349527ec219e7f177c4b7ab378b34e62968973",
+    "bytes": 6308
+   },
+   {
+    "path": "atlas/outputs/withdraw_prob.txt",
+    "sha256": "85cda9167a421099e663c20ca4583c2ad36eba64c85cdd39980d0680ac27ed9a",
+    "bytes": 6310
+   },
+   {
+    "path": "atlas/records.txt",
+    "sha256": "58597b3cded67b654b7729b5100f9366a94ec8b4c7e0e04ac2d1674fa496d006",
+    "bytes": 608
+   },
+   {
+    "path": "atlas/tokens.json",
+    "sha256": "2848a6fa8045eace2e9b724ccc72bc1aeceb969afe1d37de399e987840dc65ad",
+    "bytes": 14538
+   },
+   {
+    "path": "data/atlas.js",
+    "sha256": "2c40a088198a027116222fd464904b2ab3d9d2d29c7d987b9bbe3f49f57805c2",
+    "bytes": 155955
+   },
+   {
+    "path": "data/atlas.json",
+    "sha256": "e8d3d3ac828f5ee7a4003619f4f7350406f26b2bd0eb3b4d4b7384b8545befe4",
+    "bytes": 155890
+   },
+   {
+    "path": "data/atlas.support.js",
+    "sha256": "015d97d9717b08a9efebd7ee0050b4ee16c663fa57628a00e4ae6a7cf7ad349b",
+    "bytes": 60221
+   },
+   {
+    "path": "data/atlas.support.json",
+    "sha256": "d359666b8d1444a02d4def11dda4b4f8fc44961a42d23233ebbbb80d79efeeab",
+    "bytes": 60149
+   },
+   {
+    "path": "data/atlas.live.js",
+    "sha256": "24b79f50caff95bf3b3522f5bf429efa674d5b0179c111e22539135498f411c6",
+    "bytes": 246990
+   },
+   {
+    "path": "data/atlas.live.json",
+    "sha256": "5980fa7f75282c616f09fdb2ca7a6ac6ec2ef5d3253169282a89fea0dfa34172",
+    "bytes": 246921
+   },
+   {
+    "path": "data/atlas.titles.js",
+    "sha256": "eddb0f58c887051110a6ca5bdf2fb4bd06c4222a1a1c5ee1440bea0b163291d1",
+    "bytes": 12781
+   },
+   {
+    "path": "data/atlas.titles.json",
+    "sha256": "2ef7b31282e2e0d050d9852a6167e9f834f11ac278a1cda3325a01a4ebe4731d",
+    "bytes": 12710
+   }
+  ]
+ },
+ "agents": {
+  "page": "agents.html",
+  "mcp_status": "in formalbio 0.1.0.dev0",
+  "released": true,
+  "version": "0.1.0.dev0",
+  "tools": [
+   "search_contracts",
+   "get_contract",
+   "list_relations",
+   "get_relation_family",
+   "get_record_schema",
+   "get_mapping_prompt",
+   "validate_record",
+   "judge_record",
+   "check_lean_names",
+   "resolve_tokens",
+   "build_graph",
+   "withdraw",
+   "list_examples",
+   "get_example",
+   "explain_license",
+   "get_skill",
+   "get_database_links",
+   "find_rules_for_term",
+   "import_database_rows",
+   "export_evidence",
+   "map_entity_identifiers",
+   "lookup_identifier",
+   "claims_about_identifier"
+  ],
+  "note": "The formalbio tool that agents call is in formalbio 0.1.0.dev0, in the package build served at wheels/formalbio-0.1.0.dev0-py3-none-any.whl (sha256 8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95), with the tools search_contracts, get_contract, list_relations, get_relation_family, get_record_schema, get_mapping_prompt, validate_record, judge_record, check_lean_names, resolve_tokens, build_graph, withdraw, list_examples, get_example, explain_license, get_skill, get_database_links, find_rules_for_term, import_database_rows, export_evidence, map_entity_identifiers, lookup_identifier, claims_about_identifier. Install it with the mcp extra; agents.html gives the commands, the client configurations and the written instructions."
+ },
+ "whole_paper": {
+  "label": "EXPLORATORY",
+  "page": "whole.html",
+  "files": [
+   {
+    "path": "assets/glyphs/whole.svg",
+    "sha256": "9205893e7c6f98ba24a8f16ced69d363c6a472ea0081d5ab3979e8df09b70732",
+    "bytes": 7720,
+    "page": "whole.html"
+   },
+   {
+    "path": "whole/record_lin2017.json",
+    "sha256": "16ff283cf2e94023b7e989c77fb35a0427c1b0ad94dee454532aea1c5000463f",
+    "bytes": 275648,
+    "page": "whole.html"
+   },
+   {
+    "path": "whole/record_wang2014.json",
+    "sha256": "0eb870a4eef93e6130f5a5bf82431fe640e278fc0454f58f4df1ca2220000524",
+    "bytes": 575897,
+    "page": "whole.html"
+   },
+   {
+    "path": "whole/tokens.json",
+    "sha256": "5e8a0b4451dda4ded2f8a09167c43bb9b8217cb38da152902a78a744c91fea14",
+    "bytes": 43347,
+    "page": "whole.html"
+   }
+  ]
+ },
+ "databases": {
+  "page": "databases.html",
+  "label": "DEVELOPMENT",
+  "commit": "03d03075e6aee6aab995b76114dcbc19704041d7",
+  "files": [
+   {
+    "path": "data/databases.json",
+    "label": "DEVELOPMENT",
+    "sha256": "bda319658511cbd9aa77e29963322b3d779177748399b9b97bef34ef19d182cc",
+    "bytes": 90650
+   },
+   {
+    "path": "data/databases_terms.json",
+    "label": "DEVELOPMENT",
+    "sha256": "d3bdf5930e8e471dbb35a572431c3f44898efab0c2d73addb3dc22715f336aab",
+    "bytes": 569248
+   }
+  ],
+  "what": "rules and relations of the library mapped to public ontology terms, from an archived snapshot of the mapping work; the co-immunoprecipitation entries of the page are SIMULATED"
+ }
+}

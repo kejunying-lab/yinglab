@@ -1,0 +1,79 @@
+<!doctype html>
+<html data-theme="light" lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Rules for each technique</title>
+<meta name="description" content="Search the rules for each technique in formalbio's library and read one technique's rules: what it supports, its conditions, standing assumptions and known failures.">
+<!-- build:site-meta --><link rel="icon" href="data:,"><meta property="og:site_name" content="Formalizing biology"><meta property="og:title" content="Rules for each technique"><meta property="og:type" content="website"><meta property="og:description" content="Search the rules for each technique in formalbio's library and read one technique's rules: what it supports, its conditions, standing assumptions and known failures."><!-- /build:site-meta -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/worked-page.css">
+<link rel="stylesheet" href="assets/contracts-page.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<!-- build:site-head --><header class="site-head"><a class="wordmark" href="index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="check.html">Check a claim</a></li><li><a href="trace.html">Trace a reagent</a></li><li><a href="agents.html">Agents</a></li><li><a href="whole.html">Whole papers</a></li><li><a href="how.html">How it decides</a></li><li><a href="library.html" aria-current="true">Library</a></li><li><a href="cases/index.html">Cases</a></li></ul></nav></header><!-- /build:site-head -->
+<main id="main" tabindex="-1" class="contracts-main">
+  <div class="page-head">
+    <h1>Rules for each technique</h1>
+    <p>Each technique's rules come from the rule library of <!-- build:library-date --><time datetime="2026-11-25">25 November 2026</time><!-- /build:library-date -->. Search or filter the techniques and select one to read its rules.</p>
+  </div>
+
+  <section aria-label="Library" class="lib">
+    <form class="lib-controls" id="lib-controls" role="search">
+      <div class="field field-search">
+        <label for="q">Search</label>
+        <input type="search" id="q" name="q" autocomplete="off" placeholder="Identifier, relation or text of the rules">
+      </div>
+      <div class="field"><label for="f-prefix">Technique prefix</label><select id="f-prefix" name="prefix"><option value="">All prefixes</option></select></div>
+      <div class="field"><label for="f-family">Relation family</label><select id="f-family" name="family"><option value="">All families</option></select></div>
+      <div class="field"><label for="f-relation">Supported relation</label><select id="f-relation" name="relation"><option value="">Any relation</option></select></div>
+      <div class="field"><label for="f-kind">Kind</label>
+        <select id="f-kind" name="kind">
+          <option value="">Any kind</option>
+          <option value="intervention">Intervention</option>
+          <option value="statistical">Statistical</option>
+          <option value="self_identifying">Needs no separate identification</option>
+        </select></div>
+      <div class="field field-sort"><label for="f-sort">Sort by</label>
+        <select id="f-sort" name="sort">
+          <option value="id">Technique</option>
+          <option value="licences">Supported relations</option>
+          <option value="conditions">Most conditions</option>
+          <option value="standing">Most standing assumptions</option>
+          <option value="defeaters">Most known failures</option>
+        </select></div>
+    </form>
+    <details class="prefix-legend"><summary>What the identifier prefixes mean</summary><ul id="prefix-legend"></ul></details>
+    <p class="lib-count" id="lib-count" aria-live="polite">Showing <!-- build:count-p11 --><span data-n="contracts:library">190</span><!-- /build:count-p11 --> techniques.</p>
+    <div class="lib-layout" id="lib-layout">
+      <div class="lib-table-wrap table-scroll">
+        <table class="lib-table" id="lib-table">
+          <caption>Rules for each technique. The Supported column lists, for each relation family, the supported relations with their ranks and then the strongest claim in that family.<span class="cap-counts"> The Conditions, Standing and Known failures columns give the numbers of conditions, standing assumptions and known failures in the rules, and +N topics gives the number of known-failure topics.</span></caption>
+          <thead><tr>
+            <th scope="col" data-sort="id"><button type="button">Technique</button></th>
+            <th scope="col" data-sort="licences"><button type="button">Supported</button></th>
+            <th scope="col" class="c-n num" data-sort="conditions"><button type="button">Conditions</button></th>
+            <th scope="col" class="c-n num" data-sort="standing"><button type="button">Standing</button></th>
+            <th scope="col" class="c-n num" data-sort="defeaters"><button type="button">Known failures</button></th>
+          </tr></thead>
+          <tbody id="lib-rows"></tbody>
+        </table>
+      </div>
+      <article class="card-pane" id="card" hidden aria-labelledby="card-title"></article>
+    </div>
+  </section>
+</main>
+<footer class="site-foot"><!-- build:footer --><p>formalbio 0.1.0.dev0, EXPLORATORY; practice examples SIMULATED. Rule library of 25 November 2026. Data version 2026.10.29-1, manifest sha256 <code class="sha" title="e6c995e718785862f26e8532deb656c63afb2613a6bd526b909b00913892a7a1">e6c995e71878</code>, package build sha256 <code class="sha" title="8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95">8df792feca4c</code>.</p><p>Case records are agent-written reconstructions of published claims. Cellosaurus entries are from release 57.0 under CC BY 4.0 (Bairoch 2018, PMID 29805321).</p><p>Vendored scripts d3 7.9.0 (ISC) and scrollama 3.2.0 (MIT). Their licences and sha256 are in the <a href="third_party/NOTICE.txt">third-party notice</a>. The Lean statements behind the checks are on the <a href="kernel.html">Kernel theorems</a> page, and the ontology terms mapped to each rule on <a href="databases.html">Rules mapped to database identifiers</a>.</p><p>Licence to be decided. Not for redistribution.</p><!-- /build:footer --></footer>
+</div>
+<script src="data/meta.js"></script>
+<script src="data/library.js"></script>
+<script src="data/relations.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="data/words.js"></script>
+<script src="assets/js/words.js"></script>
+<script src="assets/js/contracts.js"></script>
+</body>
+</html>

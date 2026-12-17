@@ -1,0 +1,283 @@
+/* The library map, the family ladders, the picker and the Check page (WP3). Colours, strokes and durations are
+   the tokens of site.css; the network marks are styled by atlas.css, which every page with a map links first.
+   Mono text keeps contextual ligatures off (font-variant-ligatures: none) so identifiers read as typed. */
+
+/* ---------------------------------------------------------------- the licensing map */
+
+/* library.html opens on the map: a text column with the title, the tools and the panel beside the ring, which
+   takes the rest of the first screen. */
+.lib-top { display: grid; grid-template-columns: 24rem minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
+  gap: 16px 32px; height: calc(100svh - var(--head-h) - 64px); min-height: 600px; max-height: 900px; }
+.lib-col { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.lib-top > .lib-ring { grid-column: 2; grid-row: 1 / span 2; }
+.lib-top > .lib-panel { grid-column: 1; grid-row: 2; position: static; min-height: 0; max-height: none;
+  border-top: 1px solid var(--rule); padding-top: 12px; }
+.lib-col .page-head { gap: 8px; }
+.lib-col .standfirst { font-size: 16px; line-height: 26px; }
+.lib-licences { gap: 12px; }
+.lib-licences > p { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.lib-licences .lib-tools { flex-wrap: nowrap; }
+.lib-licences .lib-search { flex: 1 1 auto; min-width: 0; }
+.lib-top .lib-ring { max-width: none; aspect-ratio: auto; height: 100%; }
+.lib-after { display: flex; flex-direction: column; gap: 16px; }
+
+.lib-sec { gap: 16px; }
+.lib-tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 24px; }
+.lib-search { flex: 1 1 18rem; max-width: 26rem; }
+.pk-field { display: flex; flex-direction: column; gap: 4px; }
+.pk-label { font-size: 14px; line-height: 20px; }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; min-height: 36px; }
+.seg button:first-child { border-radius: 4px 0 0 4px; margin-left: 0; }
+.seg button:last-child { border-radius: 0 4px 4px 0; }
+
+.lib-map { display: grid; grid-template-columns: minmax(0, 45rem) var(--panel-max); gap: 32px; align-items: start; }
+.lib-ring { position: relative; aspect-ratio: 1 / 1; width: 100%; max-width: 45rem; }
+.lib-ring > .net { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lib-ring .lib-zoom { position: absolute; right: 0; top: 0; bottom: auto; display: flex; gap: 4px; }
+.lib-ring .lib-zoom button { min-width: 32px; min-height: 32px; padding: 5px 8px; }
+.lib-key { position: absolute; left: 0; bottom: 0; display: flex; flex-direction: column; gap: 0; font-size: 12px;
+  line-height: 18px; color: var(--ink-2); pointer-events: none; }
+.lib-key span { display: inline-flex; align-items: center; gap: 8px; }
+.lib-key svg { width: 18px; height: 12px; flex: none; overflow: visible; }
+.lib-key .k-con { fill: var(--ink-2); }
+.lib-key .k-rel { fill: var(--ink-2); }
+.lib-key .k-unl { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1; }
+.lib-key .k-lic { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.lib-key .k-ceil { fill: none; stroke: var(--licensed); stroke-width: 3; }
+
+.lib-panel { position: sticky; top: 16px; max-height: calc(100svh - 32px); overflow: auto; display: flex;
+  flex-direction: column; gap: 12px; font-size: 14px; line-height: 20px; padding: 0 0 8px; min-width: 0; }
+.lib-panel h3 { font-size: 18px; line-height: 26px; overflow-wrap: anywhere; }
+/* The scroll box fades at an edge with more text past it (a mask, as in flow.css). */
+.lib-panel.is-more-below { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent); }
+.lib-panel.is-more-above { -webkit-mask-image: linear-gradient(to top, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to top, #000 calc(100% - 24px), transparent); }
+.lib-panel.is-more-above.is-more-below { -webkit-mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.lib-panel h3 code { font-size: 18px; }
+.lib-panel p { margin: 0; }
+.lib-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.lib-hover { min-height: 20px; color: var(--ink-3); font-size: 12px; line-height: 18px; overflow-wrap: anywhere; }
+.lp-g { color: var(--ink-2); }
+.lp-sub { font-weight: 700; margin-top: 4px; }
+.lp-list, .lp-fams { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.lp-fams li { display: flex; flex-direction: column; gap: 4px; }
+.lp-fam { color: var(--ink-2); }
+.lp-rels { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.lp-pick, .pk-rel, .pk-con { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-thickness: 1px; }
+.lp-pick:hover, .pk-rel:hover, .pk-con:hover { text-decoration-thickness: 2px; }
+.lp-pick:focus-visible, .pk-rel:focus-visible, .pk-con:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.lp-pick code, .pk-rel code, .pk-con code { font-size: 12px; }
+.lp-t, .pk-ct { color: var(--ink-3); }
+.lp-stmt { font-size: 12px; line-height: 18px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.lp-acts { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.lib-cap { max-width: 45rem; }
+
+/* Relation labels of the map: inward along the radius, shown where a family's relations sit far enough apart at
+   the current zoom, and for the hovered or selected element. */
+.net .lib-rl text { font-family: var(--sans); font-size: calc(12px * var(--u)); fill: var(--ink-2); display: none;
+  font-variant-ligatures: none; pointer-events: none; paint-order: stroke; stroke: var(--ground);
+  stroke-width: calc(3px * var(--u)); stroke-linejoin: round; }
+.net .lib-rl text.show { display: inline; }
+.net .lib-rl text.lit { fill: var(--ink); }
+.net .lib-rl text.dim { opacity: var(--dim); }
+.lib-net.z15 .rl { display: none; }
+.lib-net .ticks { display: none; }
+@media (pointer: coarse), (max-width: 719px) {
+  .lib-ring .lib-zoom button { min-width: 44px; min-height: 44px; }
+}
+
+/* The family list, the text equivalent of the map. */
+.fam-sec { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+.fam-sec-h { font-size: 16px; line-height: 24px; }
+.fam-list { display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
+.fam { border-bottom: 1px solid var(--rule); }
+.fam > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 0;
+  min-height: 44px; }
+.fam-name, .fl-name { font-weight: 700; }
+.fl-meta { color: var(--ink-3); font-size: 14px; line-height: 20px; }
+.fl-ladder { overflow-x: auto; padding: 8px 0; }
+.fl-rels { list-style: none; padding: 0 0 16px; margin: 0; display: flex; flex-direction: column; }
+.fl-rels li { display: grid; grid-template-columns: 4.5rem minmax(10rem, 14rem) minmax(0, 1fr); gap: 4px 16px;
+  padding: 8px 0; border-top: 1px solid var(--rule); font-size: 14px; line-height: 20px; max-width: none; }
+.fl-rels li.is-pick { cursor: pointer; }
+.fl-rels li.is-pick:hover .fl-id { text-decoration: underline; }
+.fl-rk { color: var(--ink-3); }
+.fl-id { font-size: 12px; overflow-wrap: anywhere; }
+.fl-g { color: var(--ink-2); }
+.fl-lic { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.fl-lic code { font-size: 12px; }
+.fl-lic .none, .pk-list .none { color: var(--ink-3); }
+
+/* Ceilings of one technique. */
+.ceil-tools { max-width: 26rem; }
+.ceil-out { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.ceil-lead { font-size: 16px; line-height: 24px; }
+.ceil-fam { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+/* Case claims on the library. */
+.claims-map { position: relative; aspect-ratio: 1 / 1; width: 100%; max-width: 45rem; }
+.claims-map > .net { position: absolute; inset: 0; width: 100%; height: 100%; }
+.claims-tools{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.net .map-terms path { fill: none; stroke: var(--ink-2); stroke-width: 0.75; opacity: 0.45; }
+.net.layout-map .il { opacity: 0.35; }
+.net.layout-map .net-core .nd.con-n { opacity: 1; }
+
+
+
+
+
+
+/* ---------------------------------------------------------------- the strength graph of a family */
+
+.ladder-box { overflow-x: auto; max-width: 100%; min-width: 0; }
+.ladder { display: block; overflow: visible; font-family: var(--sans); }
+.ladder text { font-family: var(--mono); font-size: 12px; fill: var(--ink); font-variant-ligatures: none; }
+.ladder .rk { font-family: var(--sans); font-size: 12px; fill: var(--ink-3); }
+.ladder .bl { font-family: var(--sans); font-size: 12px; fill: var(--ink-2); }
+.ladder .le { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.ladder .lb { fill: var(--ground); stroke: var(--rule); stroke-width: 1; }
+.ladder .ln.is-lic .lb { fill: var(--licensed); stroke: var(--licensed); }
+.ladder .ln.is-lic text { fill: var(--on-licensed); }
+.ladder .ln.is-lic .rk { fill: var(--ink-3); }
+.ladder .ln.is-above .lb { stroke: var(--withheld); stroke-dasharray: 3 2; }
+.ladder .ln.is-above text, .ladder .ln.is-nocap text { fill: var(--ink-3); }
+.ladder .ln.is-nocap.is-stated text { fill: var(--ink); }
+.ladder .ln.is-stated .lb { stroke: var(--ink); stroke-width: 2; stroke-dasharray: none; }
+.ladder .ln.is-sel .lb { stroke: var(--ink); stroke-width: 2; }
+.ladder .ln[tabindex] { cursor: pointer; }
+.ladder .band { fill: none; stroke: var(--licensed); stroke-width: 3; }
+.ladder .band-end { fill: none; stroke: var(--licensed); stroke-width: 2; }
+
+/* ---------------------------------------------------------------- a combobox */
+
+.combo { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.combo input { width: 100%; font-family: var(--mono); font-variant-ligatures: none; min-height: 40px; }
+.combo-list { position: absolute; left: 0; right: 0; top: 100%; z-index: 6; margin: 4px 0 0; padding: 4px 0;
+  list-style: none; max-height: 18rem; overflow: auto; background: var(--ground); border: 1px solid var(--ink-3);
+  border-radius: 4px; font-size: 14px; line-height: 20px; }
+.combo-list .opt { padding: 8px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 0; max-width: none; }
+.combo-list .opt code { font-size: 12px; }
+.combo-list .opt-n { color: var(--ink-3); font-size: 12px; line-height: 18px; }
+.combo-list .opt[aria-selected="true"], .combo-list .opt:hover { background: var(--highlight); }
+.combo-list .opt-none { padding: 8px 12px; color: var(--ink-3); }
+
+/* ---------------------------------------------------------------- the Check page */
+
+.claims-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.claims-layout.is-live { grid-template-columns: 13rem minmax(0, 1fr); align-items: start; }
+.claim-index { display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 20px; }
+.claims-layout.is-live .claim-index { position: sticky; top: 16px; }
+.claim-index-h { font-weight: 700; }
+.claim-index-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.claim-index-list a { display: block; padding: 8px 0 8px 12px; border-left: 2px solid var(--rule); text-decoration: none;
+  color: var(--ink-2); }
+.claim-index-list a:hover { color: var(--ink); border-left-color: var(--ink-3); }
+.claim-index-list a[aria-current] { color: var(--ink); font-weight: 700; border-left-color: var(--ink); }
+.claim-panels { display: flex; flex-direction: column; gap: 64px; min-width: 0; }
+.claim { gap: 16px; }
+.claim-line { font-size: 18px; line-height: 28px; max-width: none; }
+.claim-src { display: block; font-size: 14px; line-height: 20px; color: var(--ink-3); }
+.claim-grid { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 24px 32px; align-items: start; }
+.claim-fig { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.claim-verdict p { font-size: 16px; line-height: 24px; max-width: 72ch; }
+
+
+.claim-net { display: flex; flex-direction: column; gap: 8px; }
+.claim-net-box { position: relative; aspect-ratio: 1 / 1; width: 100%; }
+.claim-net-box > .net { position: absolute; inset: 0; width: 100%; height: 100%; }
+.claim-act { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; min-width: 0; }
+.claim-st { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 0; }
+.claim-st div { display: flex; gap: 8px; align-items: baseline; }
+.claim-st dt { font-size: 14px; line-height: 20px; color: var(--ink-3); }
+.claim-st dd { margin: 0; }
+.press-btn { max-width: 34rem; text-align: left; }
+.press-set { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.press-set legend { font-size: 14px; line-height: 20px; font-weight: 700; padding: 0 0 4px; }
+.press-opt { display: flex; gap: 8px; align-items: baseline; font-size: 14px; line-height: 20px; }
+.press-out { flex: 1 1 100%; display: flex; flex-direction: column; gap: 4px; }
+.press-out .result-line { margin: 0; font-size: 16px; line-height: 24px; min-height: 48px; max-width: 68ch; }
+.press-out .limit-line { margin: 0; font-size: 14px; line-height: 20px; min-height: 40px; color: var(--ink-2); max-width: 72ch; }
+.claim-below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 32px; }
+.claim-below section { gap: 8px; min-width: 0; }
+.claim-below h3 { font-size: 16px; line-height: 24px; }
+.cert-claim { font-size: 14px; line-height: 20px; }
+.cert-src { color: var(--ink-3); }
+.cert-lead { font-size: 14px; line-height: 20px; }
+.cg { display: flex; flex-direction: column; gap: 4px; }
+.cg-h { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+/* The count of a certificate group sits on its own line under the group's name. */
+.cg-n { display: block; color: var(--ink-3); }
+.cg-tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.cg-tags .tag-open { font-size: 12px; line-height: 18px; }
+.cg-tags .oid { display: block; font-size: 12px; overflow-wrap: anywhere; }
+.cg-tags small { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+.claim-source-note { color: var(--ink-2); }
+.would { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 20px; }
+.would li { display: flex; flex-direction: column; gap: 4px; }
+.would-t { color: var(--ink-2); }
+.would-r { color: var(--ink-3); font-size: 12px; line-height: 18px; }
+.would-sec p, [data-slot="cert"] p, [data-slot="would"] p { font-size: 14px; line-height: 20px; }
+[data-slot="verdict"] p { font-size: 16px; line-height: 24px; max-width: 68ch; }
+.claim-links { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; font-size: 14px; line-height: 20px; }
+.derivation > summary { cursor: pointer; font-size: 14px; line-height: 20px; min-height: 44px; display: flex; align-items: center; }
+.derivation .strip { margin-top: 8px; }
+
+/* The picker. */
+.try { gap: 16px; }
+.picker { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.pk-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 16px 24px; align-items: end; }
+.pk-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pk-presets button { min-height: 36px; }
+.pk-out { display: flex; flex-direction: column; gap: 4px; }
+.pk-out .result-line { margin: 0; font-size: 16px; line-height: 24px; min-height: 48px; max-width: 68ch; }
+.pk-out .limit-line { margin: 0; font-size: 14px; line-height: 20px; min-height: 20px; color: var(--ink-2); }
+.pk-v { font-weight: 700; }
+.pk-cmd { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.pk-cmd code { font-size: 12px; overflow-wrap: anywhere; }
+.pk-fig { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pk-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 32px; }
+.pk-cols section { gap: 8px; min-width: 0; }
+.pk-cols h3 { font-size: 16px; line-height: 24px; overflow-wrap: anywhere; }
+.pk-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 20px; }
+.pk-rk { color: var(--ink-3); }
+
+/* The home section. */
+.home-lib { gap: 16px; }
+.lib-map-home { grid-template-columns: minmax(0, 40rem) var(--panel-max); }
+
+@media (max-width: 1100px) {
+  .lib-top { grid-template-columns: minmax(0, 1fr); height: auto; max-height: none; gap: 24px; }
+  .lib-top .lib-ring { aspect-ratio: 1 / 1; height: auto; max-width: 45rem; width: 100%; margin: 0 auto; }
+  .lib-top > .lib-ring, .lib-top > .lib-panel, .lib-col { grid-column: 1; grid-row: auto; }
+  .lib-top > .lib-panel { max-height: none; }
+  .lib-map, .lib-map-home { grid-template-columns: minmax(0, 1fr); }
+  .lib-ring { margin: 0 auto; }
+  .lib-panel { position: static; max-height: none; }
+  .claim-grid { grid-template-columns: minmax(0, 1fr); }
+  .claim-net { max-width: 26rem; }
+}
+@media (max-width: 899px) {
+  .claims-layout.is-live { grid-template-columns: minmax(0, 1fr); }
+  .claims-layout.is-live .claim-index { position: static; }
+  .claim-index-list { flex-direction: row; flex-wrap: wrap; gap: 8px; }
+  .claim-index-list a { border-left: 0; border-bottom: 2px solid var(--rule); padding: 8px 4px; }
+  .claim-index-list a[aria-current] { border-bottom-color: var(--ink); }
+  .claim-below, .pk-cols { grid-template-columns: minmax(0, 1fr); }
+  .pk-controls { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 719px) {
+  .lib-top .lib-ring { padding-top: 52px; }
+  .lib-net .fams, .lib-net .fam-leader { display: none; }
+  .lib-key { position: static; flex-direction: row; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; }
+  .lib-ring { aspect-ratio: auto; }
+  .lib-ring > .net { position: static; aspect-ratio: 1 / 1; height: auto; }
+  .fl-rels li { grid-template-columns: 4rem minmax(0, 1fr); }
+  .fl-g { grid-column: 1 / -1; }
+  .fl-lic { grid-column: 1 / -1; }
+  .claim-line { font-size: 16px; line-height: 24px; }
+  .claim-net { max-width: none; }
+}

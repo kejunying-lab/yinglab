@@ -1,0 +1,215 @@
+/* The rules page (how.html). A reading page: prose at 68ch, one figure per rule drawn from a case, a bench link at
+   the end of each section. Figures sit on the ground without a box; the only bounded objects are the recorded ones
+   (code blocks, rank squares, status marks, buttons) and the open-assumption squares, which take the dashed form
+   of an open-assumption tag. Every colour, size and radius is a token or a step of site.css. */
+
+.how-page .page-head { gap: 16px; }
+.how-toc ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px;
+  font-size: 14px; line-height: 20px; max-width: 72ch; }
+.rule-sec { gap: 16px; scroll-margin-top: 16px; }
+.rule-sec > h2 { padding-top: 24px; border-top: 1px solid var(--rule); }
+.rule-sec > p code { white-space: nowrap; }
+.see { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.see a { color: var(--ink); font-weight: 700; }
+.see-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;
+  font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.see-list a { color: var(--ink); font-weight: 700; }
+
+/* A figure: a head line, its controls, the drawing, a live line and a caption, separated by space. */
+.how-fig { display: flex; flex-direction: column; gap: 16px; margin: 8px 0 0; max-width: 60rem; min-width: 0; }
+.how-fig code, .how-fig pre { font-variant-ligatures: none; }
+.fig-head { display: flex; flex-direction: column; gap: 4px; }
+.fig-card { font-size: 18px; line-height: 28px; max-width: none; }
+.fig-card code { font-size: 16px; }
+.fig-card-name { font-weight: 700; }
+.fig-sub, .fig-prompt { font-size: 14px; line-height: 20px; color: var(--ink-2); max-width: 72ch; }
+.fig-sub code, .fig-prompt code { font-size: 12px; }
+.fig-claim { font-size: 16px; line-height: 24px; max-width: 72ch; }
+.fig-claim > code { font-size: 12px; color: var(--ink-2); }
+.ctag { font-size: 12px; line-height: 18px; color: var(--ink-3); margin-left: 4px; white-space: nowrap; }
+.fig-key { font-size: 12px; line-height: 18px; color: var(--ink-3); max-width: 72ch; }
+.fig-key code { font-size: 12px; }
+.fig-live { font-size: 14px; line-height: 20px; min-height: 40px; max-width: 72ch; }
+.fig-marks { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.fig-marks .status { font-size: 14px; }
+.pl { font-weight: 700; margin-right: 4px; }
+
+
+
+
+/* Controls of a figure; the fieldset is disabled in the page source and enabled by how.js. */
+.fig-ctl { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.fig-ctl legend { font-size: 12px; line-height: 18px; font-weight: 700; color: var(--ink-2); padding: 0; margin-bottom: 8px; }
+.fig-ctl[disabled] .ctl { color: var(--ink-3); }
+.ctl-row { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.ctl-col { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+label.ctl { display: inline-flex; align-items: baseline; gap: 8px; font-size: 14px; line-height: 20px; max-width: 72ch; }
+label.ctl input { flex: none; margin: 0; transform: translateY(2px); }
+label.ctl code { font-size: 12px; overflow-wrap: anywhere; }
+
+/* The co-IP chain: each relation a button; the fill keeps the licence state, the 2 px ink border marks the choice. */
+.how-chain button.step-box { font: inherit; font-size: 14px; line-height: 20px; color: var(--ink); background: var(--ground);
+  border: 1px solid var(--ink-3); border-radius: 4px; padding: 5px 10px; text-align: left; }
+.how-chain .step-licensed button.step-box { background: var(--licensed); border-color: var(--licensed); color: var(--on-licensed); }
+.how-chain .step-above button.step-box { background: var(--withheld); border-color: var(--withheld); color: var(--ink); }
+.how-chain button.step-box[aria-pressed="true"] { border: 2px solid var(--ink); padding: 4px 9px; }
+.how-chain .step-licensed button.step-box[aria-pressed="true"] { border-color: var(--ink); }
+.how-chain .step-box code { font-size: 14px; }
+.verdicts { display: flex; flex-direction: column; gap: 24px; }
+.verdict { display: flex; flex-direction: column; gap: 8px; max-width: 72ch; }
+.verdict-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-weight: 700; }
+.verdict-h .status { font-weight: 400; }
+.offer-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px;
+  font-size: 14px; line-height: 20px; }
+.offer-list code { font-size: 12px; }
+.offer-name { color: var(--ink-2); }
+.how-js .verdicts .verdict:not(.is-current) { display: none; }
+
+/* The selectivity claim among the relations of its family: one column per rank, the relation chips of the Contracts
+   page, the ceiling as a 2 px ink rule after its rank. */
+.rk-cols { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, max-content); gap: 0;
+  max-width: 100%; overflow-x: auto; }
+.rk { display: flex; flex-direction: column; gap: 8px; padding: 0 24px; min-width: 0; }
+.rk:first-child { padding-left: 0; }
+.rk.is-ceil { border-right: 2px solid var(--ink); position: relative; }
+.rk-h { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.rk-rels { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.rk-rels li { display: flex; flex-direction: column; gap: 0; }
+.rk-rels .rel-chip { font-size: 12px; line-height: 18px; padding: 2px 8px; display: inline-block; }
+.rk-rels .rel-chip code { font-size: 12px; }
+.rk-note { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.rk-ceil { font-size: 12px; line-height: 18px; font-weight: 700; margin-top: auto; }
+.rk-ceil code { font-size: 12px; font-weight: 400; }
+
+/* Record fragment: four code blocks, two columns where they fit. */
+.rec-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
+.rec-part { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.rec-h { font-size: 14px; line-height: 20px; font-weight: 700; }
+.rec-note { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.rec-json { margin-top: 4px; font-size: 12px; line-height: 18px; max-height: 28rem; overflow: auto; }
+
+/* Statuses as a definition list of status marks. */
+.how-statuses { max-width: 72ch; }
+.how-statuses dt { white-space: nowrap; }
+.how-statuses .status { font-size: 14px; }
+
+/* Certificate tags: one per open assumption, in the dashed form of an open-assumption tag; a tag that a reported
+   control discharges keeps its place, turns solid and quiet and says so. */
+.cert-fig { display: flex; flex-direction: column; gap: 16px; }
+.cg { display: flex; flex-direction: column; gap: 8px; }
+.cg-h { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.cg-n { font-weight: 700; color: var(--ink); margin-left: 8px; font-variant-numeric: tabular-nums; }
+.otags { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.otag { border: 1px dashed var(--ink-3); border-radius: 4px; padding: 2px 8px; font-size: 12px; line-height: 18px;
+  transition: color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.otag .orep { display: none; font-weight: 700; }
+.otag .oid { font-family: var(--mono); font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere;
+  font-variant-ligatures: none; }
+.otag.is-closed { border: 1px solid var(--rule); color: var(--ink-3); }
+.otag.is-closed .orep { display: inline; }
+
+
+
+
+
+
+
+
+
+
+
+
+/* Derivation terms in the notation of the strip: premises over a rule, the term under it, then the disjunction. */
+.terms-fig { display: flex; flex-direction: column; gap: 16px; }
+.terms-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
+.terms-cols .infer + .infer { margin-top: 0; }
+.term-infer { position: relative; }
+.term-infer .premises { font-size: 14px; line-height: 20px; gap: 4px; }
+.term-infer .premises code { font-size: 12px; overflow-wrap: anywhere; }
+.pk { display: inline-block; min-width: 7rem; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.term-infer .prem-def { padding: 0 4px; margin-left: -4px; }
+.term-infer .prem-def .def-state { color: var(--ink-2); }
+.term-infer .prem-def.is-failed .def-state, .term-infer .prem-def.is-failed .pk { color: var(--ink); }
+.term-infer .rule, .disj .rule { transition: border-color var(--t-state) ease-out; }
+.term-out { display: flex; align-items: baseline; gap: 8px; font-size: 14px; line-height: 20px; }
+.term-out code { font-size: 12px; }
+.tsq { flex: none; width: 9px; height: 9px; box-sizing: border-box; background: var(--ink-2); border: 1.5px solid var(--ink-2);
+  transition: background-color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.term-state { font-weight: 700; }
+.term-infer.is-cut .tsq { background: var(--ground); border: 1.5px dashed var(--ink-3); }
+.term-infer.is-cut .term-word { color: var(--ink-3); }
+.term-absent { display: none; font-size: 14px; line-height: 20px; color: var(--ink-3); }
+.term-infer.is-absent .premises, .term-infer.is-absent .rule, .term-infer.is-absent .term-out { visibility: hidden; }
+.term-infer.is-absent .term-absent { display: block; position: absolute; left: 0; top: 0; }
+.disj { max-width: 72ch; }
+.disj-or { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.disj .concl-s .lab { margin-bottom: 4px; }
+.cl-state { display: inline-block; font-size: 12px; line-height: 18px; font-weight: 700; margin-left: 8px; }
+.disj.is-lost .rule { border-top: 1px dashed var(--ink-3); }
+.disj.is-lost .concl-s { color: var(--ink-3); }
+
+/* Propositions: two occurrences joined by a bracket on their right; dashed once the proposition loses support. */
+.prop-fig { display: flex; flex-direction: column; gap: 16px; }
+.prop-group { display: grid; grid-template-columns: minmax(0, 44rem) max-content; gap: 0 16px; align-items: center; }
+.prop-group .prows { border-right: 1.5px solid var(--ink-2); padding-right: 16px; transition: border-color var(--t-state) ease-out; }
+.prop-group.is-lost .prows { border-right: 1.5px dashed var(--ink-3); }
+.pg-mark { font-size: 12px; line-height: 18px; display: flex; flex-direction: column; }
+.prop-word { color: var(--ink-2); }
+.prop-state { font-weight: 700; }
+.prop-group.is-lost .prop-state { color: var(--ink-3); }
+.prows { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; max-width: 44rem; }
+.prow { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 10rem; gap: 4px 16px; align-items: baseline; }
+.prow .concl-s .lab { display: block; }
+.prow.is-lost .concl-s { color: var(--ink-3); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { display: inline-block; font-size: 12px; line-height: 18px; padding: 0 8px; border: 1px solid var(--ink-3); border-radius: 4px;
+  transition: background-color var(--t-state) ease-out; }
+.chip.is-failed { background: var(--withheld); border-color: var(--withheld); color: var(--ink); text-decoration: line-through;
+  text-decoration-thickness: 1.5px; }
+.prow .cl-state { margin-left: 0; }
+
+/* Withdrawal table */
+.wd-start { font-size: 14px; line-height: 20px; color: var(--ink-2); min-height: 20px; max-width: 72ch; }
+.wd-table { max-width: 60rem; }
+.wd-table th[scope="row"] { font-weight: 400; }
+.rsub { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.wd-table td:first-child { width: 4rem; color: var(--ink-2); }
+.wd-table .cl-cell { font-size: 12px; line-height: 18px; font-weight: 700; white-space: nowrap; }
+.wd-table tr.is-lost th, .wd-table tr.is-lost td:not(.cl-cell) { color: var(--ink-3); }
+.wd-table tr.is-lost .cl-cell { color: var(--ink-3); }
+
+/* Kernel groups */
+.kgroups { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 32px;
+  font-size: 14px; line-height: 20px; max-width: 52rem; }
+.kn { color: var(--ink-3); margin-left: 8px; white-space: nowrap; }
+
+@media (max-width: 899px) {
+  .rec-grid, .terms-cols, .kgroups { grid-template-columns: minmax(0, 1fr); }
+  .rk-cols { grid-template-columns: minmax(0, 1fr); gap: 16px 0; }
+  .rk { padding: 0 0 16px; }
+  .rk.is-ceil { border-right: 0; border-bottom: 2px solid var(--ink); }
+  .rk-rels { flex-direction: row; flex-wrap: wrap; gap: 8px 12px; }
+  .prop-group { grid-template-columns: minmax(0, 1fr) max-content; }
+  .prow { grid-template-columns: minmax(0, 1fr); }
+  .prow .chips { order: 2; }
+  .prow .cl-state { order: 3; }
+}
+@media (max-width: 639px) {
+  .fig-card { font-size: 16px; line-height: 24px; }
+  .fig-card code { font-size: 14px; }
+  .pk { min-width: 6rem; }
+  .prop-group { grid-template-columns: minmax(0, 1fr); gap: 8px 0; }
+  .pg-mark { padding-left: 0; }
+  /* The withdrawal table becomes one block per conclusion; each cell names its column. */
+  .wd-table thead { display: none; }
+  .wd-table, .wd-table tbody, .wd-table tr { display: block; width: 100%; }
+  .wd-table tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .wd-table td, .wd-table th { display: block; border: 0; padding: 2px 0; width: auto; }
+  .wd-table td[data-label]::before { content: attr(data-label) " "; color: var(--ink-3); font-size: 12px; font-weight: 400; }
+
+  .term-infer.is-absent .premises { display: none; }
+  .term-infer.is-absent .term-absent { position: static; }
+  .prop-group .prows { padding-right: 12px; }
+  .how-statuses { grid-template-columns: minmax(0, 1fr); gap: 4px 0; }
+  .how-statuses dd { margin-bottom: 8px; }
+}

@@ -1,0 +1,238 @@
+{
+  "assessment_states": {
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1": "unassessed representation",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2": "supported under open assumptions",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3": "unassessed representation",
+    "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4": "supported under open assumptions",
+    "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1": "supported under open assumptions",
+    "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2": "unassessed representation",
+    "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1": "unassessed representation",
+    "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2": "unassessed representation"
+  },
+  "changes": [],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 8,
+    "lose_all_support": [],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "experiment_id": "exp_chip_surv",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "experiment_id": "exp_reporter_surv",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "experiment_id": "exp_chip_cdc25c",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "experiment_id": "exp_reporter_cdc25c",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "experiment_id": "exp_p21_requirement",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 0,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 0,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 8,
+    "fields": {},
+    "supported_after": 3,
+    "supported_before": 3,
+    "unaffected_supported": 3
+  },
+  "unchanged": {
+    "supported": [
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c2",
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c4",
+      "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c1"
+    ],
+    "unsupported_before": [
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c1",
+      "AGENT-RECON:fischer2015/AGENT-RECON:fischer2015_c3",
+      "AGENT-RECON:hoffman2002/AGENT-RECON:hoffman2002_c2",
+      "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c1",
+      "AGENT-RECON:stclair2004/AGENT-RECON:stclair2004_c2"
+    ]
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  }
+}

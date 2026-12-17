@@ -1,0 +1,15 @@
+../cases/coip-hur/record_brennan2000.json
+../cases/coip-hur/record_gallouzi2000.json
+../cases/coip-hur/record_mili2004.json
+../cases/p53-chip/record_hoffman2002.json
+../cases/p53-chip/record_stclair2004.json
+../cases/p53-chip/record_fischer2015.json
+../cases/ptc124/record_welch2007.json
+../cases/ptc124/record_mcelroy2013.json
+../cases/melk/record_wang2014.json
+../cases/er-beta/record_novelli2008.json
+../cases/er-beta/record_reese2014.json
+../cases/mda-mb-435/record_lee1996.json
+../cases/mda-mb-435/record_lee1997.json
+../cases/mda-mb-435/record_seraj2000.json
+../cases/mda-mb-435/record_shevde2002.json

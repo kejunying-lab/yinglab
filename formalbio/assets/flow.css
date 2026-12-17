@@ -1,0 +1,283 @@
+/* The transit map and the walkthrough "From a paper to a withdrawal" (WP4). Colours, strokes and durations are the
+   tokens of site.css; this file adds no colour. The map's strokes follow the token record: main line 4 px --ink,
+   agent line 2 px --ink-2, ways into Record, stations as 12 px rings. */
+
+.flow { gap: 24px; }
+.flow-lead { max-width: 68ch; margin: 0; }
+.flow-skip { margin: 0; font-size: 14px; line-height: 20px; }
+.walk-zero { max-width: 44rem; display: flex; flex-direction: column; gap: 8px; }
+.walk-zero h3 { margin: 0; }
+.walk-zero p { margin: 0; }
+
+/* ---------------------------------------------------------------- the transit map */
+
+.flow-map-fig { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.flow-map-scroll { overflow-x: auto; overflow-y: hidden; }
+.flow-map { display: block; font-family: var(--sans); }
+.flow-map-h { width: 100%; height: auto; min-width: 960px; max-width: 1120px; }
+.flow-map-v { display: none; width: 100%; height: auto; max-width: 343px; }
+.flow-map text { font-size: 12px; fill: var(--ink-2); }
+.flow-map .fm-name { font-size: 14px; fill: var(--ink); }
+.flow-map .fm-out { fill: var(--ink-2); }
+.flow-map .fm-chip { fill: var(--ink); font-weight: 700; }
+.flow-map .fm-cmd, .flow-map .fm-tool { font-family: var(--mono); font-variant-ligatures: none; fill: var(--ink-3); }
+.flow-map .fm-tool { fill: var(--ink-2); }
+.flow-map .fm-tool { paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
+.flow-map .fm-lab, .flow-map .fm-depot-t { fill: var(--ink-3); paint-order: stroke; stroke: var(--ground); stroke-width: 6px; stroke-linejoin: round; }
+.flow-map .fm-main { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.flow-map .fm-route-agent { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.flow-map .fm-mapper { fill: none; stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 6 4; }
+.flow-map .fm-hand { fill: none; stroke: var(--ink-2); stroke-width: 2; }
+.flow-map .fm-agent { fill: none; stroke: var(--ink-2); stroke-width: 2; }
+.flow-map .fm-tick { fill: none; stroke: var(--rule); stroke-width: 1; }
+.flow-map .fm-stop { fill: var(--ground); stroke: var(--ink-2); stroke-width: 1.5; }
+
+
+
+
+
+.flow-map .fm-lean { fill: none; stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 4 4; }
+.flow-map .fm-depot { fill: none; stroke: var(--ink-2); stroke-width: 2; }
+.flow-map .fm-ring { fill: none; stroke: var(--rule); stroke-width: 1; }
+.flow-map .fm-isl { fill: var(--ink-2); }
+.flow-map .fm-arrow { fill: var(--ink); }
+.flow-map .fm-ring-st { fill: var(--ground); stroke: var(--ink); stroke-width: 2.5; transition: fill var(--t-state) ease-out; }
+.flow-map .fm-ring-st.fm-dashed { stroke-dasharray: 3 2; stroke: var(--ink-3); }
+.flow-map .fm-hit { fill: transparent; }
+.flow-map a.fm-st { cursor: pointer; outline: none; }
+.flow-map a.fm-st:hover .fm-ring-st, .flow-map a.fm-st:focus-visible .fm-ring-st { fill: var(--ink); }
+.flow-map a.fm-st:focus-visible .fm-name { text-decoration: underline; }
+.flow-map a.fm-st:hover .fm-name { text-decoration: underline; }
+
+.flow-theorems { font-size: 12px; line-height: 18px; color: var(--ink-3); display: flex; flex-direction: column; gap: 4px; }
+.flow-theorems p { margin: 0; }
+.flow-theorems ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 24px; }
+.flow-theorems li { min-width: 0; overflow-wrap: anywhere; }
+.flow-theorems code { font-size: 12px; font-variant-ligatures: none; }
+.flow-theorems .ft-st { color: var(--ink-2); font-weight: 700; margin-right: 4px; }
+.flow-theorems .ft-sim { color: var(--ink-3); }
+.flow-list-wrap summary { cursor: pointer; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.flow-list { margin: 8px 0 0; padding-left: 24px; font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 8px; }
+.flow-list code { font-size: 12px; font-variant-ligatures: none; overflow-wrap: anywhere; }
+.flow-list li { overflow-wrap: anywhere; }
+.flow-figcap, .flow-map-fig figcaption { max-width: 68ch; }
+
+/* ---------------------------------------------------------------- the walkthrough: text column and pinned stage */
+
+.walk { display: grid; grid-template-columns: 24rem minmax(0, 1fr); column-gap: 24px; margin-right: calc(50% - 50vw); align-items: start; }
+.walk-text { grid-column: 1; grid-row: 1; min-width: 0; padding-bottom: 32px; }
+.walk-step { min-height: 72svh; padding-block: 24px 48px; display: flex; flex-direction: column; gap: 8px; scroll-margin-top: var(--head-h); }
+.walk-zero.walk-step { min-height: 0; padding-block: 16px 48px; }
+.walk-text .walk-step:first-child { padding-top: 32svh; }
+.walk-step h3 { font-size: 18px; line-height: 26px; margin: 0; }
+.walk-step p { margin: 0; font-size: 16px; line-height: 26px; }
+.walk-step .walk-badges { font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.walk-step .walk-badges code { font-size: 12px; font-variant-ligatures: none; }
+.walk-step .walk-ctl { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.walk-step .walk-live { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.walk-step .walk-live:empty { display: none; }
+.walk-fig { display: block; width: 100%; height: auto; margin-top: 8px; }
+.walk-nav { position: sticky; bottom: 0; display: flex; gap: 8px; margin: 0; padding: 12px 0 16px; background: var(--ground); }
+.walk:not(.is-live) .walk-nav { display: none; }
+.walk-stage { grid-column: 2; grid-row: 1; position: sticky; top: var(--head-h); height: var(--stage-h); min-width: 0; display: flex; flex-direction: column; }
+.walk:not(.is-live) .walk-stage { display: none; }
+.walk:not(.is-live) { grid-template-columns: minmax(0, 44rem); margin-right: 0; }
+.walk:not(.is-live) .walk-step { min-height: 0; padding-block: 16px; }
+.walk:not(.is-live) .walk-text .walk-step:first-child { padding-top: 16px; }
+.walk.is-live .walk-full { display: none; }
+.walk-full h4 { margin: 8px 0 4px; font-size: 12px; line-height: 18px; }
+.walk-full p.card-words { font-size: 12px; line-height: 18px; }
+.walk-full p.count, .pn p.count { margin: 0; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.walk-full .nm, .pn .nm { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+.pn-sheet-count { display: none; }
+.wk-line { display: none; }
+.wk-body { flex: 1 1 auto; min-height: 0; display: flex; }
+.wk-rail { position: relative; flex: 0 0 var(--rail-w); width: var(--rail-w); }
+.wk-net { position: relative; flex: 1 1 auto; min-width: 0; overflow: hidden; }
+.wk-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wk-svg .rl:not(.show), .wk-svg .cl:not(.lit) { display: none; }
+.wk-svg text.is-panel-covered { visibility: hidden; }
+.wk-leaders { position: absolute; inset: 0; pointer-events: none; transition: opacity var(--t-state) ease-out; }
+.wk-leaders path { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.wk-panels { position: absolute; inset: 0; pointer-events: none; }
+.walk-step.is-current h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+/* Rail of the eleven stations: current filled --ink with its name in 700, passed --ink-2, to come hollow --ink-3. */
+.rail-svg { position: absolute; inset: 0; overflow: visible; }
+.rail-svg .rl-base { fill: none; stroke: var(--rule); stroke-width: 4; stroke-linecap: round; }
+.rail-svg .rl-ink { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.rail-svg .rl-mapper { fill: none; stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 4 3; }
+.rail-svg .rl-agent { fill: none; stroke: var(--rule); stroke-width: 4; }
+.rail-svg .rl-hand { fill: none; stroke: var(--rule); stroke-width: 2; }
+.rail-svg .rl-agent, .rail-svg .rl-hand, .rail-svg .rl-lean { opacity: 0; transition: opacity var(--t-state) ease-out; }
+.rail-svg.show-routes .rl-agent { stroke: var(--ink); opacity: 1; }
+.rail-svg.show-routes .rl-hand { stroke: var(--ink-2); opacity: 1; }
+.rail-svg .rl-lean { fill: none; stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 3 3; }
+.rail-svg.show-lean .rl-lean { opacity: 1; }
+.rail-svg .rl-st { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1.5; }
+.rail-svg .rl-st.is-passed { fill: var(--ink-2); stroke: var(--ink-2); }
+.rail-svg .rl-st.is-current { fill: var(--ink); stroke: var(--ink); }
+.rail-svg .rl-token { fill: var(--ink); }
+.rl-name { position: absolute; left: 44px; height: 20px; padding: 0 4px; border: 0; background: transparent; color: var(--ink-3);
+  font: inherit; font-size: 14px; line-height: 20px; cursor: pointer; border-radius: 4px; }
+.rl-name:hover { color: var(--ink); text-decoration: underline; }
+.rl-name.is-passed { color: var(--ink-2); }
+.rl-name.is-current { color: var(--ink); font-weight: 700; }
+.rl-name.is-call { background: var(--highlight); color: var(--ink); }
+.rl-note { position: absolute; left: -20px; font-size: 12px; line-height: 18px; color: var(--ink-3);
+  writing-mode: vertical-rl; transform: rotate(180deg); display: none; }
+.wk-rail.show-routes .rl-note-route, .wk-rail.show-lean .rl-note:not(.rl-note-route) { display: block; }
+
+/* Panels: a bounded object of the source anchored to its node; 1 px rule, 4 px radius, 16 px padding. */
+.pn { position: absolute; pointer-events: auto; background: var(--ground); border: 1px solid var(--rule); border-radius: 4px;
+  padding: 16px; max-width: var(--panel-max); font-size: 14px; line-height: 20px; color: var(--ink);
+  display: flex; flex-direction: column; gap: 8px; overflow: auto; max-height: calc(100% - 32px); }
+.pn p { margin: 0; }
+.pn code { font-size: 12px; font-variant-ligatures: none; overflow-wrap: anywhere; }
+.pn h4 { margin: 4px 0 0; font-size: 12px; line-height: 18px; font-weight: 700; color: var(--ink-2); }
+.pn .count { font-weight: 400; color: var(--ink-3); }
+.pn-head { font-weight: 700; }
+.pn-cite { font-weight: 700; }
+.pn-sub, .pn-meta { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.pn-meta a { color: var(--ink-2); }
+.pn-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.wk-chip { display: inline-block; border: 1px dashed var(--ink-3); border-radius: 4px; padding: 2px 8px; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.wk-chip::before { content: "\201C"; }
+.wk-chip::after { content: "\201D"; }
+.wk-chipfly { position: absolute; z-index: 3; pointer-events: none; background: var(--ground); white-space: nowrap; overflow: hidden; }
+.pn-dl { margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.pn-dl > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); column-gap: 8px; }
+.pn-dl dt { color: var(--ink-3); font-size: 12px; line-height: 20px; }
+.pn-dl dd { margin: 0; min-width: 0; font-size: 12px; line-height: 20px; }
+.pn-ticks { list-style: none; margin: 0; padding: 0; display: none; flex-direction: column; gap: 4px; font-size: 12px; line-height: 18px; }
+.pn-claim.is-validated .pn-ticks, .pn-check .pn-ticks { display: flex; }
+.pn-ticks .tick { padding-left: 16px; position: relative; color: var(--ink-2); }
+.pn-ticks .tick::before { content: ""; position: absolute; left: 2px; top: 4px; width: 4px; height: 8px; border: solid var(--ink-2); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.pn-ticks .tick-no { padding-left: 16px; position: relative; color: var(--ink-3); }
+.pn-ticks .tick-no::before { content: ""; position: absolute; left: 0; top: 8px; width: 8px; border-top: 2px solid var(--withheld); }
+.pn-cands { max-height: 14rem; overflow: auto; }
+/* A scroll box of the stage with more text past an edge fades over its last 24 px there (edgeCue in stage.js). */
+.walk .is-more-below { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent); }
+.walk .is-more-above { -webkit-mask-image: linear-gradient(to top, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to top, #000 calc(100% - 24px), transparent); }
+.walk .is-more-above.is-more-below { -webkit-mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.v-swap { display: inline-grid; }
+.v-swap > span { grid-area: 1 / 1; transition: opacity var(--t-draw) ease-out; }
+.v-acc { opacity: 0; }
+.pn.is-grounded .v-raw { opacity: 0; }
+.pn.is-grounded .v-acc { opacity: 1; }
+.v-flag { display: inline-block; background: var(--ink); color: var(--ground); border-radius: 4px; padding: 0 4px; font-size: 12px; line-height: 18px; }
+.pn-tag { background: var(--ink); color: var(--ground); border-color: var(--ink); padding: 4px 8px; font-size: 12px; line-height: 18px; white-space: nowrap; }
+.pn-bars { display: block; max-width: 100%; height: auto; overflow: visible; }
+.pn-bars .pb { fill: var(--panel); stroke: var(--rule); stroke-width: 1; }
+.pn-bars .pb-paper { fill: var(--ink-2); stroke: var(--ink-2); }
+.pn-bars .pb-br { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.pn-bars text { font-size: 12px; fill: var(--ink-2); font-family: var(--sans); }
+.pn-bars .pb-n { fill: var(--ink-3); }
+.pn-table { border-collapse: collapse; font-size: 12px; line-height: 18px; width: 100%; }
+.pn-table th { text-align: left; font-weight: 700; color: var(--ink-3); padding: 0 8px 4px 0; }
+.pn-table td { padding: 4px 8px 4px 0; border-top: 1px solid var(--rule); vertical-align: top; }
+.pn-card { perspective: 1200px; }
+.card-flip { display: grid; transform-style: preserve-3d; transition: transform var(--t-pulse) ease-in-out; }
+.card-face { grid-area: 1 / 1; backface-visibility: hidden; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.card-back { transform: rotateY(180deg); }
+.card-words { font-size: 12px; line-height: 18px; }
+.card-flip.is-back { transform: rotateY(180deg); }
+.pn-names { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 12px; line-height: 18px; }
+.pn-names .nm { color: var(--ink-3); }
+.pn-cert { display: flex; flex-direction: column; gap: 8px; }
+.pn-cert .wk-grp h4 { margin: 0 0 4px; }
+.pn-cert ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 12px; line-height: 18px; }
+.pn-cert ul.plain-names { flex-direction: column; }
+.pn-cert .tag-open { padding: 0 8px; font-size: 12px; line-height: 18px; }
+.pn-infer .wk-infer { display: flex; flex-direction: column; gap: 4px; }
+.pn-infer .wk-premises { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; line-height: 18px; }
+.pn-infer .wk-rule { border-top: 1.5px solid var(--ink); margin: 4px 0; }
+.pn-infer .wk-concl { font-weight: 700; }
+.pn-dock { max-width: min(36rem, calc(100% - 32px)); }
+.pn-result { font-size: 16px; line-height: 24px; }
+.pn-limit { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+
+/* The call pane of step 14 over the lower third of the stage. */
+.wk-calls { position: absolute; left: 16px; right: 16px; bottom: 16px; max-height: 36%; background: var(--ground);
+  border: 1px solid var(--rule); border-radius: 4px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 12px; line-height: 18px; }
+.wk-calls p { margin: 0; }
+.wk-calls .wk-calls-q { font-size: 14px; line-height: 20px; color: var(--ink); }
+.wk-calls .wk-calls-lab { color: var(--ink-3); font-size: 12px; }
+.wk-calls ol { margin: 0; padding-left: 24px; overflow: auto; display: flex; flex-direction: column; gap: 4px; }
+.wk-calls .wk-call-head code { font-weight: 700; color: var(--ink); }
+.wk-calls .wk-call-sum { color: var(--ink-2); }
+.wk-calls .wk-call-meta { color: var(--ink-3); overflow-wrap: anywhere; }
+.wk-calls code { font-size: 12px; font-variant-ligatures: none; }
+
+/* Overlays the walkthrough draws on the stage atlas. */
+.net .flow-stated { stroke-width: 1.5; }
+
+.flow-end { display: flex; flex-direction: column; gap: 8px; max-width: 68ch; }
+.flow-end p { margin: 0; }
+.flow-end .walk-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+
+/* how.html: the station map at the head of the rules page. */
+.how-stations { display: flex; flex-direction: column; gap: 12px; }
+.see-station { font-size: 14px; line-height: 20px; margin: 0; }
+
+/* ---------------------------------------------------------------- phones */
+
+@media (max-width: 719px) {
+  .flow-map-h { display: none; }
+  .flow-map-v { display: block; }
+  .walk { grid-template-columns: minmax(0, 1fr); margin-right: 0; }
+  .walk-stage { grid-column: 1; grid-row: 1; top: 0; height: var(--stage-h); z-index: 2; background: var(--ground); margin-inline: -16px; }
+  .walk-text { grid-row: 2; }
+  .walk-step { min-height: 52svh; padding-block: 16px 32px; scroll-margin-top: calc(var(--stage-h) + 8px); }
+  .walk-text .walk-step:first-child { padding-top: 16px; }
+  .walk.is-live .walk-full { display: block; }
+  .wk-line { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 16px; min-height: 44px;
+    font-size: 14px; line-height: 20px; border-bottom: 1px solid var(--rule); }
+  .wk-line-nav { display: flex; gap: 4px; }
+  .wk-line-nav button { min-height: 36px; padding: 4px 12px; }
+  .wk-rail { display: none; }
+  .wk-panels.is-sheet { top: auto; bottom: 0; left: 0; right: 0; max-height: 42%; overflow: auto; background: var(--ground);
+    border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px; padding: 8px; pointer-events: auto; }
+  .wk-panels.is-sheet .pn { position: static; max-width: none; width: auto !important; max-height: none; flex-shrink: 0; }
+  .wk-panels.is-sheet .pn, .wk-panels.is-sheet .card-back, .wk-panels.is-sheet .pn-cert { overflow: visible; max-height: none; }
+  .wk-panels.is-sheet .pn-card .card-front { display: none; }
+  .wk-panels.is-sheet .card-flip, .wk-panels.is-sheet .card-back { transform: none; }
+  .wk-panels.is-sheet .pn-card .card-back > :not(.pn-head):not(.pn-sheet-count),
+  .wk-panels.is-sheet .pn-cert, .wk-panels.is-sheet .requirement-note, .wk-panels.is-sheet .pn-check { display: none; }
+  .wk-panels.is-sheet .pn-sheet-count { display: block; font-size: 12px; line-height: 18px; }
+  /* The result and limit of a step at the phone sizes of the first screen, so both fit the sheet together. */
+  .wk-panels.is-sheet .pn-result { font-size: 14px; line-height: 20px; }
+  .wk-panels.is-sheet .pn-limit { font-size: 12px; line-height: 18px; }
+  .wk-panels.is-sheet .pn-tag { align-self: flex-start; }
+  .walk-nav { display: none; }
+  .wk-calls { max-height: 46%; left: 8px; right: 8px; bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-flip, .v-swap > span, .wk-leaders { transition: none; }
+}
+.flow-map .fm-chip-box { fill: var(--ground); stroke: var(--ink); stroke-width: 1; }
+.flow-map a, .flow-map a:hover { text-decoration: none; }
+.pn-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; font-size: 12px; line-height: 18px; }
+.pn-tags .tag-open { padding: 0 8px; font-size: 12px; line-height: 18px; }
+.pn-pair { display: flex; flex-direction: column; gap: 4px; }
+@media (max-width: 719px) { .flow-theorems ul { grid-template-columns: minmax(0, 1fr); } }
+.pn-x { border-collapse: collapse; font-size: 12px; line-height: 18px; width: 100%; table-layout: fixed; }
+.pn-x th:first-child { width: 4.5rem; }
+.pn-x th { text-align: left; font-weight: 400; color: var(--ink-3); font-size: 12px; padding: 0 8px 4px 0; vertical-align: top; }
+.pn-x td { padding: 0 8px 0 0; vertical-align: top; min-width: 0; overflow-wrap: anywhere; }
+.pn-x .v-swap { display: grid; width: 100%; }
+.pn-x .v-swap > span { min-width: 0; }
+.pn-x .v-acc { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.pn-x-flag td { padding-top: 4px; overflow-wrap: normal; }
+.pn-x-flag .v-acc { display: block; }
+.pn-x .v-flag { white-space: normal; display: inline; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.pn-dl > div { grid-template-columns: 4.5rem minmax(0, 1fr); }
+@media (prefers-reduced-motion: reduce) {
+  .wk-svg *, .wk-panels *, .wk-panels, .wk-leaders, .flow-map * { transition: none !important; }
+}
+
+/* #walk=0 and Back from step 1 land on the transit map with its tool names in view. */
+#flow-map { scroll-margin-top: 24px; }

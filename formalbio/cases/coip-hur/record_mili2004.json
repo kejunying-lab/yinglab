@@ -1,0 +1,183 @@
+{
+  "added_fields_beyond_schema_v4": [
+    "extraction.experiments[exp_cellmix].asserted_output_defeaters"
+  ],
+  "agent_added_fields": [
+    "extraction.experiments[exp_cellmix].asserted_output_defeaters"
+  ],
+  "corpus": "AGENT-RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_hur",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_cfos",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "results largely from reassociation of molecules",
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_cellmix",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 563,
+                  "quote": "as detected by co-immunoprecipitation",
+                  "start": 526
+                }
+              },
+              {
+                "span": {
+                  "end": 623,
+                  "quote": "reassociation of molecules subsequent",
+                  "start": 586
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_cellmix"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "mili2004_c1",
+        "occurrence_id": "AGENT-RECON:mili2004_c1",
+        "relation_family": "measurement",
+        "relation_id": "associates_in_assay",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "results largely from reassociation of molecules",
+          "start": 0
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "HuR",
+          "start": 0
+        },
+        "head_term": "HuR",
+        "id": "e_hur",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "c-fos",
+          "start": 0
+        },
+        "head_term": "c-fos mRNA",
+        "id": "e_cfos",
+        "modifiers": [],
+        "sort": "mRNA"
+      }
+    ],
+    "experiments": [
+      {
+        "asserted_output_defeaters": [
+          "MEAS-COIP-PULLDOWN/defeater/0"
+        ],
+        "id": "exp_cellmix",
+        "method_span": {
+          "end": 0,
+          "quote": "cell populations expressing the tagged protein",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "c-fos mRNA recovered in the HuR",
+            "start": 0
+          },
+          "value": "c-fos mRNA recovered in the HuR immunoprecipitate"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "an experimental approach that distinguished in",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN/issue/postlysis_reassociation_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": null,
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "association of HuR with c-fos as",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "AGENT-RECON:mili2004",
+    "schema_version": "2026-11-25",
+    "tokens": []
+  },
+  "field_id": "AGENT-RECON:field:rna_binding_proteins",
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:mili2004",
+  "provenance": {
+    "basis": [
+      "PubMed abstract of the letter; the publisher and archive renderings of the body text could not be read by the agent"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "The cell-mixing design is recorded as the postlysis_reassociation_control that MEAS-COIP-PULLDOWN requires, and its outcome by asserting the contract's post-lysis reassociation defeater.",
+      "asserted_output_defeaters on exp_cellmix is not a schema v4 field. It is added by hand, as in the package's SIMULATED example D, so that the checklist sees the defeater the letter establishes, and it is named in added_fields_beyond_schema_v4.",
+      "Evidence spans have offsets 0, because no source file was indexed. The quote and author_wording of each claim are fragments of the abstract; the other evidence quotes are the agent's short descriptions of the experiment, cut to six words, not quotations. Reported controls hold only what the abstract states, so the open control assumptions of a certificate describe what this reconstruction read, not necessarily what the paper reports.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY and no PMCID; evidence quotes and the author's wording of each claim are cut to at most six words, and each claim quote the agent had paraphrased is replaced by a fragment of the paper's text. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Mili S and Steitz JA, RNA 10, 1692-1694 (2004)",
+      "doi": "10.1261/rna.7151404",
+      "pmid": "15388877",
+      "read": "PubMed abstract"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "record_kind": "agent_reconstruction_of_published_claims",
+  "schema_version": "2026-11-25",
+  "source_sha256": "88ab0e7c4376489cf2c67ec43d3cdaac1743093379bbaca12eb704a1db9c4e04",
+  "state": "validated",
+  "subfield_id": "AGENT-RECON:subfield:mrna_stability"
+}

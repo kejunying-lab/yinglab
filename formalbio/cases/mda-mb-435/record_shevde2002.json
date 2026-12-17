@@ -1,0 +1,528 @@
+{
+  "claim_annotations": {
+    "c_brms1_mel": {
+      "claim_type": "melanoma attribution",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_exp_c81619_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_exp_meljuso_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    }
+  },
+  "corpus": "published_literature",
+  "dependency_evidence": [
+    {
+      "claim_id": "c_exp_meljuso_observation",
+      "evidence": {
+        "end": 920,
+        "quote": "significantly suppressed metastasis compared to vector-only",
+        "start": 846
+      },
+      "experiment_id": "exp_meljuso",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "shevde2002_source_packet.txt"
+    },
+    {
+      "claim_id": "c_exp_c81619_observation",
+      "evidence": {
+        "end": 920,
+        "quote": "significantly suppressed metastasis compared to vector-only",
+        "start": 846
+      },
+      "experiment_id": "exp_c81619",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "shevde2002_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_mel",
+      "evidence": {
+        "end": 920,
+        "quote": "significantly suppressed metastasis compared to vector-only",
+        "start": 846
+      },
+      "experiment_id": "exp_meljuso",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "shevde2002_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_mel",
+      "evidence": {
+        "end": 920,
+        "quote": "significantly suppressed metastasis compared to vector-only",
+        "start": 846
+      },
+      "experiment_id": "exp_c81619",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "shevde2002_source_packet.txt"
+    }
+  ],
+  "display_claims": {
+    "c_brms1_mel": "BRMS1 can suppress metastasis in the tested human melanoma lines",
+    "c_exp_c81619_observation": "Metastasis was lower in BRMS1-transfected C8161.9 cells",
+    "c_exp_meljuso_observation": "Metastasis was lower in BRMS1-transfected MelJuSo cells"
+  },
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "meljuso",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_meljuso",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "significantly suppressed metastasis compared to vector-only",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_meljuso"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_exp_meljuso_observation",
+        "occurrence_id": "PMID:11822878:rebuild:c_exp_meljuso_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 920,
+          "quote": "significantly suppressed metastasis compared to vector-only",
+          "start": 846
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "c81619",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_c81619",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "significantly suppressed metastasis compared to vector-only",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_c81619"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_exp_c81619_observation",
+        "occurrence_id": "PMID:11822878:rebuild:c_exp_c81619_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 920,
+          "quote": "significantly suppressed metastasis compared to vector-only",
+          "start": 846
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "mel",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_meljuso",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "significantly suppressed metastasis compared to vector-only",
+                  "start": 0
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_c81619",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 59,
+                  "quote": "significantly suppressed metastasis compared to vector-only",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_meljuso",
+          "exp_c81619"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_brms1_mel",
+        "occurrence_id": "PMID:11822878:rebuild:c_brms1_mel",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 920,
+          "quote": "significantly suppressed metastasis compared to vector-only",
+          "start": 846
+        }
+      }
+    ],
+    "entities": [
+      {
+        "evidence": {
+          "end": 157,
+          "quote": "BRMS1",
+          "start": 152
+        },
+        "head_term": "BRMS1",
+        "id": "factor",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 116,
+          "quote": "metastasis",
+          "start": 106
+        },
+        "head_term": "metastatic lesions",
+        "id": "met",
+        "modifiers": [],
+        "sort": "Phenotype"
+      },
+      {
+        "evidence": {
+          "end": 775,
+          "quote": "MelJuSo",
+          "start": 768
+        },
+        "head_term": "MelJuSo cells",
+        "id": "meljuso",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 787,
+          "quote": "C8161.9",
+          "start": 780
+        },
+        "head_term": "C8161.9 cells",
+        "id": "c81619",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 767,
+          "quote": "human melanoma cell lines",
+          "start": 742
+        },
+        "head_term": "human melanoma cells",
+        "id": "mel",
+        "modifiers": [],
+        "sort": "CellPopulation"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_meljuso",
+        "method_span": {
+          "end": 920,
+          "quote": "significantly suppressed metastasis compared to vector-only",
+          "start": 846
+        },
+        "readout": {
+          "evidence": {
+            "end": 920,
+            "quote": "significantly suppressed metastasis compared to vector-only",
+            "start": 846
+          },
+          "value": "Metastasis after stable BRMS1 transfection"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 919,
+              "quote": "vector-only transfectants",
+              "start": 894
+            },
+            "id": "ctl:typed:vehicle_or_mock_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 775,
+              "quote": "MelJuSo",
+              "start": 768
+            },
+            "value": "MelJuSo"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 734,
+              "quote": "Stable transfectants of BRMS1",
+              "start": 705
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 881,
+              "quote": "suppressed metastasis",
+              "start": 860
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_c81619",
+        "method_span": {
+          "end": 920,
+          "quote": "significantly suppressed metastasis compared to vector-only",
+          "start": 846
+        },
+        "readout": {
+          "evidence": {
+            "end": 920,
+            "quote": "significantly suppressed metastasis compared to vector-only",
+            "start": 846
+          },
+          "value": "Metastasis after stable BRMS1 transfection"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 919,
+              "quote": "vector-only transfectants",
+              "start": 894
+            },
+            "id": "ctl:typed:vehicle_or_mock_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 787,
+              "quote": "C8161.9",
+              "start": 780
+            },
+            "value": "C8161.9"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 734,
+              "quote": "Stable transfectants of BRMS1",
+              "start": 705
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 881,
+              "quote": "suppressed metastasis",
+              "start": 860
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "PMID:11822878",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 775,
+          "quote": "MelJuSo",
+          "start": 768
+        },
+        "experiment_ids": [
+          "exp_meljuso"
+        ],
+        "id": "tok_meljuso",
+        "kind": "cell_line",
+        "text": "MelJuSo"
+      },
+      {
+        "evidence": {
+          "end": 787,
+          "quote": "C8161.9",
+          "start": 780
+        },
+        "experiment_ids": [
+          "exp_c81619"
+        ],
+        "id": "tok_c81619",
+        "kind": "cell_line",
+        "text": "C8161.9"
+      }
+    ]
+  },
+  "label": "EXPLORATORY",
+  "paper_id": "PMID:11822878",
+  "provenance": {
+    "designation": "EXPLORATORY source-based reconstruction",
+    "mapper": "agent",
+    "notes": [
+      "Evidence offsets index the saved source packet. Source quotations have at most 25 whitespace-delimited words. Display claims are unquoted paraphrases.",
+      "No later challenge is asserted in the publication record. Tokens name the materials reported at publication; later identity information enters the withdrawal inputs."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 74,
+        "path": "sources/excerpt-018.txt",
+        "sha256": "ccf1491f4624ef7d78bbc3bec2c86d9dfe1220e50f74e5fc2c8a6e5e2b86c529",
+        "start": 0
+      },
+      {
+        "end": 74,
+        "path": "sources/excerpt-018.txt",
+        "sha256": "ccf1491f4624ef7d78bbc3bec2c86d9dfe1220e50f74e5fc2c8a6e5e2b86c529",
+        "start": 0
+      },
+      {
+        "end": 74,
+        "path": "sources/excerpt-018.txt",
+        "sha256": "ccf1491f4624ef7d78bbc3bec2c86d9dfe1220e50f74e5fc2c8a6e5e2b86c529",
+        "start": 0
+      },
+      {
+        "end": 74,
+        "path": "sources/excerpt-018.txt",
+        "sha256": "ccf1491f4624ef7d78bbc3bec2c86d9dfe1220e50f74e5fc2c8a6e5e2b86c529",
+        "start": 0
+      }
+    ],
+    "packet_sources": [
+      {
+        "packet_end": 1434,
+        "packet_start": 0,
+        "path": "shevde_existing_11822878_abstract.txt",
+        "role": "PRIMARY publication text"
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Shevde LA et al., Exp Cell Res 273:229",
+      "doi": "10.1006/excr.2001.5452",
+      "pmid": "11822878",
+      "read": "PubMed abstract",
+      "text_file": "shevde2002_source_packet.txt"
+    },
+    "written_by": "Codex",
+    "written_on": "2026-11-13"
+  },
+  "schema_version": "4",
+  "source_coverage": {
+    "abstract": true,
+    "citation_discrepancy": "Existing record is Experimental Cell Research, not the requested Clinical and Experimental Metastasis citation. Included explicitly as the existing-record paper; requested citation remains unresolved.",
+    "full_text": false,
+    "supplement": false
+  },
+  "source_sha256": "4a604bf2cd6f64082d424567890a510a9cada5c0eeb76ebc99ec791807b1e0a3",
+  "state": "validated"
+}

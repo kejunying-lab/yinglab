@@ -1,0 +1,313 @@
+/* Formalizing biology, the site of formalbio. Reading pages (Kernel, Install, How it decides) and working pages
+   (Check, Trace, Agents, Library, Contracts, Relations, Bench, cases) share one system: colours from the paper's
+   figure key, Oxygen for text, JetBrains Mono for strings a reader could type. Sources of every token are in
+   DESIGN.md; the tokens of the third site follow the second site's block below. */
+
+@font-face { font-family: Oxygen; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/oxygen-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Oxygen; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/oxygen-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Oxygen; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/oxygen-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Oxygen; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/oxygen-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* JetBrains Mono 2.225, subset by tools/subset_mono_font.py; the range is the subset's character map. */
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/jetbrains-mono-400-subset.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0393-0394, U+03B1-03B2, U+03B9-03BA, U+03C1, U+2013-2014, U+2019, U+201C-201D, U+2026, U+2192, U+2194, U+2200, U+2203, U+2208-2209, U+220B-220C, U+2212, U+2227-2228, U+2260, U+2264-2265, U+27E8-27E9; }
+
+:root {
+  /* Layout: one left-aligned column of at most 72rem; prose at most 68ch; working pages split into a
+     table or graph and a detail pane. */
+  --ground: #ffffff;
+  --panel: #f4f3f4;
+  --ink: #181114;
+  --ink-2: #544b52;
+  --ink-3: #6e676c;
+  --rule: #dcd9da;
+  --licensed: #557565;
+  --on-licensed: #ffffff;
+  --withheld: #b9b6b6;
+  --highlight: #e3ebe6;
+  --sans: Oxygen, "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --t-fast: 120ms;
+  --t-edge: 160ms;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: never-dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #161214; --panel: #1f1a1d; --ink: #ece8ea; --ink-2: #b8b0b5; --ink-3: #9a9297;
+    --rule: #3a3337; --licensed: #8db39e; --on-licensed: #161214; --withheld: #6d686a;
+    --highlight: #2a3a31;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #161214; --panel: #1f1a1d; --ink: #ece8ea; --ink-2: #b8b0b5; --ink-3: #9a9297;
+  --rule: #3a3337; --licensed: #8db39e; --on-licensed: #161214; --withheld: #6d686a;
+  --highlight: #2a3a31;
+  color-scheme: dark;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; --t-edge: 0ms; }
+}
+
+/* Tokens of the third site (site specification, "Tokens added" and "Motion tokens and rules"). Colours stay the
+   recorded ones above; these name strokes, sizes and durations of the network, the workflow and the stage, so that
+   net.js, flow.js and stage.js read one value. SVG strokes take the width tokens unitless through calc(). */
+:root {
+  --head-h: 56px;                 /* the header row; the first screen and the pinned stage start under it */
+  --edge-idle: var(--rule);       /* idle licensing and citation edges, 0.5 px */
+  --edge-idle-w: 0.5;
+  --edge-lit: var(--licensed);    /* the licences of a selected or job element, 1 px */
+  --edge-lit-w: 1;
+  --dim: 0.2;                     /* marks off the hovered path */
+  --ceiling-w: 3;                 /* ceiling arc along a family sector */
+  --tick-len: 4;                  /* rank tick inside a sector */
+  --sector-w: 1;                  /* sector rule */
+  --halo-w: 1.5;                  /* condition and defeater dots around a contract */
+  --disc-r: 4;                    /* conclusion disc at the whole view; 6 from zoom 1.6 */
+  --disc-r-zoom: 6;
+  --ring-thin: 1.5;               /* conditional and unlicensed status rings */
+  --ring-thick: 3;                /* licensed and blocked status rings */
+  --ring-gap: 1.5;                /* gap between a disc and its ring */
+  --pulse-w: 3;                   /* the only travelling mark, 26 px dash */
+  --pulse-dash: 26;
+  --main-line-w: 4;               /* workflow main line, --ink */
+  --agent-line-w: 2;              /* agent line, --ink-2 */
+
+
+  --station: 12px;                /* station ring on the transit map; 8 px on the rail */
+  --station-rail: 8px;
+  --panel-max: 22rem;             /* an anchored panel or the right drawer */
+  --rail-w: 10rem;                /* station rail on the stage */
+  --stage-h: calc(100svh - var(--head-h));
+  --t-camera: 700ms;              /* d3.interpolateZoom, cubic in-out */
+  --t-beat: 1400ms;               /* one job beat; pacing, kept under reduced motion */
+  --t-fly: 480ms;                 /* a quote chip or string to its anchor, ease-out */
+  --t-morph: 600ms;               /* the Map layout of the Library page, cubic in-out */
+  --t-travel: 900ms;              /* the rail token between stations; one call in the call pane */
+  --t-sweep: 1600ms;              /* arrival, once per session */
+  --t-play: 5000ms;               /* one walkthrough step on Play; pacing, kept under reduced motion */
+  --ease-camera: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --ease-fly: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+@media (max-width: 719px) {
+  :root { --stage-h: 56svh; }
+}
+@media (prefers-color-scheme: never-dark) {
+  :root:not([data-theme="light"]) { --dim: 0.25; }
+}
+:root[data-theme="dark"] { --dim: 0.25; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-camera: 0ms; --t-fly: 0ms; --t-morph: 0ms; --t-travel: 0ms; --t-sweep: 0ms; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--ground); color: var(--ink);
+  font-family: var(--sans); font-size: 16px; line-height: 26px; font-synthesis: none;
+}
+.wrap {
+  max-width: 72rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+  display: flex; flex-direction: column; gap: 48px;
+}
+main { display: flex; flex-direction: column; gap: 48px; min-width: 0; }
+main > section, main > div, main > figure { min-width: 0; }
+section { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+
+h1, h2, h3 { margin: 0; font-weight: 700; text-wrap: balance; }
+h1 { font-size: 36px; line-height: 44px; max-width: 30ch; }
+h2 { font-size: 24px; line-height: 30px; }
+h3 { font-size: 18px; line-height: 26px; }
+p, ul, ol, dl, figure, pre { margin: 0; }
+p, li, dd { max-width: 68ch; }
+a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+code, pre, kbd { font-family: var(--mono); font-size: 14px; }
+/* Mono shows strings exactly as typed: contextual ligatures would draw != as ≠ and => as ⇒ in Lean. */
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }
+var, em, i, cite { font-style: normal; }
+.standfirst { font-size: 18px; line-height: 28px; max-width: 60ch; }
+.lead { max-width: 68ch; }
+.caption, figcaption { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.num, .count, td.num { font-variant-numeric: tabular-nums; }
+.sha { white-space: nowrap; }
+.desig { font-size: 12px; color: var(--ink-3); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.skip-link { position: absolute; left: 16px; top: -64px; padding: 8px 12px; background: var(--ground); color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 4px; z-index: 10; }
+.skip-link:focus { top: 8px; }
+.nw { white-space: nowrap; }   /* FB.nameHTML */
+.downloads a { overflow-wrap: anywhere; }
+main:focus { outline: none; }
+
+/* Header and footer. The header is one row of --head-h: the wordmark, which every page but home carries (the home
+   H1 is the name), and the seven links, of which the first three are the jobs. It does not stick. Each link is a
+   44 px target; on a phone the links wrap under the wordmark. */
+.site-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px;
+  min-height: var(--head-h); border-bottom: 1px solid var(--rule); }
+.site-head-home { justify-content: flex-end; border-bottom: 0; }
+.wordmark { font-weight: 700; font-size: 18px; line-height: 24px; text-decoration: none; white-space: nowrap;
+  display: inline-flex; align-items: center; min-height: 44px; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px;
+  font-size: 14px; line-height: 20px; }
+.site-nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { text-decoration: underline; }
+.site-nav a[aria-current] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; }
+.site-foot { border-top: 1px solid var(--rule); padding-top: 16px; font-size: 12px; line-height: 18px;
+  color: var(--ink-2); display: flex; flex-direction: column; gap: 4px; }
+.site-foot p { max-width: none; }
+.caption code, figcaption code, .site-foot code { font-size: 12px; }
+
+/* Page head */
+.page-head { display: flex; flex-direction: column; gap: 12px; }
+
+/* Status marks: the word after a square, filled or outlined as the paper's Fig. 1c marks a licence state. */
+small.nm { font-size: 12px; line-height: 18px; }
+input[type="search"]::-webkit-search-cancel-button { filter: grayscale(1); }
+.status { display: inline-block; justify-self: start; font-size: 12px; line-height: 20px; white-space: nowrap; color: var(--ink); }
+.status::before { content: ""; display: inline-block; box-sizing: border-box; width: 9px; height: 9px; margin-right: 6px;
+  border: 1.5px solid transparent; transition: background-color var(--t-fast), border-color var(--t-fast); }
+.status-licensed::before { background: var(--licensed); border-color: var(--licensed); }
+.status-conditional::before { border-color: var(--licensed); }
+.status-blocked::before { background: var(--withheld); border-color: var(--withheld); }
+.status-unlicensed { color: var(--ink-3); }
+.status-unlicensed::before { border-color: var(--withheld); }
+.status-none { color: var(--ink-3); }
+.status-none::before { display: none; }
+.tag-open { display: inline-block; border: 1px dashed var(--ink-3); border-radius: 4px; padding: 2px 8px;
+  font-size: 14px; line-height: 20px; max-width: 100%; overflow-wrap: anywhere; }
+.tag-kind { color: var(--ink-3); margin-right: 6px; font-size: 12px; }
+
+/* Buttons and inputs */
+button, .button { font: inherit; font-size: 14px; line-height: 20px; border-radius: 4px; padding: 6px 14px;
+  cursor: pointer; border: 1px solid var(--ink); background: var(--ground); color: var(--ink); }
+button.primary { background: var(--ink); color: var(--ground); }
+/* A pressed toggle takes the selection form; the ink fill marks only the primary action. */
+button[aria-pressed="true"] { background: var(--highlight); color: var(--ink); border: 2px solid var(--ink); padding: 5px 13px; }
+button:disabled, .runtime button[aria-disabled="true"], .cl-live button[aria-disabled="true"] { cursor: not-allowed; color: var(--ink-3); border-color: var(--ink-3); background: var(--ground); }
+input[type=radio], input[type=checkbox] { accent-color: var(--ink); }
+input[type="search"], input[type="text"], select, textarea {
+  font: inherit; font-size: 14px; line-height: 20px; color: var(--ink); background: var(--ground);
+  border: 1px solid var(--ink-3); border-radius: 4px; padding: 6px 8px; min-width: 0; max-width: 100%; }
+textarea { font-family: var(--mono); font-size: 12px; width: 100%; min-height: 12rem; }
+label { font-size: 14px; line-height: 20px; }
+.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.control-label { font-size: 14px; line-height: 20px; font-weight: 700; min-width: 4.5rem; }
+.checks { display: inline-flex; flex-wrap: wrap; gap: 4px 16px; }
+.checks label { display: inline-flex; align-items: center; gap: 8px; }
+.retry { justify-self: start; align-self: flex-start; }
+
+/* Tables */
+.table-scroll { overflow-x: auto; max-width: 100%; }
+table { border-collapse: collapse; font-size: 14px; line-height: 20px; width: 100%; }
+caption { text-align: left; font-size: 12px; line-height: 18px; color: var(--ink-3); padding-bottom: 8px; }
+th { text-align: left; font-weight: 700; vertical-align: bottom; }
+th, td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td code, th code { font-size: 12px; }
+.cmd-table td:first-child { min-width: 12rem; }
+.cmd-table code .arg { white-space: nowrap; }
+
+/* Code */
+pre { background: var(--panel); border-radius: 4px; padding: 12px 16px; overflow-x: auto; max-width: 100%;
+  font-size: 12px; line-height: 20px; }
+pre code { font-size: inherit; }
+
+.plain-list { padding-left: 18px; font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 8px; }
+.tag-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.statuses { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 12px 16px; align-items: baseline; }
+.statuses dd { margin: 0; }
+.pages-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.pages-list a { font-weight: 700; }
+
+.lib-controls .field.field-sort { display: none; }
+
+/* Narrow screens */
+@media (max-width: 719px) {
+  .site-head { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding-top: 4px; }
+  .site-head-home { padding-top: 8px; }
+  .site-nav ul { justify-content: flex-start; gap: 0 16px; }
+}
+@media (max-width: 359px) {
+  .site-nav ul { gap: 0 12px; }
+}
+@media (max-width: 899px) {
+  .worked-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  h1 { font-size: 24px; line-height: 30px; }
+  h2 { font-size: 18px; line-height: 26px; }
+  h3 { font-size: 16px; line-height: 24px; }
+  .card-pane h2 code { font-size: 18px; }
+  .worked { padding: 16px; }
+  .lib-controls .field.field-sort { display: flex; }
+  .lib-table thead { display: none; }
+  .lib-table, .lib-table tbody, .lib-table tr, .lib-table td { display: block; width: 100%; }
+  .lib-table tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .lib-table td { border: 0; padding: 4px 0; }
+  .lib-table td.c-counts { display: block; color: var(--ink-3); font-size: 12px; }
+  .lib-table td.c-n { display: none; }
+  /* The counts line names the counts in words, so the caption is kept for screen readers only. */
+  .lib-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lib-table tbody tr.is-selected { background: var(--highlight); }
+  .lib-table tbody tr.is-selected td { background: transparent; }
+  /* Tables marked .stack become one block per row; a cell with data-label shows its column name. */
+  table.stack caption { display: block; }
+  table.stack thead { display: none; }
+  table.stack, table.stack tbody, table.stack tr { display: block; width: 100%; }
+  table.stack tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  table.stack td { display: block; border: 0; padding: 4px 0; }
+  table.stack td.st-inline { display: inline-block; margin-right: 16px; }
+  table.stack td.num { text-align: left; }
+  table.stack td[data-label]::before { content: attr(data-label) " "; color: var(--ink-3); font-size: 12px; margin-right: 4px; }
+  /* An empty cell would show its column name alone (the Default of an option without one) or a blank line. */
+  table.stack td:empty { display: none; }
+
+
+
+
+  table.stack .change-word { white-space: normal; }
+  table.stack tbody tr.is-selected { background: var(--highlight); }
+  table.stack tbody tr.is-selected td { background: transparent; }
+  .cert-rows { grid-template-columns: max-content minmax(0, 1fr); }
+  .cert-rows .rk { grid-column: 2; }
+  .card-pane { padding: 16px; }
+}
+@media (min-width: 640px) {
+  .lib-table td.c-counts { display: none; }
+}
+
+/* Home, case pages and the bench. Additions of the second site, each with one role: a display size for the
+   home H1, a 2 px ink rule above each bench, the strip of one derivation, the board and its withdrawal
+   sequence, the call log. Colours, type, the 4 px radius and the status marks are the recorded system above. */
+
+:root { --t-step: 120ms; --t-state: 160ms; --t-pulse: 360ms; --t-draw: 240ms; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-step: 0ms; --t-state: 0ms; --t-pulse: 0ms; --t-draw: 0ms; }
+  .stage, .board *, .board *::before, .stack > span, .strip-fig * { transition: none !important; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+button.quiet { border-color: var(--ink-3); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.quiet-text { color: var(--ink-2); }
+
+/* Home head: the one display line of the site. */
+.display { font-size: 48px; line-height: 56px; max-width: 24ch; letter-spacing: -0.01em; }
+.home-head { gap: 16px; }
+.home-head .desig, .recon { font-size: 12px; line-height: 18px; color: var(--ink-2); max-width: 90ch; }
+
+
+@media (max-width: 639px) {
+  .display { font-size: 32px; line-height: 40px; }
+}

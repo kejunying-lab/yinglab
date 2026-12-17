@@ -1,0 +1,1242 @@
+{
+  "claim_annotations": {
+    "c_231_effect": {
+      "claim_type": "effect in named line",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_231_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_435_breast_attribution": {
+      "claim_type": "breast-carcinoma attribution from MDA-MB-435",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_435_effect": {
+      "claim_type": "effect in named line",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_435_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_435_tumour_observation": {
+      "claim_type": "observation",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_brms1_breast": {
+      "claim_type": "breast-carcinoma attribution with an independent breast line",
+      "note": null,
+      "paraphrase": true
+    },
+    "c_brms1_tumourigenicity": {
+      "claim_type": "negative effect claim",
+      "note": "Preserves the authors assertion; no equivalence test or margin is invented.",
+      "paraphrase": true
+    }
+  },
+  "corpus": "published_literature",
+  "dependency_evidence": [
+    {
+      "claim_id": "c_435_observation",
+      "evidence": {
+        "end": 14989,
+        "quote": "both the incidence of metastasis and",
+        "start": 14860
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_435_effect",
+      "evidence": {
+        "end": 14989,
+        "quote": "both the incidence of metastasis and",
+        "start": 14860
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_231_observation",
+      "evidence": {
+        "end": 14989,
+        "quote": "both the incidence of metastasis and",
+        "start": 14860
+      },
+      "experiment_id": "exp_231",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_231_effect",
+      "evidence": {
+        "end": 14989,
+        "quote": "both the incidence of metastasis and",
+        "start": 14860
+      },
+      "experiment_id": "exp_231",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_435_breast_attribution",
+      "evidence": {
+        "end": 893,
+        "quote": "metastasis suppression in human breast",
+        "start": 844
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_breast",
+      "evidence": {
+        "end": 893,
+        "quote": "metastasis suppression in human breast",
+        "start": 844
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_breast",
+      "evidence": {
+        "end": 893,
+        "quote": "metastasis suppression in human breast",
+        "start": 844
+      },
+      "experiment_id": "exp_231",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_435_tumour_observation",
+      "evidence": {
+        "end": 15140,
+        "quote": "tumors still formed and grew at",
+        "start": 15093
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_tumourigenicity",
+      "evidence": {
+        "end": 15561,
+        "quote": "metastasis is suppressed, whereas tumorigenicity is",
+        "start": 15505
+      },
+      "experiment_id": "exp_435",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    },
+    {
+      "claim_id": "c_brms1_tumourigenicity",
+      "evidence": {
+        "end": 15561,
+        "quote": "metastasis is suppressed, whereas tumorigenicity is",
+        "start": 15505
+      },
+      "experiment_id": "exp_231",
+      "note": "Citation binds this experiment to the claim; multiple experiments are alternatives in the frozen graph.",
+      "source_packet": "seraj2000_source_packet.txt"
+    }
+  ],
+  "display_claims": {
+    "c_231_effect": "BRMS1 can suppress metastasis in MDA-MB-231 cells",
+    "c_231_observation": "Metastatic burden was lower in BRMS1-transfected MDA-MB-231 cells",
+    "c_435_breast_attribution": "The MDA-MB-435 experiment supports BRMS1 metastasis suppression in breast carcinoma",
+    "c_435_effect": "BRMS1 can suppress metastasis in MDA-MB-435 cells",
+    "c_435_observation": "Metastatic burden was lower in BRMS1-transfected MDA-MB-435 cells",
+    "c_435_tumour_observation": "BRMS1-transfected MDA-MB-435 cells retained local tumor formation",
+    "c_brms1_breast": "BRMS1 can suppress metastasis in human breast carcinoma",
+    "c_brms1_tumourigenicity": "BRMS1 did not suppress tumorigenicity in the reported breast-carcinoma models"
+  },
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "line435",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "both the incidence of metastasis and",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_435_observation",
+        "occurrence_id": "PMID:10850410:rebuild:c_435_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 14989,
+          "quote": "both the incidence of metastasis and",
+          "start": 14860
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "line435",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "both the incidence of metastasis and",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_435_effect",
+        "occurrence_id": "PMID:10850410:rebuild:c_435_effect",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 14989,
+          "quote": "both the incidence of metastasis and",
+          "start": 14860
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "line231",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_231",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32,
+                  "quote": "MDA-MB-231 cells and derivatives",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "both the incidence of metastasis and",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_231"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_231_observation",
+        "occurrence_id": "PMID:10850410:rebuild:c_231_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "negative",
+        "span": {
+          "end": 14989,
+          "quote": "both the incidence of metastasis and",
+          "start": 14860
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "line231",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_231",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32,
+                  "quote": "MDA-MB-231 cells and derivatives",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 36,
+                  "quote": "both the incidence of metastasis and",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_231"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_231_effect",
+        "occurrence_id": "PMID:10850410:rebuild:c_231_effect",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 14989,
+          "quote": "both the incidence of metastasis and",
+          "start": 14860
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "breast",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_435_breast_attribution",
+        "identity_requirements": [
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_435"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0417",
+            "value": "breast carcinoma"
+          }
+        ],
+        "occurrence_id": "PMID:10850410:rebuild:c_435_breast_attribution",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 893,
+          "quote": "metastasis suppression in human breast",
+          "start": 844
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "factor",
+            "role": "factor"
+          },
+          {
+            "entity_id": "breast",
+            "role": "target"
+          },
+          {
+            "entity_id": "met",
+            "role": "readout"
+          }
+        ],
+        "direction": "decrease",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_231",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32,
+                  "quote": "MDA-MB-231 cells and derivatives",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435",
+          "exp_231"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_brms1_breast",
+        "identity_requirements": [
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_435"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0417",
+            "value": "breast carcinoma"
+          },
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_231"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 38,
+                  "quote": "metastasis suppression in human breast",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0062",
+            "value": "breast carcinoma"
+          }
+        ],
+        "occurrence_id": "PMID:10850410:rebuild:c_brms1_breast",
+        "relation_family": "intervention",
+        "relation_id": "can_induce",
+        "sign": "negative",
+        "span": {
+          "end": 893,
+          "quote": "metastasis suppression in human breast",
+          "start": 844
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "line435",
+            "role": "target"
+          },
+          {
+            "entity_id": "tumour",
+            "role": "readout"
+          }
+        ],
+        "direction": "no_reported_difference",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 31,
+                  "quote": "tumors still formed and grew at",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_435_tumour_observation",
+        "occurrence_id": "PMID:10850410:rebuild:c_435_tumour_observation",
+        "relation_family": "measurement",
+        "relation_id": "state",
+        "sign": "unspecified",
+        "span": {
+          "end": 15140,
+          "quote": "tumors still formed and grew at",
+          "start": 15093
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "brms1_transfection",
+            "role": "regime"
+          },
+          {
+            "entity_id": "breast",
+            "role": "target"
+          },
+          {
+            "entity_id": "tumour",
+            "role": "readout"
+          }
+        ],
+        "direction": "no_reported_difference",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_435",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "metastasis is suppressed, whereas tumorigenicity is",
+                  "start": 0
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_231",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-PHYSIOLOGY-BIOASSAY",
+                "relation_id": "state",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32,
+                  "quote": "MDA-MB-231 cells and derivatives",
+                  "start": 0
+                }
+              },
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "metastasis is suppressed, whereas tumorigenicity is",
+                  "start": 0
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_435",
+          "exp_231"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "c_brms1_tumourigenicity",
+        "identity_requirements": [
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_435"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "metastasis is suppressed, whereas tumorigenicity is",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0417",
+            "value": "breast carcinoma"
+          },
+          {
+            "attribute": "tumour_of_origin",
+            "experiment_ids": [
+              "exp_231"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 51,
+                  "quote": "metastasis is suppressed, whereas tumorigenicity is",
+                  "start": 0
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0062",
+            "value": "breast carcinoma"
+          }
+        ],
+        "occurrence_id": "PMID:10850410:rebuild:c_brms1_tumourigenicity",
+        "relation_family": "negative",
+        "relation_id": "not_shown",
+        "sign": "unspecified",
+        "span": {
+          "end": 15561,
+          "quote": "metastasis is suppressed, whereas tumorigenicity is",
+          "start": 15505
+        }
+      }
+    ],
+    "entities": [
+      {
+        "evidence": {
+          "end": 154,
+          "quote": "BRMS1",
+          "start": 149
+        },
+        "head_term": "BRMS1",
+        "id": "factor",
+        "modifiers": [],
+        "sort": "Gene"
+      },
+      {
+        "evidence": {
+          "end": 807,
+          "quote": "metastasis",
+          "start": 797
+        },
+        "head_term": "metastatic lesions",
+        "id": "met",
+        "modifiers": [],
+        "sort": "Phenotype"
+      },
+      {
+        "evidence": {
+          "end": 3423,
+          "quote": "MDA-MB-435",
+          "start": 3413
+        },
+        "head_term": "MDA-MB-435 cells",
+        "id": "line435",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 4003,
+          "quote": "MDA-MB-231",
+          "start": 3993
+        },
+        "head_term": "MDA-MB-231 cells",
+        "id": "line231",
+        "modifiers": [],
+        "sort": "CellLine"
+      },
+      {
+        "evidence": {
+          "end": 892,
+          "quote": "human breast carcinoma",
+          "start": 870
+        },
+        "head_term": "human breast carcinoma cells",
+        "id": "breast",
+        "modifiers": [],
+        "sort": "CellPopulation"
+      },
+      {
+        "evidence": {
+          "end": 8386,
+          "quote": "progressively growing tumors",
+          "start": 8358
+        },
+        "head_term": "progressively growing tumors",
+        "id": "tumour",
+        "modifiers": [],
+        "sort": "Phenotype"
+      },
+      {
+        "evidence": {
+          "end": 4206,
+          "start": 3886
+        },
+        "head_term": "BRMS1 transfection",
+        "id": "brms1_transfection",
+        "modifiers": [],
+        "sort": "Regime",
+        "sort_source_spans": [
+          {
+            "path": "record_seraj2000_seraj2000_source_packet.txt",
+            "span": {
+              "end": 4206,
+              "start": 3886
+            }
+          },
+          {
+            "path": "record_seraj2000_seraj2000_source_packet.txt",
+            "span": {
+              "end": 15561,
+              "start": 15505
+            }
+          }
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_435",
+        "method_span": {
+          "end": 10261,
+          "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+          "start": 10210
+        },
+        "readout": {
+          "evidence": {
+            "end": 10261,
+            "quote": "spontaneous metastasis assay using MDA-MB-435 cells",
+            "start": 10210
+          },
+          "value": "Spontaneous metastases from MDA-MB-435 mammary tumors"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 18910,
+              "quote": "MDA-MB-435/pcDNA3",
+              "start": 18893
+            },
+            "id": "ctl:typed:vehicle_or_mock_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 3423,
+              "quote": "MDA-MB-435",
+              "start": 3413
+            },
+            "value": "MDA-MB-435"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 10352,
+              "quote": "injected into exposed axillary mammary fat",
+              "start": 10305
+            },
+            "value": "Spontaneous metastasis from mammary-fat-pad tumors"
+          },
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 9005,
+              "quote": "transfection of full-length BRMS1 cDNA",
+              "start": 8967
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 10688,
+              "quote": "visible metastases were",
+              "start": 10656
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_231",
+        "method_span": {
+          "end": 9795,
+          "quote": "MDA-MB-231 cells and derivatives",
+          "start": 9763
+        },
+        "readout": {
+          "evidence": {
+            "end": 9795,
+            "quote": "MDA-MB-231 cells and derivatives",
+            "start": 9763
+          },
+          "value": "Lung colonization after MDA-MB-231 tail-vein injection"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 4003,
+              "quote": "MDA-MB-231",
+              "start": 3993
+            },
+            "value": "MDA-MB-231"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 9865,
+              "quote": "injected",
+              "start": 9825
+            },
+            "value": "Tail-vein experimental metastasis"
+          },
+          "taxon": null,
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 9005,
+              "quote": "transfection of full-length BRMS1 cDNA",
+              "start": 8967
+            },
+            "id": "PERT-OVEREXPRESSION"
+          },
+          {
+            "evidence": {
+              "end": 10143,
+              "quote": "quantification of surface metastases",
+              "start": 10107
+            },
+            "id": "MEAS-PHYSIOLOGY-BIOASSAY"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "PMID:10850410",
+    "schema_version": "4",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 3423,
+          "quote": "MDA-MB-435",
+          "start": 3413
+        },
+        "experiment_ids": [
+          "exp_435"
+        ],
+        "id": "tok_mb435",
+        "kind": "cell_line",
+        "text": "MDA-MB-435"
+      },
+      {
+        "evidence": {
+          "end": 4003,
+          "quote": "MDA-MB-231",
+          "start": 3993
+        },
+        "experiment_ids": [
+          "exp_231"
+        ],
+        "id": "tok_mb231",
+        "kind": "cell_line",
+        "text": "MDA-MB-231"
+      }
+    ]
+  },
+  "label": "EXPLORATORY",
+  "paper_id": "PMID:10850410",
+  "provenance": {
+    "designation": "EXPLORATORY source-based reconstruction",
+    "mapper": "agent",
+    "notes": [
+      "Evidence offsets index the saved source packet. Source quotations have at most 25 whitespace-delimited words. Display claims are unquoted paraphrases.",
+      "No later challenge is asserted in the publication record. Tokens name the materials reported at publication; later identity information enters the withdrawal inputs."
+    ],
+    "original_declaration_spans": [
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 129,
+        "path": "sources/excerpt-011.txt",
+        "sha256": "58bd9217253b5a117abcd2dd929e2997a24fb7147e746d115a6ec74b8fc94e82",
+        "start": 0
+      },
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 129,
+        "path": "sources/excerpt-011.txt",
+        "sha256": "58bd9217253b5a117abcd2dd929e2997a24fb7147e746d115a6ec74b8fc94e82",
+        "start": 0
+      },
+      {
+        "end": 32,
+        "path": "sources/excerpt-012.txt",
+        "sha256": "1e37fdc95041ac21c4bd945274e79b856cba9d385219d118ddfee443e67f5615",
+        "start": 0
+      },
+      {
+        "end": 129,
+        "path": "sources/excerpt-011.txt",
+        "sha256": "58bd9217253b5a117abcd2dd929e2997a24fb7147e746d115a6ec74b8fc94e82",
+        "start": 0
+      },
+      {
+        "end": 32,
+        "path": "sources/excerpt-012.txt",
+        "sha256": "1e37fdc95041ac21c4bd945274e79b856cba9d385219d118ddfee443e67f5615",
+        "start": 0
+      },
+      {
+        "end": 129,
+        "path": "sources/excerpt-011.txt",
+        "sha256": "58bd9217253b5a117abcd2dd929e2997a24fb7147e746d115a6ec74b8fc94e82",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-013.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-014.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-013.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-013.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-014.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 32,
+        "path": "sources/excerpt-012.txt",
+        "sha256": "1e37fdc95041ac21c4bd945274e79b856cba9d385219d118ddfee443e67f5615",
+        "start": 0
+      },
+      {
+        "end": 49,
+        "path": "sources/excerpt-014.txt",
+        "sha256": "29615127991052d1b29b33268c8f5689c85db53a2a786f669f6cc9fcf7ecbdea",
+        "start": 0
+      },
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 47,
+        "path": "sources/excerpt-015.txt",
+        "sha256": "9ea51364ad84a56e17eac12bba7d2f7ecd5970924dcdd895c53fe2641699f29b",
+        "start": 0
+      },
+      {
+        "end": 56,
+        "path": "sources/excerpt-016.txt",
+        "sha256": "f563e21594ad8469b92c94b8052bab5b7aa79cc934af21256ba71b140f1bcc7a",
+        "start": 0
+      },
+      {
+        "end": 56,
+        "path": "sources/excerpt-016.txt",
+        "sha256": "f563e21594ad8469b92c94b8052bab5b7aa79cc934af21256ba71b140f1bcc7a",
+        "start": 0
+      },
+      {
+        "end": 51,
+        "path": "sources/excerpt-010.txt",
+        "sha256": "5794746a525d0804fd5608b00eae47feacfb8810eaa35eb2bcdbb090214ce12d",
+        "start": 0
+      },
+      {
+        "end": 56,
+        "path": "sources/excerpt-017.txt",
+        "sha256": "f563e21594ad8469b92c94b8052bab5b7aa79cc934af21256ba71b140f1bcc7a",
+        "start": 0
+      },
+      {
+        "end": 32,
+        "path": "sources/excerpt-012.txt",
+        "sha256": "1e37fdc95041ac21c4bd945274e79b856cba9d385219d118ddfee443e67f5615",
+        "start": 0
+      },
+      {
+        "end": 56,
+        "path": "sources/excerpt-017.txt",
+        "sha256": "f563e21594ad8469b92c94b8052bab5b7aa79cc934af21256ba71b140f1bcc7a",
+        "start": 0
+      }
+    ],
+    "packet_sources": [
+      {
+        "packet_end": 19888,
+        "packet_start": 0,
+        "path": "seraj2000_archive_normalized.txt",
+        "role": "PRIMARY publication text"
+      }
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Seraj MJ et al., Cancer Res 60:2764",
+      "pmid": "10850410",
+      "read": "PubMed abstract",
+      "text_file": "seraj2000_source_packet.txt"
+    },
+    "written_by": "Codex",
+    "written_on": "2026-11-13"
+  },
+  "schema_version": "4",
+  "source_coverage": {
+    "abstract": true,
+    "full_text": "partial archive text extraction includes methods, results, discussion and table; not a complete publisher PDF",
+    "supplement": false
+  },
+  "source_sha256": "1903a340b89e01013642da51f905e4a9c60183cd0335d8d6854a251b642fa443",
+  "state": "validated"
+}

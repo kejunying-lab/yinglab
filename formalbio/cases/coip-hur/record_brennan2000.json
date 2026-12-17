@@ -1,0 +1,1194 @@
+{
+  "corpus": "AGENT-RECONSTRUCTION",
+  "extraction": {
+    "claims": [
+      {
+        "arguments": [
+          {
+            "entity_id": "e_hur",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_pp32",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "pp32, and APRIL are highly specific",
+        "context_identity_requirements": [
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_wce_coip"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          },
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_gradient_coip"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          }
+        ],
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_wce_coip",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 13536,
+                  "quote": "immunoprecipitation",
+                  "start": 13517
+                }
+              },
+              {
+                "span": {
+                  "end": 22296,
+                  "quote": "unfractionated HeLa whole-cell extract",
+                  "start": 22258
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_gradient_coip",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              },
+              {
+                "contract": "MEAS-FRACTIONATION",
+                "relation_id": "location",
+                "role": "prerequisite"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 13787,
+                  "quote": "glycerol gradient",
+                  "start": 13770
+                }
+              },
+              {
+                "span": {
+                  "end": 11196,
+                  "quote": "RNase A",
+                  "start": 11189
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_wce_coip",
+          "exp_gradient_coip"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "brennan2000_c1",
+        "occurrence_id": "AGENT-RECON:brennan2000_c1",
+        "relation_family": "measurement",
+        "relation_id": "associates_in_assay",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "pp32, and APRIL are highly specific",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_pp32",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_hur",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "interact directly with HuR",
+        "context_identity_requirements": [
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_gradient_coip"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          },
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_gst_pulldown"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          }
+        ],
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_gradient_coip",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              },
+              {
+                "contract": "MEAS-FRACTIONATION",
+                "relation_id": "location",
+                "role": "prerequisite"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 13787,
+                  "quote": "glycerol gradient",
+                  "start": 13770
+                }
+              },
+              {
+                "span": {
+                  "end": 11196,
+                  "quote": "RNase A",
+                  "start": 11189
+                }
+              }
+            ]
+          },
+          {
+            "experiment_id": "exp_gst_pulldown",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 24769,
+                  "quote": "immobilized GST-HuR",
+                  "start": 24750
+                }
+              },
+              {
+                "span": {
+                  "end": 24846,
+                  "quote": "detected by autoradiography",
+                  "start": 24819
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_gradient_coip",
+          "exp_gst_pulldown"
+        ],
+        "hedging": {
+          "commitment": "hedged",
+          "cue": "arguing that"
+        },
+        "id": "brennan2000_c2",
+        "occurrence_id": "AGENT-RECON:brennan2000_c2",
+        "relation_family": "measurement",
+        "relation_id": "binds_direct",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "interact directly with HuR",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_pp32",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_crm1",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "with the nuclear export factor CRM1",
+        "context_identity_requirements": [
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_crm1_coip"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          }
+        ],
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "experiment_id": "exp_crm1_coip",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 29186,
+                  "quote": "CRM1 can be detected",
+                  "start": 29166
+                }
+              },
+              {
+                "span": {
+                  "end": 29000,
+                  "quote": "HeLa whole-cell extract was precipitated",
+                  "start": 28960
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_crm1_coip"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "brennan2000_c3",
+        "occurrence_id": "AGENT-RECON:brennan2000_c3",
+        "relation_family": "measurement",
+        "relation_id": "associates_in_assay",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "with the nuclear export factor CRM1",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "lmb_treated",
+            "role": "group"
+          },
+          {
+            "entity_id": "association_readout",
+            "role": "readout"
+          },
+          {
+            "entity_id": "lmb_untreated",
+            "role": "comparator"
+          }
+        ],
+        "author_wording": "their increased association with HuR",
+        "context_identity_requirements": [
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_lmb_coip"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          }
+        ],
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "arm_id": "lmb_vs_control",
+            "experiment_id": "exp_lmb_coip",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-COIP-PULLDOWN",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32383,
+                  "quote": "association of HuR with pp32",
+                  "start": 32355
+                }
+              },
+              {
+                "span": {
+                  "end": 32068,
+                  "quote": "presence of leptomycin B",
+                  "start": 32044
+                }
+              },
+              {
+                "span": {
+                  "end": 55588,
+                  "quote": "grown with or without LMB",
+                  "start": 55563
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_lmb_coip"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "brennan2000_c4",
+        "occurrence_id": "AGENT-RECON:brennan2000_c4",
+        "relation_family": "association",
+        "relation_id": "differs",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "their increased association with HuR",
+          "start": 0
+        }
+      },
+      {
+        "arguments": [
+          {
+            "entity_id": "e_hur",
+            "role": "target"
+          },
+          {
+            "entity_id": "e_polya",
+            "role": "partner"
+          }
+        ],
+        "author_wording": "HuR's association with nuclear poly(A)+ RNA",
+        "context_identity_requirements": [
+          {
+            "attribute": "reported_cell_line",
+            "experiment_ids": [
+              "exp_uv_crosslink"
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 5566,
+                  "quote": "HeLa",
+                  "start": 5562
+                }
+              }
+            ],
+            "token": "Cellosaurus:CVCL_0030",
+            "value": "HeLa"
+          }
+        ],
+        "direction": "increase",
+        "evidence_uses": [
+          {
+            "arm_id": "nuclear_and_cytoplasmic",
+            "experiment_id": "exp_uv_crosslink",
+            "measurement_roles": [
+              {
+                "contract": "MEAS-RNA-AFFINITY-CAPTURE",
+                "relation_id": "associates_in_assay",
+                "role": "outcome"
+              },
+              {
+                "contract": "MEAS-FRACTIONATION",
+                "relation_id": "location",
+                "role": "grouping"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 33251,
+                  "quote": "nuclear and cytoplasmic fractions",
+                  "start": 33218
+                }
+              },
+              {
+                "span": {
+                  "end": 33295,
+                  "quote": "poly(A)+ RNA was purified",
+                  "start": 33270
+                }
+              },
+              {
+                "span": {
+                  "end": 33148,
+                  "quote": "in vivo UV cross-linking",
+                  "start": 33124
+                }
+              }
+            ]
+          }
+        ],
+        "experiment_ids": [
+          "exp_uv_crosslink"
+        ],
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "id": "brennan2000_c5",
+        "occurrence_id": "AGENT-RECON:brennan2000_c5",
+        "relation_family": "measurement",
+        "relation_id": "associates_in_assay",
+        "sign": "positive",
+        "span": {
+          "end": 0,
+          "quote": "HuR's association with nuclear poly(A)+ RNA",
+          "start": 0
+        }
+      }
+    ],
+    "dropped_claims": [],
+    "dropped_items": [],
+    "entities": [
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "HuR",
+          "start": 0
+        },
+        "head_term": "HuR",
+        "id": "e_hur",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "pp32",
+          "start": 0
+        },
+        "head_term": "pp32",
+        "id": "e_pp32",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "CRM1",
+          "start": 0
+        },
+        "head_term": "CRM1",
+        "id": "e_crm1",
+        "modifiers": [],
+        "sort": "Protein"
+      },
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "poly(A)+ RNA",
+          "start": 0
+        },
+        "head_term": "poly(A)+ RNA",
+        "id": "e_polya",
+        "modifiers": [
+          "nuclear"
+        ],
+        "sort": "RNA"
+      },
+      {
+        "evidence": {
+          "end": 32068,
+          "quote": "presence of leptomycin B",
+          "start": 32044
+        },
+        "head_term": "LMB-treated HeLa cells",
+        "id": "lmb_treated",
+        "modifiers": [],
+        "sort": "Regime"
+      },
+      {
+        "evidence": {
+          "end": 32383,
+          "quote": "association of HuR with pp32",
+          "start": 32355
+        },
+        "head_term": "HuR–pp32 association",
+        "id": "association_readout",
+        "modifiers": [],
+        "sort": "Readout"
+      },
+      {
+        "evidence": {
+          "end": 55588,
+          "quote": "grown with or without LMB",
+          "start": 55563
+        },
+        "head_term": "untreated HeLa cells",
+        "id": "lmb_untreated",
+        "modifiers": [],
+        "sort": "Regime"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp_wce_coip",
+        "method_span": {
+          "end": 0,
+          "quote": "immunoprecipitation from unfractionated HeLa whole-cell extract",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "HuR immunoblot signal in the immunoprecipitate",
+            "start": 0
+          },
+          "value": "HuR immunoblot signal in the immunoprecipitate"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "hnRNP A1, a far more abundant",
+              "start": 0
+            },
+            "id": "ctl:typed:specificity_control"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": {
+            "evidence": {
+              "end": 0,
+              "quote": "cervical adenocarcinoma cell line",
+              "start": 0
+            },
+            "value": "cervical adenocarcinoma cell line"
+          },
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "immunoprecipitations performed on unfractionated HeLa whole-cell",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_gradient_coip",
+        "method_span": {
+          "end": 0,
+          "quote": "RNase A treated HeLa whole-cell extract",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "apparent complex size and HuR immunoblot",
+            "start": 0
+          },
+          "value": "apparent complex size and HuR immunoblot signal per gradient fraction"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "extract treated with ribonuclease A to",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "immunoprecipitating each fraction with antisera to",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          },
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "fractionated on a 5-20% glycerol gradient",
+              "start": 0
+            },
+            "id": "MEAS-FRACTIONATION"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_gst_pulldown",
+        "method_span": {
+          "end": 0,
+          "quote": "GST-HuR and eight deletion mutants immobilised",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "ligand retained on the immobilised bait,",
+            "start": 0
+          },
+          "value": "ligand retained on the immobilised bait, by immunoblot or autoradiography"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "nuclear extract pretreated with RNase A",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN/issue/nuclease_control_when_nucleic_acid_bridge_possible"
+          },
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "the pattern of retained polypeptides compared",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN/issue/input_lanes_shown"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": null,
+          "genotype": {
+            "evidence": {
+              "end": 0,
+              "quote": "bacterially expressed GST-HuR fusion as bait",
+              "start": 0
+            },
+            "value": "bacterially expressed GST-HuR fusion as bait"
+          },
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "GST-HuR was immobilized on glutathione Sepharose",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "id": "exp_crm1_coip",
+        "method_span": {
+          "end": 0,
+          "quote": "HeLa whole-cell extract precipitated with anti-pp32",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "CRM1 immunoblot signal in the immunoprecipitate",
+            "start": 0
+          },
+          "value": "CRM1 immunoblot signal in the immunoprecipitate"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": null,
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "coimmunoprecipitation experiments were performed",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "arms": [
+          {
+            "id": "lmb_vs_control",
+            "material_tokens": [
+              "Cellosaurus:CVCL_0030"
+            ],
+            "reported_controls": [],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 32383,
+                  "quote": "association of HuR with pp32",
+                  "start": 32355
+                }
+              },
+              {
+                "span": {
+                  "end": 32068,
+                  "quote": "presence of leptomycin B",
+                  "start": 32044
+                }
+              },
+              {
+                "span": {
+                  "end": 55588,
+                  "quote": "grown with or without LMB",
+                  "start": 55563
+                }
+              }
+            ],
+            "statistical_test_contracts": [],
+            "technique_contracts": [
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "immunoprecipitations were performed with anti-pp32, -APRIL,",
+                  "start": 0
+                },
+                "id": "MEAS-COIP-PULLDOWN"
+              },
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "extract from cells grown in the",
+                  "start": 0
+                },
+                "id": "ASSOC-GROUP-COMPARISON"
+              }
+            ]
+          }
+        ],
+        "id": "exp_lmb_coip",
+        "method_span": {
+          "end": 0,
+          "quote": "HeLa cells grown with or without",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "HuR immunoblot signal in the immunoprecipitate,",
+            "start": 0
+          },
+          "value": "HuR immunoblot signal in the immunoprecipitate, treated versus untreated"
+        },
+        "reported_controls": [],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 0,
+              "quote": "leptomycin B, 12 h",
+              "start": 0
+            },
+            "value": "leptomycin B, 12 h"
+          },
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "immunoprecipitations were performed with anti-pp32, -APRIL,",
+              "start": 0
+            },
+            "id": "MEAS-COIP-PULLDOWN"
+          },
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "extract from cells grown in the",
+              "start": 0
+            },
+            "id": "ASSOC-GROUP-COMPARISON"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      },
+      {
+        "arms": [
+          {
+            "id": "nuclear_and_cytoplasmic",
+            "material_tokens": [
+              "Cellosaurus:CVCL_0030"
+            ],
+            "reported_controls": [
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "oligo(dT)-cellulose chromatography using conditions that release",
+                  "start": 0
+                },
+                "id": "MEAS-RNA-AFFINITY-CAPTURE/issue/capture_conditions_and_units"
+              },
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "leptomycin B does not significantly affect",
+                  "start": 0
+                },
+                "id": "ctl:typed:confounding"
+              }
+            ],
+            "source_spans": [
+              {
+                "span": {
+                  "end": 33251,
+                  "quote": "nuclear and cytoplasmic fractions",
+                  "start": 33218
+                }
+              },
+              {
+                "span": {
+                  "end": 33295,
+                  "quote": "poly(A)+ RNA was purified",
+                  "start": 33270
+                }
+              },
+              {
+                "span": {
+                  "end": 33148,
+                  "quote": "in vivo UV cross-linking",
+                  "start": 33124
+                }
+              }
+            ],
+            "statistical_test_contracts": [],
+            "technique_contracts": [
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "cross-linked poly(A)+ RNA/protein complexes were eluted,",
+                  "start": 0
+                },
+                "id": "MEAS-RNA-AFFINITY-CAPTURE"
+              },
+              {
+                "evidence": {
+                  "end": 0,
+                  "quote": "nuclear and cytoplasmic fractions were prepared",
+                  "start": 0
+                },
+                "id": "MEAS-FRACTIONATION"
+              }
+            ]
+          }
+        ],
+        "id": "exp_uv_crosslink",
+        "method_span": {
+          "end": 0,
+          "quote": "in vivo UV cross-linking in HeLa",
+          "start": 0
+        },
+        "readout": {
+          "evidence": {
+            "end": 0,
+            "quote": "HuR cross-linked to poly(A)+ RNA per",
+            "start": 0
+          },
+          "value": "HuR cross-linked to poly(A)+ RNA per fraction"
+        },
+        "reported_controls": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "oligo(dT)-cellulose chromatography using conditions that release",
+              "start": 0
+            },
+            "id": "MEAS-RNA-AFFINITY-CAPTURE/issue/capture_conditions_and_units"
+          },
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "leptomycin B does not significantly affect",
+              "start": 0
+            },
+            "id": "ctl:typed:confounding"
+          }
+        ],
+        "statistical_test_contracts": [],
+        "system": {
+          "cell_line": {
+            "evidence": {
+              "end": 0,
+              "quote": "HeLa",
+              "start": 0
+            },
+            "value": "HeLa"
+          },
+          "cell_type": null,
+          "genotype": null,
+          "regime": {
+            "evidence": {
+              "end": 0,
+              "quote": "leptomycin B",
+              "start": 0
+            },
+            "value": "leptomycin B"
+          },
+          "taxon": {
+            "evidence": {
+              "end": 0,
+              "quote": "Homo sapiens",
+              "start": 0
+            },
+            "value": "Homo sapiens"
+          },
+          "time": null,
+          "tissue": null
+        },
+        "technique_contracts": [
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "cross-linked poly(A)+ RNA/protein complexes were eluted,",
+              "start": 0
+            },
+            "id": "MEAS-RNA-AFFINITY-CAPTURE"
+          },
+          {
+            "evidence": {
+              "end": 0,
+              "quote": "nuclear and cytoplasmic fractions were prepared",
+              "start": 0
+            },
+            "id": "MEAS-FRACTIONATION"
+          }
+        ],
+        "technique_no_contract_reason": ""
+      }
+    ],
+    "paper_id": "AGENT-RECON:brennan2000",
+    "schema_version": "2026-11-25",
+    "tokens": [
+      {
+        "evidence": {
+          "end": 0,
+          "quote": "HeLa",
+          "start": 0
+        },
+        "experiment_ids": [
+          "exp_wce_coip",
+          "exp_gradient_coip",
+          "exp_gst_pulldown",
+          "exp_crm1_coip",
+          "exp_lmb_coip",
+          "exp_uv_crosslink"
+        ],
+        "id": "tok_hela_brennan",
+        "kind": "cell_line",
+        "text": "HeLa"
+      }
+    ]
+  },
+  "field_id": "AGENT-RECON:field:rna_binding_proteins",
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:brennan2000",
+  "provenance": {
+    "basis": [
+      "full text of the paper"
+    ],
+    "mapper": "agent",
+    "notes": [
+      "c1 and c3 use associates_in_assay, the co-capture relation, for the co-immunoprecipitation results.",
+      "c2 uses binds_direct for the paper's hedged reading of complex size and tag pulldown as direct interaction; this is the ceiling test.",
+      "c4 uses differs because the experiment compares two treatment conditions; ASSOC-GROUP-COMPARISON is cited for that comparison beside the co-immunoprecipitation contract.",
+      "c5 uses associates_in_assay for in vivo UV cross-linking read out by poly(A)+ selection.",
+      "Evidence spans have offsets 0, because no source file was indexed. The quote and author_wording of each claim are fragments of the paper's text; the other evidence quotes are the agent's short descriptions of the experiment, cut to six words, not quotations.",
+      "Served form of 2026-10-27: one provenance block, label EXPLORATORY and no PMCID; evidence quotes and the author's wording of each claim are cut to at most six words, and each claim quote the agent had paraphrased is replaced by a fragment of the paper's text. The judge outputs of the served record equal those of the record before this edit under P0, P1 and P1.1."
+    ],
+    "registered_mapper_output": false,
+    "source": {
+      "citation": "Brennan CM et al., J Cell Biol 151, 1-14 (2000)",
+      "doi": "10.1083/jcb.151.1.1",
+      "pmid": "11018049",
+      "read": "full text"
+    },
+    "what_this_is": "An agent read the cited publication and typed its stated claims and experiments into schema v4. It is not a formalbio mapper output and not a result of the cited study or of the formalbio study.",
+    "written_by": "Claude (formalbio case scout)",
+    "written_on": "2026-10-27"
+  },
+  "record_kind": "agent_reconstruction_of_published_claims",
+  "schema_version": "2026-11-25",
+  "source_sha256": "d4ac4b55fa444168349783fb298dcbf867dc10a9c83a052d83132fe9a7c85c36",
+  "state": "validated",
+  "subfield_id": "AGENT-RECON:subfield:mrna_stability"
+}

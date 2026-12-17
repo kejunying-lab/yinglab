@@ -1,0 +1,548 @@
+<!doctype html>
+<html data-theme="light" lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>A tool that agents call</title>
+<meta name="description" content="How an agent calls formalbio as a tool, with formalbio's written instructions: one question about a flagged cell line answered as seven tool calls on the dependency map, the installation and client configuration, the sixteen tools, what the written instructions ask of the agent, prompts, the ways from a paper to a record and the files for agents.">
+<!-- build:site-meta --><link rel="icon" href="data:,"><meta property="og:site_name" content="Formalizing biology"><meta property="og:title" content="A tool that agents call"><meta property="og:type" content="website"><meta property="og:description" content="How an agent calls formalbio as a tool, with formalbio's written instructions: one question about a flagged cell line answered as seven tool calls on the dependency map, the installation and client configuration, the sixteen tools, what the written instructions ask of the agent, prompts, the ways from a paper to a record and the files for agents."><!-- /build:site-meta -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/bench-page.css">
+<link rel="stylesheet" href="assets/agents-page.css">
+<link rel="stylesheet" href="assets/atlas.css">
+<link rel="stylesheet" href="assets/jobs.css">
+<link rel="stylesheet" href="assets/flow.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<!-- build:site-head --><header class="site-head"><a class="wordmark" href="index.html">Formalizing biology</a><nav class="site-nav" aria-label="Pages"><ul><li><a href="check.html">Check a claim</a></li><li><a href="trace.html">Trace a reagent</a></li><li><a href="agents.html" aria-current="page">Agents</a></li><li><a href="whole.html">Whole papers</a></li><li><a href="how.html">How it decides</a></li><li><a href="library.html">Library</a></li><li><a href="cases/index.html">Cases</a></li></ul></nav></header><!-- /build:site-head -->
+<main id="main" tabindex="-1" class="job-page agents-page">
+  <div class="ag-top" data-calllog-top="mda-mb-435">
+    <div class="page-head ag-head">
+      <h1>A tool that agents call</h1>
+      <p class="standfirst">An agent that reads papers can call formalbio instead of judging a claim from its own reading. Each tool returns a technique's rules, the strongest claim it supports, the open assumptions or the conclusions that lose support, with its reason, and formalbio's written instructions tell the agent how to report them without calling a claim proven.</p>
+    </div>
+
+    <div class="ag-stage" data-calllog-stage="mda-mb-435" hidden>
+      <div class="j-band" aria-live="polite">
+        <p class="r" data-k="result"></p>
+        <p class="l" data-k="limit"></p>
+      </div>
+      <div class="j-canvas">
+        <svg class="net ag-net" role="group" aria-label="The dependency map on the island of the MDA-MB-435 case, changing with each call" data-role="calllog-atlas"></svg>
+        <div class="j-zoom"><button type="button" class="quiet" data-zoom="in" aria-label="Zoom in">+</button><button type="button" class="quiet" data-zoom="out" aria-label="Zoom out">&#8722;</button><button type="button" class="quiet" data-zoom="island">Fit</button></div>
+      </div>
+      <!-- build:agents:rail --><ol class="ag-rail" aria-label="The seven calls in order"><li data-step="0" data-tool="resolve_tokens"><span class="stop"></span><span class="nm">resolve_tokens</span><span class="st">Identifiers</span></li><li data-step="1" data-tool="judge_record"><span class="stop"></span><span class="nm">judge_record</span><span class="st">Judge</span></li><li data-step="2" data-tool="judge_record"><span class="stop"></span><span class="nm">judge_record</span><span class="st">Judge</span></li><li data-step="3" data-tool="judge_record"><span class="stop"></span><span class="nm">judge_record</span><span class="st">Judge</span></li><li data-step="4" data-tool="judge_record"><span class="stop"></span><span class="nm">judge_record</span><span class="st">Judge</span></li><li data-step="5" data-tool="build_graph"><span class="stop"></span><span class="nm">build_graph</span><span class="st">Map</span></li><li data-step="6" data-tool="withdraw"><span class="stop"></span><span class="nm">withdraw</span><span class="st">Withdraw</span></li></ol><div class="btn-row call-bar"><button type="button" class="quiet" data-call="back">Back</button><button type="button" data-call="next">Next call</button><span class="play-ctl"><button type="button" data-call="play" aria-pressed="false">Play</button><button type="button" class="quiet" data-call="stop" hidden>Stop</button></span><p class="call-pos" aria-live="off"></p></div><!-- /build:agents:rail -->
+      <p class="cl-sel" hidden></p>
+    </div>
+
+    <section id="calls" class="calllog cl-full ag-sec ag-calls" data-calllog="mda-mb-435" data-mode="full" aria-labelledby="calls-h">
+      <h2 id="calls-h">One question as tool calls</h2>
+      <p class="cl-question"><span class="cl-qlabel">Question written for this page</span> <span class="cl-qtext"><!-- build:agents:question -->Which conclusions in these four papers rested on a cell line that Cellosaurus flags?<!-- /build:agents:question --></span></p>
+      <p class="recon"><!-- build:case:mda-mb-435:reconstruction -->The records on this page are agent-written reconstructions of published claims, labelled EXPLORATORY; no output here is a result of the cited studies.<!-- /build:case:mda-mb-435:reconstruction --></p>
+      <!-- build:agents:calls-intro --><p>These seven calls answer it from the four records of the <a href="cases/mda-mb-435.html">MDA-MB-435 case</a>; they are the calls an agent would make through the formalbio tool that agents call. The question was written for this page and no agent wrote the answer; the results are formalbio's outputs for these inputs, computed when the site was built. Press Next call to make them in turn: the network beside them gains what each result gives, the cell lines from the reagent rows, a status ring on each conclusion of a judged record, the terms and wires from the graph, and the withdrawal from the last call.</p><p class="ag-line">The tool runs on the reader's machine, not in the browser, and every call shown is a build output.</p><!-- /build:agents:calls-intro -->
+      <!-- build:agents:calls --><ol class="call-list" id="call-list"><li class="call" id="call-1" data-step="0" data-tool="resolve_tokens"><p class="call-head"><span class="call-n">1</span> <code class="tool">resolve_tokens</code> <span class="call-times">Identifiers</span></p><pre class="call-args"><code>{
+ &quot;record_paths&quot;: [
+  &quot;cases/mda-mb-435/record_lee1996.json&quot;,
+  &quot;cases/mda-mb-435/record_lee1997.json&quot;,
+  &quot;cases/mda-mb-435/record_seraj2000.json&quot;,
+  &quot;cases/mda-mb-435/record_shevde2002.json&quot;
+ ],
+ &quot;cellosaurus_path&quot;: &quot;cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz&quot;,
+ &quot;paper_taxa&quot;: [
+  &quot;9606&quot;
+ ]
+}</code></pre><p class="call-sum">6 reagent rows, 6 resolved, 2 marked problematic, both for MDA-MB-435 (<code>CVCL_0417</code>), one in each paper that used it: Lee and Welch 1997 and Seraj et al. 2000.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>[
+ {
+  &quot;paper_id&quot;: &quot;PMID:8944003&quot;,
+  &quot;raw_string&quot;: &quot;C8161&quot;,
+  &quot;decision&quot;: &quot;resolved&quot;,
+  &quot;namespace&quot;: &quot;Cellosaurus&quot;,
+  &quot;identifier&quot;: &quot;CVCL_6813&quot;,
+  &quot;problematic&quot;: false,
+  &quot;experiment_ids&quot;: [
+   &quot;exp_c8161&quot;
+  ]
+ },
+ {
+  &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+  &quot;raw_string&quot;: &quot;MDA-MB-435&quot;,
+  &quot;decision&quot;: &quot;resolved&quot;,
+  &quot;namespace&quot;: &quot;Cellosaurus&quot;,
+  &quot;identifier&quot;: &quot;CVCL_0417&quot;,
+  &quot;problematic&quot;: true,
+  &quot;experiment_ids&quot;: [
+   &quot;exp_xeno&quot;,
+   &quot;exp_agar&quot;
+  ]
+ }
+]</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio tokens cases/mda-mb-435/record_lee1996.json cases/mda-mb-435/record_lee1997.json cases/mda-mb-435/record_seraj2000.json cases/mda-mb-435/record_shevde2002.json --cellosaurus cases/mda-mb-435/cellosaurus_excerpt_57.0.txt.gz --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="d534c07fc6a2c5554a67c4fee4d6420de3a4aa2f30f7353a8651863c24e8e4e3">d534c07fc6a2</code>, served as <a href="cases/mda-mb-435/outputs/resolve_tokens.json"><code>outputs/resolve_tokens.json</code></a>, field <code>tokens</code>.</p><p class="call-live" hidden></p></li><li class="call" id="call-2" data-step="1" data-tool="judge_record"><p class="call-head"><span class="call-n">2</span> <code class="tool">judge_record</code> <span class="call-times">Judge, <code>record_lee1996.json</code></span></p><pre class="call-args"><code>{
+ &quot;record_path&quot;: &quot;cases/mda-mb-435/record_lee1996.json&quot;
+}</code></pre><p class="call-sum"><code>record_lee1996.json</code>: 2 claims, 2 supported under open assumptions.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;summary&quot;: {
+  &quot;claims&quot;: 2,
+  &quot;claims_by_best_status&quot;: {
+   &quot;conditional&quot;: 2
+  }
+ },
+ &quot;judgements&quot;: [
+  {
+   &quot;local_claim_id&quot;: &quot;c_line_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_c8161&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_mel_met&quot;,
+   &quot;experiment_id&quot;: &quot;exp_c8161&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  }
+ ]
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio judge cases/mda-mb-435/record_lee1996.json --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="f19a90ce43afe2ca5eac9445e8126de9f4586868ea56c8d27c10e519d3366f2d">f19a90ce43af</code>, served as <a href="cases/mda-mb-435/outputs/judge_lee1996.json"><code>outputs/judge_lee1996.json</code></a>.</p><p class="call-live" hidden></p></li><li class="call" id="call-3" data-step="2" data-tool="judge_record"><p class="call-head"><span class="call-n">3</span> <code class="tool">judge_record</code> <span class="call-times">Judge, <code>record_lee1997.json</code></span></p><pre class="call-args"><code>{
+ &quot;record_path&quot;: &quot;cases/mda-mb-435/record_lee1997.json&quot;
+}</code></pre><p class="call-sum"><code>record_lee1997.json</code>: 6 claims, 6 supported under open assumptions.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;summary&quot;: {
+  &quot;claims&quot;: 6,
+  &quot;claims_by_best_status&quot;: {
+   &quot;conditional&quot;: 6
+  }
+ },
+ &quot;judgements&quot;: [
+  {
+   &quot;local_claim_id&quot;: &quot;c_met_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_xeno&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_met_line&quot;,
+   &quot;experiment_id&quot;: &quot;exp_xeno&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_breast_met&quot;,
+   &quot;experiment_id&quot;: &quot;exp_xeno&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_clono_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_agar&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PROLIFERATION-DEATH&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_breast_clono&quot;,
+   &quot;experiment_id&quot;: &quot;exp_agar&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_tumour_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_xeno&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  }
+ ]
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio judge cases/mda-mb-435/record_lee1997.json --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="ae01565c53410a4f65260e86b0e4f44cfb230668c8e40cbde951066fb86845c0">ae01565c5341</code>, served as <a href="cases/mda-mb-435/outputs/judge_lee1997.json"><code>outputs/judge_lee1997.json</code></a>.</p><p class="call-live" hidden></p></li><li class="call" id="call-4" data-step="3" data-tool="judge_record"><p class="call-head"><span class="call-n">4</span> <code class="tool">judge_record</code> <span class="call-times">Judge, <code>record_seraj2000.json</code></span></p><pre class="call-args"><code>{
+ &quot;record_path&quot;: &quot;cases/mda-mb-435/record_seraj2000.json&quot;
+}</code></pre><p class="call-sum"><code>record_seraj2000.json</code>: 8 claims, 7 supported under open assumptions and 1 unassessed representation.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;summary&quot;: {
+  &quot;claims&quot;: 8,
+  &quot;claims_by_best_status&quot;: {
+   &quot;conditional&quot;: 7,
+   &quot;unassessed representation&quot;: 1
+  }
+ },
+ &quot;judgements&quot;: [
+  {
+   &quot;local_claim_id&quot;: &quot;c_435_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_435_effect&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_231_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_231&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_231_effect&quot;,
+   &quot;experiment_id&quot;: &quot;exp_231&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_435_breast_attribution&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_breast&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_breast&quot;,
+   &quot;experiment_id&quot;: &quot;exp_231&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_435_tumour_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_tumourigenicity&quot;,
+   &quot;experiment_id&quot;: &quot;exp_435&quot;,
+   &quot;relation_id&quot;: &quot;not_shown&quot;,
+   &quot;status&quot;: &quot;unassessed representation&quot;,
+   &quot;stated_rank&quot;: 0,
+   &quot;ceiling&quot;: null,
+   &quot;candidates&quot;: []
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_tumourigenicity&quot;,
+   &quot;experiment_id&quot;: &quot;exp_231&quot;,
+   &quot;relation_id&quot;: &quot;not_shown&quot;,
+   &quot;status&quot;: &quot;unassessed representation&quot;,
+   &quot;stated_rank&quot;: 0,
+   &quot;ceiling&quot;: null,
+   &quot;candidates&quot;: []
+  }
+ ]
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio judge cases/mda-mb-435/record_seraj2000.json --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="3a89a29704641ff3074e681afed9746394719261ebb89e0076dfaee388a409ef">3a89a2970464</code>, served as <a href="cases/mda-mb-435/outputs/judge_seraj2000.json"><code>outputs/judge_seraj2000.json</code></a>.</p><p class="call-live" hidden></p></li><li class="call" id="call-5" data-step="4" data-tool="judge_record"><p class="call-head"><span class="call-n">5</span> <code class="tool">judge_record</code> <span class="call-times">Judge, <code>record_shevde2002.json</code></span></p><pre class="call-args"><code>{
+ &quot;record_path&quot;: &quot;cases/mda-mb-435/record_shevde2002.json&quot;
+}</code></pre><p class="call-sum"><code>record_shevde2002.json</code>: 3 claims, 3 supported under open assumptions.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;summary&quot;: {
+  &quot;claims&quot;: 3,
+  &quot;claims_by_best_status&quot;: {
+   &quot;conditional&quot;: 3
+  }
+ },
+ &quot;judgements&quot;: [
+  {
+   &quot;local_claim_id&quot;: &quot;c_exp_meljuso_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_meljuso&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_exp_c81619_observation&quot;,
+   &quot;experiment_id&quot;: &quot;exp_c81619&quot;,
+   &quot;relation_id&quot;: &quot;state&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 4,
+   &quot;ceiling&quot;: 4,
+   &quot;candidates&quot;: [
+    &quot;MEAS-PHYSIOLOGY-BIOASSAY&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_mel&quot;,
+   &quot;experiment_id&quot;: &quot;exp_meljuso&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  },
+  {
+   &quot;local_claim_id&quot;: &quot;c_brms1_mel&quot;,
+   &quot;experiment_id&quot;: &quot;exp_c81619&quot;,
+   &quot;relation_id&quot;: &quot;can_induce&quot;,
+   &quot;status&quot;: &quot;conditional&quot;,
+   &quot;stated_rank&quot;: 2,
+   &quot;ceiling&quot;: 2,
+   &quot;candidates&quot;: [
+    &quot;PERT-OVEREXPRESSION&quot;
+   ]
+  }
+ ]
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio judge cases/mda-mb-435/record_shevde2002.json --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="8ffd98f20530c3e8d8484e21f4037248cac11f350495d86c77aa94c381b8b041">8ffd98f20530</code>, served as <a href="cases/mda-mb-435/outputs/judge_shevde2002.json"><code>outputs/judge_shevde2002.json</code></a>.</p><p class="call-live" hidden></p></li><li class="call" id="call-6" data-step="5" data-tool="build_graph"><p class="call-head"><span class="call-n">6</span> <code class="tool">build_graph</code> <span class="call-times">Map</span></p><pre class="call-args"><code>{
+ &quot;record_paths&quot;: [
+  &quot;cases/mda-mb-435/record_lee1996.json&quot;,
+  &quot;cases/mda-mb-435/record_lee1997.json&quot;,
+  &quot;cases/mda-mb-435/record_seraj2000.json&quot;,
+  &quot;cases/mda-mb-435/record_shevde2002.json&quot;
+ ],
+ &quot;token_rows_path&quot;: &quot;cases/mda-mb-435/tokens_cellosaurus_57.0.json&quot;,
+ &quot;outside_l1&quot;: true
+}</code></pre><p class="call-sum">19 conclusions (<code>claim_occurrences</code> in the output), 20 terms, 7 experiment sources and 6 reagent rows.</p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;counts&quot;: {
+  &quot;claim_occurrences&quot;: 19,
+  &quot;derivation_terms&quot;: 20,
+  &quot;experiment_sources&quot;: 7,
+  &quot;propositions_with_exact_key&quot;: 19,
+  &quot;token_rows&quot;: 6
+ },
+ &quot;first_derivation&quot;: &quot;PMID:8944003/PMID:8944003:rebuild:c_line_observation/exp_c8161/library::candidate:MEAS-PHYSIOLOGY-BIOASSAY&quot;
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio graph cases/mda-mb-435/record_lee1996.json cases/mda-mb-435/record_lee1997.json cases/mda-mb-435/record_seraj2000.json cases/mda-mb-435/record_shevde2002.json --tokens cases/mda-mb-435/tokens_cellosaurus_57.0.json --outside-l1 --out graph.json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="0e8f4bafe6cb5bd2974b1c24e5945c4ed8ae33106ff2f8f4c57582b884fce5b0">0e8f4bafe6cb</code>, served as <a href="cases/mda-mb-435/outputs/graph_asis.json"><code>outputs/graph_asis.json</code></a>.</p><p class="call-live" hidden></p></li><li class="call" id="call-7" data-step="6" data-tool="withdraw"><p class="call-head"><span class="call-n">7</span> <code class="tool">withdraw</code> <span class="call-times">Withdraw</span></p><pre class="call-args"><code>{
+ &quot;graph_ref&quot;: &quot;the graph_ref of build_graph&quot;,
+ &quot;problematic&quot;: true
+}</code></pre><p class="call-sum">Withdrawn <code>Cellosaurus:CVCL_0417</code>. Supported conclusions 18 before and 8 after: 10 lose all support, 1 loses a term and keeps support, 7 are unchanged.</p><p class="call-sum">The output's <code>scope</code> field: <code data-quoted="notice">library recomputes admitted typed derivations and preserves representation diagnostics.</code></p><details class="call-x"><summary>Returned JSON excerpt</summary><pre><code>{
+ &quot;withdrawn&quot;: {
+  &quot;tokens&quot;: [
+   &quot;Cellosaurus:CVCL_0417&quot;
+  ],
+  &quot;contracts&quot;: [],
+  &quot;conditions&quot;: [],
+  &quot;defeaters&quot;: []
+ },
+ &quot;summary&quot;: {
+  &quot;supported_before&quot;: 18,
+  &quot;supported_after&quot;: 8,
+  &quot;classifications&quot;: {
+   &quot;loses_all_support&quot;: 10,
+   &quot;loses_derivation_keeps_support&quot;: 1,
+   &quot;keeps_support_changed_assumptions&quot;: 0
+  }
+ },
+ &quot;changes&quot;: [
+  {
+   &quot;paper_id&quot;: &quot;PMID:10850410&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:10850410&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:10850410&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:10850410&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:10850410&quot;,
+   &quot;classification&quot;: &quot;loses_derivation_keeps_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  },
+  {
+   &quot;paper_id&quot;: &quot;PMID:9192814&quot;,
+   &quot;classification&quot;: &quot;loses_all_support&quot;
+  }
+ ]
+}</code></pre></details><details class="call-x"><summary>Command line</summary><pre><code>formalbio withdraw graph.json --problematic --json</code></pre></details><p class="call-meta">Equals the build output, sha256 <code class="sha" title="153774531e86ca1cd7f6795ebe665c27472ea1843077b3107ff584dd7df54298">153774531e86</code>, served as <a href="cases/mda-mb-435/outputs/withdraw_problematic.json"><code>outputs/withdraw_problematic.json</code></a>.</p><p class="call-live" hidden></p></li></ol><!-- /build:agents:calls -->
+    </section>
+  </div>
+
+  <div class="ag-after">
+    <div class="ag-map">
+      <div class="flow-map-scroll"><!-- included:flow_map.svg --><svg fill="none" stroke="currentColor" font-size="12" style="color: var(--ink-2)" class="flow-map flow-map-h" viewBox="0 0 1120 440" width="1120" height="440" role="img" aria-label="Transit map of the eleven formalbio stations from a paper to a withdrawal; the numbered station list gives the same content." data-line="seraj"><path class="fm-depot" d="M524 4V196"/><text fill="currentColor" stroke="none" class="fm-depot-t" x="532" y="14">rules for 190 techniques</text><text fill="currentColor" stroke="none" class="fm-depot-t" x="532" y="32">and 102 relations</text><path class="fm-agent" d="M104 116H1016"/><text fill="currentColor" stroke="none" class="fm-lab" x="98" y="120" text-anchor="end">agent</text><path class="fm-tick" d="M140 116L140 188"/><path class="fm-tick" d="M226 116L236 188"/><path class="fm-tick" d="M246 116L236 188"/><path class="fm-tick" d="M332 116L332 188"/><path class="fm-tick" d="M428 116L428 188"/><path class="fm-tick" d="M536 116L524 188"/><path class="fm-tick" d="M610 116L620 188"/><path class="fm-tick" d="M630 116L620 188"/><path class="fm-tick" d="M812 116L812 188"/><path class="fm-tick" d="M908 116L908 188"/><path class="fm-tick" d="M1004 116L1004 188"/><circle class="fm-stop" cx="140" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="get_mapping_prompt" transform="translate(143 108) rotate(-45)">get_mapping_prompt</text><circle class="fm-stop" cx="226" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="get_record_schema" transform="translate(229 108) rotate(-45)">get_record_schema</text><circle class="fm-stop" cx="246" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="search_contracts" transform="translate(249 108) rotate(-45)">search_contracts</text><circle class="fm-stop" cx="332" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="validate_record" transform="translate(335 108) rotate(-45)">validate_record</text><circle class="fm-stop" cx="428" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="resolve_tokens" transform="translate(431 108) rotate(-45)">resolve_tokens</text><circle class="fm-stop" cx="536" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="get_contract" transform="translate(539 108) rotate(-45)">get_contract</text><circle class="fm-stop" cx="610" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="judge_record" transform="translate(613 108) rotate(-45)">judge_record</text><circle class="fm-stop" cx="630" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="explain_license" transform="translate(633 108) rotate(-45)">explain_license</text><circle class="fm-stop" cx="812" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="check_lean_names" transform="translate(815 108) rotate(-45)">check_lean_names</text><circle class="fm-stop" cx="908" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="build_graph" transform="translate(911 108) rotate(-45)">build_graph</text><circle class="fm-stop" cx="1004" cy="116" r="3.5"/><text fill="currentColor" stroke="none" class="fm-tool id" data-tool="withdraw" transform="translate(1007 108) rotate(-45)">withdraw</text><path class="fm-mapper" d="M44 196H236"/><path class="fm-route-agent" d="M44 196C74 150 206 150 236 196"/><text fill="currentColor" stroke="none" class="fm-lab" x="140" y="152" text-anchor="middle">these records were formalized by an agent</text><path class="fm-hand" d="M4 352H214C228 352 230 346 230 332V218C230 206 234 200 236 196"/><text fill="currentColor" stroke="none" class="fm-lab" x="4" y="372">by hand, a person writing</text><text fill="currentColor" stroke="none" class="fm-lab" x="4" y="390">from a case record</text><path class="fm-main" d="M236 196H1034"/><path class="fm-arrow" fill="currentColor" d="M1032 190L1042 196L1032 202Z"/><path class="fm-lean" d="M620 196C652 160 780 160 812 196"/><text fill="currentColor" stroke="none" class="fm-lab" x="660" y="140">Lean</text><path class="fm-depot" d="M812 438V196"/><text fill="currentColor" stroke="none" class="fm-depot-t" x="820" y="434">kernel, 6 theorems</text><circle class="fm-ring" cx="1080" cy="196" r="34"/><circle class="fm-ring" cx="1080" cy="196" r="27"/><circle class="fm-isl" fill="currentColor" cx="1094.0" cy="200.2" r="2.5"/><circle class="fm-isl" fill="currentColor" cx="1082.9" cy="212.8" r="2.5"/><circle class="fm-isl" fill="currentColor" cx="1093.3" cy="187.1" r="2.5"/><circle class="fm-isl" fill="currentColor" cx="1068.4" cy="200.6" r="2.5"/><circle class="fm-isl" fill="currentColor" cx="1082.0" cy="199.3" r="2.5"/><circle class="fm-isl" fill="currentColor" cx="1080.0" cy="183.4" r="2.5"/><text fill="currentColor" stroke="none" class="fm-lab" x="1062" y="152" text-anchor="middle">the dependency map</text><a class="fm-st" href="index.html#walk-1" data-station="paper" data-step="1"><rect class="fm-hit" fill="transparent" stroke="none" x="34" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="44" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="8" y="224">Paper</text><rect class="fm-chip-box" x="3" y="231" width="109" height="18" rx="4"/><text fill="currentColor" stroke="none" class="fm-out fm-chip" x="8" y="244" data-seraj="Seraj et al. 2000" data-ptc="Welch et al. 2007">Seraj et al. 2000</text></a><a class="fm-st" href="index.html#walk-2" data-station="prompt" data-step="2"><rect class="fm-hit" fill="transparent" stroke="none" x="130" y="182" width="92" height="112"/><circle class="fm-ring-st fm-dashed" cx="140" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="148" y="224">Prompt</text><text fill="currentColor" stroke="none" class="fm-out" x="148" y="244" data-seraj="1 chunk" data-ptc="1 chunk">1 chunk</text></a><a class="fm-st" href="index.html#walk-3" data-station="record" data-step="3"><rect class="fm-hit" fill="transparent" stroke="none" x="226" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="236" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="244" y="224">Record</text><text fill="currentColor" stroke="none" class="fm-out" x="244" y="244" data-seraj="34,295 bytes" data-ptc="38,460 bytes">34,295 bytes</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="244" y="262">schema</text></a><a class="fm-st" href="index.html#walk-4" data-station="validate" data-step="4"><rect class="fm-hit" fill="transparent" stroke="none" x="322" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="332" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="340" y="224">Validate</text><text fill="currentColor" stroke="none" class="fm-out" x="340" y="244" data-seraj="validated" data-ptc="validated">validated</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="340" y="262">validate</text></a><a class="fm-st" href="index.html#walk-5" data-station="ground" data-step="5"><rect class="fm-hit" fill="transparent" stroke="none" x="418" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="428" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="436" y="224">Identifiers</text><text fill="currentColor" stroke="none" class="fm-out" x="436" y="244" data-seraj="2 reagent" data-ptc="0 reagent">2 reagent</text><text fill="currentColor" stroke="none" class="fm-out" x="436" y="262" data-seraj="rows" data-ptc="rows">rows</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="436" y="280">tokens</text></a><a class="fm-st" href="index.html#walk-6" data-station="contract" data-step="6"><rect class="fm-hit" fill="transparent" stroke="none" x="514" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="524" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="532" y="224">Rules</text><text fill="currentColor" stroke="none" class="fm-out" x="532" y="244" data-seraj="2 techniques" data-ptc="4 techniques">2 techniques</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="532" y="262">contracts</text></a><a class="fm-st" href="index.html#walk-7" data-station="judge" data-step="7"><rect class="fm-hit" fill="transparent" stroke="none" x="610" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="620" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="628" y="224">Judge</text><text fill="currentColor" stroke="none" class="fm-out" x="628" y="244" data-seraj="10 claim" data-ptc="10 claim">10 claim</text><text fill="currentColor" stroke="none" class="fm-out" x="628" y="262" data-seraj="pairs" data-ptc="pairs">pairs</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="628" y="280">judge</text></a><a class="fm-st" href="index.html#walk-8" data-station="certificate" data-step="8"><rect class="fm-hit" fill="transparent" stroke="none" x="706" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="716" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="724" y="224">Certificate</text><text fill="currentColor" stroke="none" class="fm-out" x="724" y="244" data-seraj="42 names" data-ptc="103 names">42 names</text><text fill="currentColor" stroke="none" class="fm-out" x="724" y="262" data-seraj="open" data-ptc="open">open</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="724" y="280">judge</text></a><a class="fm-st" href="index.html#walk-9" data-station="check" data-step="9"><rect class="fm-hit" fill="transparent" stroke="none" x="802" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="812" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="820" y="224">Check</text><text fill="currentColor" stroke="none" class="fm-out" x="820" y="244" data-seraj="0" data-ptc="0">0</text><text fill="currentColor" stroke="none" class="fm-out" x="820" y="262" data-seraj="disagreements" data-ptc="disagreements">disagreements</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="820" y="280">check</text></a><a class="fm-st" href="index.html#walk-10" data-station="graph" data-step="10"><rect class="fm-hit" fill="transparent" stroke="none" x="898" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="908" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="916" y="224">Map</text><text fill="currentColor" stroke="none" class="fm-out" x="916" y="244" data-seraj="20 terms" data-ptc="7 terms">20 terms</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="916" y="262">graph</text></a><a class="fm-st" href="index.html#walk-12" data-station="withdraw" data-step="12"><rect class="fm-hit" fill="transparent" stroke="none" x="994" y="182" width="92" height="112"/><circle class="fm-ring-st" cx="1004" cy="196" r="6"/><text fill="currentColor" stroke="none" class="fm-name" x="1012" y="224">Withdraw</text><text fill="currentColor" stroke="none" class="fm-out" x="1012" y="244" data-seraj="report on the" data-ptc="report on the">report on the</text><text fill="currentColor" stroke="none" class="fm-out" x="1012" y="262" data-seraj="flag" data-ptc="flag">flag</text><text fill="currentColor" stroke="none" class="fm-cmd id" x="1012" y="280">withdraw</text></a></svg><!-- /included:flow_map.svg --><!-- included:flow_map_v.svg --><svg class="flow-map flow-map-v" viewBox="0 0 343 1072" width="343" height="1072" role="img" aria-label="Transit map of the eleven formalbio stations, drawn down the page; the numbered station list gives the same content." data-line="seraj"><path class="fm-mapper" d="M40 40V182"/><path class="fm-route-agent" d="M40 40C10 70 10 152 40 182"/><path class="fm-hand" d="M4 142C4 172 28 182 40 182"/><path class="fm-main" d="M40 182V978"/><path class="fm-arrow" d="M34 978L40 988L46 978Z"/><path class="fm-lean" d="M34 574C14 594 14 732 34 752"/><a class="fm-st" href="index.html#walk-1" data-station="paper" data-step="1"><circle class="fm-ring-st" cx="40" cy="40" r="6"/><rect class="fm-hit" x="0" y="20" width="343" height="40"/><text class="fm-name" x="56" y="45">Paper</text><text class="fm-out" x="56" y="64" data-seraj="Seraj et al. 2000" data-ptc="Welch et al. 2007">Seraj et al. 2000</text></a><a class="fm-st" href="index.html#walk-2" data-station="prompt" data-step="2"><circle class="fm-ring-st fm-dashed" cx="40" cy="102" r="6"/><rect class="fm-hit" x="0" y="82" width="343" height="40"/><text class="fm-name" x="56" y="107">Prompt</text><text class="fm-out" x="56" y="126" data-seraj="1 chunk" data-ptc="1 chunk">1 chunk</text><text class="fm-tool id" x="56" y="162">get_mapping_prompt</text></a><a class="fm-st" href="index.html#walk-3" data-station="record" data-step="3"><circle class="fm-ring-st" cx="40" cy="182" r="6"/><rect class="fm-hit" x="0" y="162" width="343" height="40"/><text class="fm-name" x="56" y="187">Record</text><text class="fm-out" x="56" y="206" data-seraj="34,295 bytes" data-ptc="38,460 bytes">34,295 bytes</text><text class="fm-cmd id" x="56" y="224">schema</text><text class="fm-tool id" x="56" y="242">get_record_schema search_contracts</text></a><a class="fm-st" href="index.html#walk-4" data-station="validate" data-step="4"><circle class="fm-ring-st" cx="40" cy="280" r="6"/><rect class="fm-hit" x="0" y="260" width="343" height="40"/><text class="fm-name" x="56" y="285">Validate</text><text class="fm-out" x="56" y="304" data-seraj="validated" data-ptc="validated">validated</text><text class="fm-cmd id" x="56" y="322">validate</text><text class="fm-tool id" x="56" y="340">validate_record</text></a><a class="fm-st" href="index.html#walk-5" data-station="ground" data-step="5"><circle class="fm-ring-st" cx="40" cy="378" r="6"/><rect class="fm-hit" x="0" y="358" width="343" height="40"/><text class="fm-name" x="56" y="383">Identifiers</text><text class="fm-out" x="56" y="402" data-seraj="2 reagent rows" data-ptc="0 reagent rows">2 reagent rows</text><text class="fm-cmd id" x="56" y="420">tokens</text><text class="fm-tool id" x="56" y="438">resolve_tokens</text></a><a class="fm-st" href="index.html#walk-6" data-station="contract" data-step="6"><circle class="fm-ring-st" cx="40" cy="476" r="6"/><rect class="fm-hit" x="0" y="456" width="343" height="40"/><text class="fm-name" x="56" y="481">Rules</text><text class="fm-out" x="56" y="500" data-seraj="2 techniques" data-ptc="4 techniques">2 techniques</text><text class="fm-cmd id" x="56" y="518">contracts</text><text class="fm-tool id" x="56" y="536">get_contract</text></a><a class="fm-st" href="index.html#walk-7" data-station="judge" data-step="7"><circle class="fm-ring-st" cx="40" cy="574" r="6"/><rect class="fm-hit" x="0" y="554" width="343" height="40"/><text class="fm-name" x="56" y="579">Judge</text><text class="fm-out" x="56" y="598" data-seraj="10 claim pairs" data-ptc="10 claim pairs">10 claim pairs</text><text class="fm-cmd id" x="56" y="616">judge</text><text class="fm-tool id" x="56" y="634">judge_record explain_license</text></a><a class="fm-st" href="index.html#walk-8" data-station="certificate" data-step="8"><circle class="fm-ring-st" cx="40" cy="672" r="6"/><rect class="fm-hit" x="0" y="652" width="343" height="40"/><text class="fm-name" x="56" y="677">Certificate</text><text class="fm-out" x="56" y="696" data-seraj="42 names open" data-ptc="103 names open">42 names open</text><text class="fm-cmd id" x="56" y="714">judge</text></a><a class="fm-st" href="index.html#walk-9" data-station="check" data-step="9"><circle class="fm-ring-st" cx="40" cy="752" r="6"/><rect class="fm-hit" x="0" y="732" width="343" height="40"/><text class="fm-name" x="56" y="757">Check</text><text class="fm-out" x="56" y="776" data-seraj="0 disagreements" data-ptc="0 disagreements">0 disagreements</text><text class="fm-cmd id" x="56" y="794">check</text><text class="fm-tool id" x="56" y="812">check_lean_names</text></a><a class="fm-st" href="index.html#walk-10" data-station="graph" data-step="10"><circle class="fm-ring-st" cx="40" cy="850" r="6"/><rect class="fm-hit" x="0" y="830" width="343" height="40"/><text class="fm-name" x="56" y="855">Map</text><text class="fm-out" x="56" y="874" data-seraj="20 terms" data-ptc="7 terms">20 terms</text><text class="fm-cmd id" x="56" y="892">graph</text><text class="fm-tool id" x="56" y="910">build_graph</text></a><a class="fm-st" href="index.html#walk-12" data-station="withdraw" data-step="12"><circle class="fm-ring-st" cx="40" cy="948" r="6"/><rect class="fm-hit" x="0" y="928" width="343" height="40"/><text class="fm-name" x="56" y="953">Withdraw</text><text class="fm-out" x="56" y="972" data-seraj="report on the flag" data-ptc="report on the flag">report on the flag</text><text class="fm-cmd id" x="56" y="990">withdraw</text><text class="fm-tool id" x="56" y="1008">withdraw</text></a><text class="fm-lab" x="56" y="1038">into the dependency map; rules for 190</text><text class="fm-lab" x="56" y="1056">techniques, kernel 6 theorems</text></svg><!-- /included:flow_map_v.svg --></div>
+      <!-- included:flow_list_agents.html --><details class="flow-list-wrap"><summary>Stations as a list</summary><ol class="flow-list"><li data-station="paper"><a href="how.html#records">Paper</a>. Seraj et al. 2000</li><li data-station="prompt"><a href="how.html#records">Prompt</a>. 1 chunk. Tools that agents call: <code data-tool="get_mapping_prompt">get_mapping_prompt</code></li><li data-station="record"><a href="how.html#records">Record</a>. 34,295 bytes. <code>formalbio schema --guide</code>. Tools that agents call: <code data-tool="get_record_schema">get_record_schema</code> <code data-tool="search_contracts">search_contracts</code></li><li data-station="validate"><a href="how.html#records">Validate</a>. validated. <code>formalbio validate record.json --json</code>. Tools that agents call: <code data-tool="validate_record">validate_record</code></li><li data-station="ground"><a href="how.html#records">Identifiers</a>. 2 reagent rows. <code>formalbio tokens record.json --cellosaurus excerpt.txt.gz --json</code>. Tools that agents call: <code data-tool="resolve_tokens">resolve_tokens</code></li><li data-station="contract"><a href="how.html#contracts">Rules</a>. 2 techniques. <code>formalbio contracts --id PERT-OVEREXPRESSION</code>. Tools that agents call: <code data-tool="get_contract">get_contract</code></li><li data-station="judge"><a href="how.html#relations">Judge</a>. 10 claim pairs. <code>formalbio judge record.json --json</code>. Tools that agents call: <code data-tool="judge_record">judge_record</code> <code data-tool="explain_license">explain_license</code></li><li data-station="certificate"><a href="how.html#statuses">Certificate</a>. 42 names open. <code>formalbio judge record.json --json</code></li><li data-station="check"><a href="how.html#kernel">Check</a>. 0 disagreements. <code>formalbio check record.json</code>. Tools that agents call: <code data-tool="check_lean_names">check_lean_names</code></li><li data-station="graph"><a href="how.html#terms">Map</a>. 20 terms. <code>formalbio graph record_<wbr>*.json --tokens tokens.json --outside-l1 --out graph.json</code>. Tools that agents call: <code data-tool="build_graph">build_graph</code></li><li data-station="withdraw"><a href="how.html#withdrawal">Withdraw</a>. report on the flag. <code>formalbio withdraw graph.json --problematic</code>. Tools that agents call: <code data-tool="withdraw">withdraw</code></li></ol></details><!-- /included:flow_list_agents.html -->
+    </div>
+    <div class="cl-answer">
+      <!-- build:agents:answer --><h3>formalbio's own report</h3><p>The text that <code>formalbio withdraw graph.json --problematic</code> prints for the graph of the sixth call, as the command printed it when the site was built.</p><pre class="log cl-report"><span class="out">Withdrawn: {&quot;tokens&quot;: [&quot;Cellosaurus:CVCL_0417&quot;], &quot;contracts&quot;: [], &quot;conditions&quot;: [], &quot;defeaters&quot;: []}
+18 supported claim occurrences before, 8 after; 11 affected, 7 unaffected.
+  loses_all_support: 10
+  loses_derivation_keeps_support: 1
+  keeps_support_changed_assumptions: 0
+  loses_all_support                  PMID:10850410 c_435_breast_attribution
+  loses_all_support                  PMID:10850410 c_435_effect
+  loses_all_support                  PMID:10850410 c_435_observation
+  loses_all_support                  PMID:10850410 c_435_tumour_observation
+  loses_derivation_keeps_support     PMID:10850410 c_brms1_breast
+  loses_all_support                  PMID:9192814 c_breast_clono
+  loses_all_support                  PMID:9192814 c_breast_met
+  loses_all_support                  PMID:9192814 c_clono_observation
+  loses_all_support                  PMID:9192814 c_met_line
+  loses_all_support                  PMID:9192814 c_met_observation
+  loses_all_support                  PMID:9192814 c_tumour_observation
+  unchanged_supported                PMID:10850410 c_231_effect
+  unchanged_supported                PMID:10850410 c_231_observation
+  unchanged_supported                PMID:11822878 c_brms1_mel
+  unchanged_supported                PMID:11822878 c_exp_c81619_observation
+  unchanged_supported                PMID:11822878 c_exp_meljuso_observation
+  unchanged_supported                PMID:8944003 c_line_observation
+  unchanged_supported                PMID:8944003 c_mel_met
+  unsupported_before                 PMID:10850410 c_brms1_tumourigenicity
+  keep support only outside L1: 0
+Propositions losing all support: 10; keeping support through another occurrence: 0</span></pre><!-- /build:agents:answer -->
+    </div>
+    <!-- build:agents:wheels --><!-- /build:agents:wheels -->
+    <div class="runtime cl-live" data-calllog-live="mda-mb-435" hidden>
+      <button type="button" data-act="live">Run these calls in this browser</button>
+      <p class="live-status" role="status" tabindex="-1">The results above were computed by formalbio <!-- build:agents:version -->0.1.0.dev0<!-- /build:agents:version --> when this site was built.</p>
+    </div>
+  </div>
+
+  <section id="setup" class="ag-sec" aria-labelledby="setup-h">
+    <h2 id="setup-h">Setup</h2>
+    <!-- build:agents:setup --><p>The tool and its written instructions ship in the build of formalbio 0.1.0.dev0 served at <a href="wheels/formalbio-0.1.0.dev0-py3-none-any.whl"><code>wheels/formalbio-0.1.0.dev0-py3-none-any.whl</code></a>, the package build that computed every result on this site. Download it, check that its sha256 is <code class="sha-full">8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95</code>, and install it with the <code>mcp</code> extra in a fresh environment of Python 3.11 or later; the extra adds <code>mcp==2.3.*</code> and <code>jsonschema&gt;=4.18</code>, which pip downloads. The last line fails with an ImportError when the extra is missing.</p><h3>Installation</h3><pre><code>shasum -a 256 formalbio-0.1.0.dev0-py3-none-any.whl
+python3 -m venv formalbio-env
+formalbio-env/bin/pip install &quot;./formalbio-0.1.0.dev0-py3-none-any.whl[mcp]&quot;
+formalbio-env/bin/python -c &quot;import mcp, mcp_types&quot;</code></pre><p><code>formalbio-env/bin/formalbio-mcp</code> starts the tool, and <code>formalbio mcp</code> starts the same tool. The server makes no network call and writes no file, and it offers no tool that sends a paper to OpenAI. It reads files only under the allowed roots a client names and the SIMULATED examples folder.</p><h3>Client configuration</h3><p>Each block is copied from <code>docs/agents.md</code> of that build. Put the <code>formalbio-env</code> folder in place of <code>/path/to/venv</code> and the folder that holds your records in place of <code>/path/to/project</code>. The package build does not install the SIMULATED examples folder, so leave out <code>--examples-dir</code> unless you have the source tree.</p><div class="cfg-tabs" data-tabs><div class="tabs" role="tablist" aria-label="Client" hidden><button type="button" role="tab" id="cfg-tab-claude_code" data-tab="claude_code" aria-controls="cfg-claude_code" aria-selected="true">Claude Code</button><button type="button" role="tab" id="cfg-tab-codex" data-tab="codex" aria-controls="cfg-codex" aria-selected="false">Codex</button><button type="button" role="tab" id="cfg-tab-json" data-tab="json" aria-controls="cfg-json" aria-selected="false">Other clients</button></div><div class="cfg-panel" id="cfg-claude_code" role="tabpanel" aria-labelledby="cfg-tab-claude_code" data-panel="claude_code"><p class="cfg-name">Claude Code</p><pre><code>claude mcp add formalbio -- /path/to/venv/bin/formalbio-mcp --allowed-root /path/to/project --examples-dir /path/to/release/formalbio/examples/simulated</code></pre></div><div class="cfg-panel" id="cfg-codex" role="tabpanel" aria-labelledby="cfg-tab-codex" data-panel="codex"><p class="cfg-name">Codex</p><pre><code>[mcp_servers.formalbio]
+command = &quot;/path/to/venv/bin/formalbio-mcp&quot;
+args = [&quot;--allowed-root&quot;, &quot;/path/to/project&quot;, &quot;--examples-dir&quot;, &quot;/path/to/release/formalbio/examples/simulated&quot;, &quot;--text&quot;, &quot;summary&quot;]
+startup_timeout_sec = 30
+tool_timeout_sec = 120</code></pre></div><div class="cfg-panel" id="cfg-json" role="tabpanel" aria-labelledby="cfg-tab-json" data-panel="json"><p class="cfg-name">Other clients</p><pre><code>{&quot;mcpServers&quot;: {&quot;formalbio&quot;: {&quot;command&quot;: &quot;/path/to/venv/bin/formalbio-mcp&quot;,
+                              &quot;args&quot;: [&quot;--allowed-root&quot;, &quot;/path/to/project&quot;, &quot;--examples-dir&quot;, &quot;/path/to/release/formalbio/examples/simulated&quot;]}}}</code></pre></div></div><h3>Written instructions for an agent</h3><p>The package build installs written instructions, <code>SKILL.md</code> with its <code>references</code> folder, under <code>share/formalbio/skills/formalbio</code> of the environment. Copy it to a folder your agent reads: Claude Code reads <code>.claude/skills</code> of a project or of your home folder, and Codex reads <code>.codex/skills</code> or <code>.agents/skills</code> of your home folder.</p><pre><code>cp -R formalbio-env/share/formalbio/skills/formalbio /path/to/project/.claude/skills/formalbio
+cp -R formalbio-env/share/formalbio/skills/formalbio /path/to/home/.agents/skills/formalbio</code></pre><p>A client without file access reads the same text from the resource <code>formalbio://skill</code> of the tool, whose instructions tell an agent to load the written instructions before answering.</p><!-- /build:agents:setup -->
+  </section>
+
+  <section id="tools" class="ag-sec" aria-labelledby="tools-h">
+    <h2 id="tools-h">Tools that agents call</h2>
+    <!-- build:agents:tools --><p>formalbio as a tool offers 23 read-only tools. The table is the tool table of <code>docs/agents.md</code>; the station is the step of the workflow each tool serves, and four tools read reference material. Every tool has a command-line equivalent, so an agent without access to the tool can follow the same workflows.</p><div class="table-scroll"><table class="cmd-table tool-table stack"><caption>Tools an agent calls</caption><thead><tr><th scope="col">Tool</th><th scope="col">Output format</th><th scope="col">Command-line equivalent</th><th scope="col">Station</th></tr></thead><tbody><tr data-tool="search_contracts"><td><code>search_contracts</code><span class="tool-title">Find rules for a technique</span></td><td data-label="Output format">the <code>contracts --json</code> rows</td><td data-label="Command line"><code>formalbio contracts --query &quot;western blot&quot; --json</code></td><td data-label="Station"><span class="tool-station">Record</span></td></tr><tr data-tool="get_contract"><td><code>get_contract</code><span class="tool-title">Read the rules for a technique</span></td><td data-label="Output format">one rule set, or several side by side with <code>differences</code></td><td data-label="Command line"><code>formalbio contracts --id ASSOC-CORRELATION</code></td><td data-label="Station"><span class="tool-station">Rules</span></td></tr><tr data-tool="list_relations"><td><code>list_relations</code><span class="tool-title">List relations</span></td><td data-label="Output format"><code>formalbio-relations-1</code></td><td data-label="Command line"><code>formalbio relations --json</code></td><td data-label="Station">the relation registry</td></tr><tr data-tool="get_relation_family"><td><code>get_relation_family</code><span class="tool-title">Relation family strength order</span></td><td data-label="Output format"><code>formalbio-family-1</code></td><td data-label="Command line"><code>formalbio relations --family association --order</code></td><td data-label="Station">the relation registry</td></tr><tr data-tool="get_record_schema"><td><code>get_record_schema</code><span class="tool-title">Record format and authoring guide</span></td><td data-label="Output format"><code>formalbio-record-schema-1</code></td><td data-label="Command line"><code>formalbio schema --guide</code></td><td data-label="Station"><span class="tool-station">Record</span></td></tr><tr data-tool="get_mapping_prompt"><td><code>get_mapping_prompt</code><span class="tool-title">Record mapping prompt</span></td><td data-label="Output format"><code>formalbio-mapping-prompt-1</code>, the authoring prompt for record format version 2026-11-25</td><td data-label="Command line"><code>formalbio map /path/to/paper.md --paper-id PAPER_ID --json</code></td><td data-label="Station"><span class="tool-station">Paper</span></td></tr><tr data-tool="validate_record"><td><code>validate_record</code><span class="tool-title">Validate a record or document</span></td><td data-label="Output format"><code>formalbio-validate-1</code></td><td data-label="Command line"><code>formalbio validate /path/to/document.json --paper /path/to/paper.md --json</code></td><td data-label="Station"><span class="tool-station">Record</span></td></tr><tr data-tool="judge_record"><td><code>judge_record</code><span class="tool-title">Judge a record</span></td><td data-label="Output format"><code>formalbio-judge-1</code></td><td data-label="Command line"><code>formalbio judge /path/to/record.json --json</code></td><td data-label="Station"><span class="tool-station">Judge</span></td></tr><tr data-tool="check_lean_names"><td><code>check_lean_names</code><span class="tool-title">Compare Python and Lean evaluations</span></td><td data-label="Output format"><code>formalbio-check-2</code>: with the Lean evaluator built, <code>lean_status</code> <code>compared</code> and one <code>comparison_lines</code> row per compared line; otherwise <code>lean_status</code> <code>not_built</code> and the <code>build_command</code></td><td data-label="Command line"><code>formalbio check /path/to/record.json</code></td><td data-label="Station"><span class="tool-station">Certificate</span></td></tr><tr data-tool="resolve_tokens"><td><code>resolve_tokens</code><span class="tool-title">Map named reagents to database identifiers</span></td><td data-label="Output format"><code>formalbio-token-rows-1</code></td><td data-label="Command line"><code>formalbio tokens /path/to/record.json --json</code></td><td data-label="Station"><span class="tool-station">Identifiers</span></td></tr><tr data-tool="build_graph"><td><code>build_graph</code><span class="tool-title">Build a support map</span></td><td data-label="Output format"><code>formalbio-graph-1</code></td><td data-label="Command line"><code>formalbio graph /path/to/record.json --out /path/to/graph.json</code></td><td data-label="Station"><span class="tool-station">Map</span></td></tr><tr data-tool="withdraw"><td><code>withdraw</code><span class="tool-title">Withdraw elements from the map</span></td><td data-label="Output format"><code>formalbio-withdraw-1</code></td><td data-label="Command line"><code>formalbio withdraw /path/to/graph.json --token cellosaurus:CVCL_0030 --json</code></td><td data-label="Station"><span class="tool-station">Withdraw</span></td></tr><tr data-tool="list_examples"><td><code>list_examples</code><span class="tool-title">List SIMULATED examples</span></td><td data-label="Output format"><code>formalbio-examples-1</code>, with a <code>record_ref</code> per example and a <code>token_rows_ref</code> in <code>mcp.refs</code></td><td data-label="Command line">A to D and their shared reagent identifier rows in <code>examples/simulated</code>; E is a documentation example read by path</td><td data-label="Station">the SIMULATED practice set</td></tr><tr data-tool="get_example"><td><code>get_example</code><span class="tool-title">Read a SIMULATED example</span></td><td data-label="Output format"><code>formalbio-example-1</code></td><td data-label="Command line">A to D and their shared reagent identifier rows in <code>examples/simulated</code>; E is a documentation example read by path</td><td data-label="Station">the SIMULATED practice set</td></tr><tr data-tool="explain_license"><td><code>explain_license</code><span class="tool-title">Explain support for a claim</span></td><td data-label="Output format"><code>formalbio-explain-1</code></td><td data-label="Command line"><code>formalbio explain /path/to/record.json --claim c1 --json</code>, <code>formalbio explain --relation required_for --json</code></td><td data-label="Station"><span class="tool-station">Judge</span></td></tr><tr data-tool="get_skill"><td><code>get_skill</code><span class="tool-title">Read the formalbio written instructions</span></td><td data-label="Output format"><code>formalbio-skill-1</code>, verbatim <code>text</code> paged by character within the byte budget</td><td data-label="Command line">read <code>skills/formalbio/SKILL.md</code> or its references</td><td data-label="Station"></td></tr><tr data-tool="get_database_links"><td><code>get_database_links</code><span class="tool-title">Mapping to database identifiers</span></td><td data-label="Output format">the database links of one rule set, relation or sort</td><td data-label="Command line"><code>formalbio links MEAS-COIP-PULLDOWN --json</code></td><td data-label="Station"></td></tr><tr data-tool="find_rules_for_term"><td><code>find_rules_for_term</code><span class="tool-title">Find rules for an ontology term</span></td><td data-label="Output format">the rule sets, relations and sorts a public term reaches</td><td data-label="Command line"><code>formalbio term IPI --allow-related --json</code></td><td data-label="Station"></td></tr><tr data-tool="import_database_rows"><td><code>import_database_rows</code><span class="tool-title">Read database rows</span></td><td data-label="Output format">records built from GAF or MITAB rows</td><td data-label="Command line"><code>formalbio import /path/to/rows.gaf --format gaf --out /path/to/records.jsonl</code></td><td data-label="Station"></td></tr><tr data-tool="export_evidence"><td><code>export_evidence</code><span class="tool-title">Write evidence for local use</span></td><td data-label="Output format">local ECO evidence or JSON-LD</td><td data-label="Command line"><code>formalbio export /path/to/records.jsonl --format eco-tsv --judgements /path/to/judgements.jsonl</code></td><td data-label="Station"></td></tr><tr data-tool="map_entity_identifiers"><td><code>map_entity_identifiers</code><span class="tool-title">Map entity mentions to database identifiers</span></td><td data-label="Output format"><code>formalbio-entity-ids-result-1</code>, one row per mention with its decision, identifier, species decision, stratum status and the entities named inside it</td><td data-label="Command line"><code>formalbio identify /path/to/record.json --out /path/to/ids</code></td><td data-label="Station"></td></tr><tr data-tool="lookup_identifier"><td><code>lookup_identifier</code><span class="tool-title">Look up a database identifier</span></td><td data-label="Output format"><code>formalbio-identifier-lookup-1</code></td><td data-label="Command line"><code>formalbio identifier NCBIGene:672 --sort Gene --json</code></td><td data-label="Station"></td></tr><tr data-tool="claims_about_identifier"><td><code>claims_about_identifier</code><span class="tool-title">Find claims about a database identifier</span></td><td data-label="Output format"><code>formalbio-claims-about-identifier-1</code></td><td data-label="Command line"><code>formalbio claims-about NCBIGene:672 /path/to/record.json --ids /path/to/ids --json</code></td><td data-label="Station"></td></tr></tbody></table></div><!-- /build:agents:tools -->
+  </section>
+
+  <section id="rules" class="ag-sec" aria-labelledby="rules-h">
+    <h2 id="rules-h">What the written instructions ask of the agent</h2>
+    <!-- build:agents:rules --><p>The integrity rules of <code>SKILL.md</code>, the first sentence of each in the instructions' own words:</p><ol class="skill-rules" data-quoted="notice"><li>Cite only ids and names a formalbio tool returned in this session; when no rule set fits, use <code>no_matching_contract</code> and say so.</li><li>A record you write is agent-written, EXPLORATORY or SIMULATED, never the registered mapping step output or a curated record; say so in every report.</li><li>SIMULATED examples are test material, never findings.</li><li>Declare a reported condition or known failure only when the paper reports it, with its source span.</li><li>A judgement concerns the cited rule sets and reported conditions, not biological truth or faithfulness.</li><li>Write the record yourself from the authoring prompt; no formalbio tool sends a paper to a model.</li><li>Never read sealed, held-out, final-run, curated or label files, by tool or shell, and do not work around a refusal; open only the paths the task names.</li><li>Report open assumptions by their text (<code>terms</code>, <code>open_assumptions</code>, <code>missing_terms</code>, <code>mcp.context.terms</code>) and kind.</li><li>Fix a record only to make it match the paper, once after validation errors, never after judgement.</li><li>Do not pool agent-written records with the study&#x27;s mapping step records, substitute them, or compare them without a person&#x27;s analysis plan; label such a comparison EXPLORATORY.</li><li>Report records by their declared origin (<code>mcp.origin</code>), which the server cannot verify.</li><li>Cell-line identities and problematic flags come from a local Cellosaurus file or the person, never memory; a hand-written row is never <code>resolved</code> or <code>grounded</code>.</li><li>Name a family, a causal status or a reason only from a tool field.</li></ol><p>Its section on reporting results adds: “Never call a claim proven, true, false, validated or refuted.”</p><!-- /build:agents:rules -->
+  </section>
+
+  <section id="ask" class="ag-sec" aria-labelledby="ask-h">
+    <h2 id="ask-h">Ask your agent</h2>
+    <!-- build:agents:prompts --><p>One prompt for each use on the first screen and one for each case. A prompt with words in braces takes a technique, a relation or a paper of yours in their place. The tool also offers two prompts of its own, <code>write_record</code> and <code>withdraw_reagent</code>, which Claude Code lists as <code>/mcp__formalbio__write_record</code> and <code>/mcp__formalbio__withdraw_reagent</code>.</p><div class="prompts"><div class="prompt-item"><p class="prompt-for">Check a claim against its technique</p><blockquote class="prompt" id="prompt-check"><p>Using the formalbio tools, find the rules for {technique}, read them and call explain_license with the relation {relation} and those rules. Tell me the strongest claim the technique can support in the relation&#x27;s family against the rank of {relation}, whether the technique supports it with the reason the tool returns, the weaker relations it supports, and which rules of the library support {relation}.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-check">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for">Trace a failed cell line across papers</p><blockquote class="prompt" id="prompt-trace"><p>Using the formalbio tools, resolve the cell lines of {records} against {cellosaurus.txt.gz}, build the support map and withdraw every line Cellosaurus flags. Report the conclusions that lose all support, those that keep support through another derivation and those left unchanged, each withdrawn reagent with its flag and the source of that flag, and any element the withdrawal did not match.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-trace">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for">Let an agent call formalbio as a tool</p><blockquote class="prompt" id="prompt-agent"><p>Using formalbio&#x27;s written instructions, formalize the experiments and claims of {paper.md} in the current record format, validate it, judge it, and report each claim&#x27;s status with its open assumptions by kind and the strongest claim the technique supports against the stated rank. Label the record agent-written and EXPLORATORY, and do not change the record after seeing the judgement.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-agent">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for">Look up a technique</p><blockquote class="prompt" id="prompt-technique"><p>Using the formalbio tools, find the rules for {method}, read the best match and tell me which relations the technique supports, its strongest supported claim in each family, the conditions an experiment must report and its standing assumptions.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-technique">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/coip-hur.html">Co-immunoprecipitation read as direct binding</a></p><blockquote class="prompt" id="prompt-coip-hur"><p>Using the formalbio tools, judge the three records in <code>cases/coip-hur/</code> and explain why the two direct-interaction claims are beyond what the technique supports. Then build one support map from the records and the reagent rows of the folder including support without an intervention, withdraw it with the known failure <code>MEAS-COIP-PULLDOWN/defeater/0</code>, and report which conclusions lose support and which keep it. Say that the records are agent-written reconstructions.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-coip-hur">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/p53-chip.html">ChIP occupancy read as binding and regulation</a></p><blockquote class="prompt" id="prompt-p53-chip"><p>Using the formalbio tools, judge the three records in <code>cases/p53-chip/</code> and explain why the direct-binding claim is beyond what the technique supports and the regulation claims are not covered by the current rules. Then build one support map from the records and the reagent rows of the folder including support without an intervention, withdraw it with the known failure <code>MEAS-CHIP-CHROMATIN/defeater/3</code>, and report which conclusions lose support. Say that the records are agent-written reconstructions.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-p53-chip">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/ptc124.html">PTC124 and the firefly luciferase reporter</a></p><blockquote class="prompt" id="prompt-ptc124"><p>Using the formalbio tools, judge the record <code>cases/ptc124/record_welch2007.json</code>, explain why the selectivity claim is not covered by the current rules, build its support map including support without an intervention, and withdraw it with the known failure <code>MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0</code>. Report which conclusions lose support and which keep it, and say that the record is an agent-written reconstruction.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-ptc124">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/melk.html">MELK as a basal-like breast cancer dependency</a></p><blockquote class="prompt" id="prompt-melk"><p>Using the formalbio tools, build the support map of <code>cases/melk/record_wang2014.json</code> with its reagent rows, withdraw with <code>PERT-SHRNA/defeater/3</code>, then with <code>PERT-SECOND-REAGENT/defeater/0</code>, then with both, and report for each which conclusions lose a term and keep support and which lose all support. Say that the record is an agent-written reconstruction.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-melk">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/er-beta.html">One antibody clone under two papers</a></p><blockquote class="prompt" id="prompt-er-beta"><p>Using the formalbio tools, build one support map from the two records and the reagent rows in <code>cases/er-beta/</code>, withdraw <code>antibody_clone:PPG5-10</code>, then <code>antibody_clone:14C8</code>, then the condition <code>MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging</code>, and report which conclusions and which propositions keep support. Say that the records and the antibody identifiers were written by an agent.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-er-beta">Copy the prompt</button></div></div><div class="prompt-item"><p class="prompt-for"><a href="cases/mda-mb-435.html">Breast metastasis-suppressor claims made in a melanoma line</a></p><blockquote class="prompt" id="prompt-mda-mb-435"><p>Using the formalbio tools, resolve the named cell lines of the four records in <code>cases/mda-mb-435/</code> against the Cellosaurus excerpt there, build one support map including support without an intervention, withdraw every problematic cell line, and report each conclusion&#x27;s class with the scope sentence of the output. Say that the records are agent-written reconstructions formalized from abstracts.</p></blockquote><div class="btn-row"><button type="button" class="quiet" data-copy="prompt-mda-mb-435">Copy the prompt</button></div></div></div><!-- /build:agents:prompts -->
+  </section>
+
+  <section id="paper" class="ag-sec" aria-labelledby="paper-h">
+    <h2 id="paper-h">Formalize your own paper</h2>
+    <!-- build:agents:paper --><p>A paper reaches a record in one of three ways, and this site runs none of them for you. The site has no key field.</p><ol class="routes"><li>With an agent, the record workflow in the written instructions: the agent calls <code>get_mapping_prompt</code> for the mapping instructions, relation list and source passages, writes the record, checks it with <code>validate_record</code>, judges it with <code>judge_record</code> and changes nothing after the judgement. The record is agent-written and EXPLORATORY.</li><li>On the command line, <code>formalbio map paper.md</code> prints the record-authoring instructions for the paper, and <code>formalbio map paper.md --out prompt.json</code> writes the instructions, the record format, the relation list and the paper's source passages as JSON. A person or an agent writes the record from them and checks it with <code>formalbio validate</code> (see <a href="install.html#h-commands">Commands</a>).</li><li>By hand, from a case record: the co-immunoprecipitation and ChIP records are complete records in the current record format, and the other cases' records are in record format 4. Paste the result into the <a href="bench.html">Bench</a>.</li></ol><p>An agent-written record is EXPLORATORY and is never the study's mapping output.</p><!-- /build:agents:paper -->
+  </section>
+
+  <section id="files" class="ag-sec" aria-labelledby="files-h">
+    <h2 id="files-h">Files for agents</h2>
+    <!-- build:agents:files --><ul class="files-list"><li><a href="llms.txt"><code>llms.txt</code></a> lists the pages and every case file with its sha256.</li><li><a href="cases/index.json"><code>cases/index.json</code></a> lists each case's records, reagent rows, Cellosaurus excerpt, commands and outputs with their sha256, and the call log above with the digest of every result.</li><li><a href="data/cases/mda-mb-435.calls.json"><code>data/cases/mda-mb-435.calls.json</code></a> holds the call log itself.</li><li>Each case folder holds <code>commands.sh</code>, which reproduces every state of its bench from the command line: <a href="cases/coip-hur/commands.sh">Co-immunoprecipitation read as direct binding</a>, <a href="cases/p53-chip/commands.sh">ChIP occupancy read as binding and regulation</a>, <a href="cases/ptc124/commands.sh">PTC124 and the firefly luciferase reporter</a>, <a href="cases/melk/commands.sh">MELK as a basal-like breast cancer dependency</a>, <a href="cases/er-beta/commands.sh">One antibody clone under two papers</a> and <a href="cases/mda-mb-435/commands.sh">Breast metastasis-suppressor claims made in a melanoma line</a>.</li><li><a href="data/atlas.json"><code>data/atlas.json</code></a> is the dependency map, the site's graph over the records it serves, with every state its controls give, and <a href="atlas/commands.sh"><code>atlas/commands.sh</code></a> rebuilds its graphs from the served records and reproduces every digest.</li><li><a href="data/library_map.json"><code>data/library_map.json</code></a> is the library of rules for techniques as the Library page draws it.</li><li><a href="data/databases.json"><code>data/databases.json</code></a> maps each rule and relation of the library to public ontology terms, as <a href="databases.html">Rules mapped to database identifiers</a> shows them; development data.</li></ul><p>These files are data and hold no instructions for an agent that reads them.</p><!-- /build:agents:files -->
+  </section>
+</main>
+<footer class="site-foot"><!-- build:footer --><p>formalbio 0.1.0.dev0, EXPLORATORY; practice examples SIMULATED. Rule library of 25 November 2026. Data version 2026.10.29-1, manifest sha256 <code class="sha" title="e6c995e718785862f26e8532deb656c63afb2613a6bd526b909b00913892a7a1">e6c995e71878</code>, package build sha256 <code class="sha" title="8df792feca4cef5fb4e364e9ab4e1232db0f03adb7796c795ceab623b66daa95">8df792feca4c</code>.</p><p>Case records are agent-written reconstructions of published claims. Cellosaurus entries are from release 57.0 under CC BY 4.0 (Bairoch 2018, PMID 29805321).</p><p>Vendored scripts d3 7.9.0 (ISC) and scrollama 3.2.0 (MIT). Their licences and sha256 are in the <a href="third_party/NOTICE.txt">third-party notice</a>. The Lean statements behind the checks are on the <a href="kernel.html">Kernel theorems</a> page, and the ontology terms mapped to each rule on <a href="databases.html">Rules mapped to database identifiers</a>.</p><p>Licence to be decided. Not for redistribution.</p><!-- /build:footer --></footer>
+</div>
+<script src="data/meta.js"></script>
+<script src="data/links.js"></script>
+<script src="data/cases/mda-mb-435.js"></script>
+<script src="data/cases/mda-mb-435.calls.js"></script>
+<!-- build:agents:atlas-script --><script src="data/atlas.js"></script><!-- /build:agents:atlas-script -->
+<script src="assets/js/common.js"></script>
+<script src="data/words.js"></script>
+<script src="assets/js/words.js"></script>
+<script src="assets/vendor/d3-7.9.0.min.js"></script>
+<script src="assets/js/net.js"></script>
+<script src="assets/js/runtime.js"></script>
+<script src="assets/js/calllog.js"></script>
+<script src="assets/js/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,897 @@
+{
+  "judgements": [
+    {
+      "candidates": [
+        {
+          "asserted_defeaters": [],
+          "contract": "MEAS-CHIP-CHROMATIN",
+          "missing_conditions": [
+            "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+            "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+            "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+            "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+            "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+            "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+            "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+            "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+            "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+            "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+            "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+            "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+            "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+            "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+            "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5"
+          ],
+          "missing_controls": [
+            "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+            "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+            "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+            "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+            "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+            "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+            "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+            "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+            "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+          ],
+          "open_assumptions_by_kind": {
+            "auxiliary": [
+              "MEAS-CHIP-CHROMATIN/assumption/0",
+              "MEAS-CHIP-CHROMATIN/assumption/1",
+              "MEAS-CHIP-CHROMATIN/assumption/2"
+            ],
+            "control": [
+              "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+              "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+              "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+              "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+              "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+              "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+              "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+              "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+              "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+            ]
+          },
+          "open_counts": {
+            "auxiliary": 3,
+            "control_names": 29,
+            "control_requirements": 25,
+            "identification": 0
+          }
+        }
+      ],
+      "ceiling": 4,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": 4,
+        "control_completeness": false,
+        "coverage_like": true,
+        "exceeds_ceiling": false,
+        "explicit_license_status": "conditional",
+        "explicit_license_within_ceiling": true,
+        "explicit_relation_license": true,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "measurement": 4
+        },
+        "licensing_candidates": [
+          {
+            "absence_variables": [
+              "absent:MEAS-CHIP-CHROMATIN/defeater-topic/cross_reactivity",
+              "absent:MEAS-CHIP-CHROMATIN/defeater-topic/loading_or_normalization_control",
+              "absent:MEAS-CHIP-CHROMATIN/defeater-topic/material_identity_and_integrity",
+              "absent:MEAS-CHIP-CHROMATIN/defeater-topic/measurement_validity",
+              "absent:MEAS-CHIP-CHROMATIN/defeater-topic/mechanistic_interpretation",
+              "absent:MEAS-CHIP-CHROMATIN/defeater/0",
+              "absent:MEAS-CHIP-CHROMATIN/defeater/1",
+              "absent:MEAS-CHIP-CHROMATIN/defeater/2",
+              "absent:MEAS-CHIP-CHROMATIN/defeater/3"
+            ],
+            "asserted_defeaters": [],
+            "condition_ids": [
+              "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+              "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+              "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+              "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+              "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+              "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+              "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+              "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+              "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+            ],
+            "contract": "MEAS-CHIP-CHROMATIN",
+            "defeater_names": [
+              "MEAS-CHIP-CHROMATIN/defeater-topic/cross_reactivity",
+              "MEAS-CHIP-CHROMATIN/defeater-topic/loading_or_normalization_control",
+              "MEAS-CHIP-CHROMATIN/defeater-topic/material_identity_and_integrity",
+              "MEAS-CHIP-CHROMATIN/defeater-topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/defeater-topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/defeater/0",
+              "MEAS-CHIP-CHROMATIN/defeater/1",
+              "MEAS-CHIP-CHROMATIN/defeater/2",
+              "MEAS-CHIP-CHROMATIN/defeater/3"
+            ],
+            "identification_gap": false,
+            "missing_conditions": [
+              "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+              "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5"
+            ],
+            "missing_controls": [
+              "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+              "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+              "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+              "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+              "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+              "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+              "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+            ],
+            "open_assumptions": [
+              {
+                "id": "MEAS-CHIP-CHROMATIN/assumption/0",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/assumption/1",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/assumption/2",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-CHIP-CHROMATIN/topic/tag_artifact",
+                "kind": "control"
+              }
+            ],
+            "open_names": [
+              "MEAS-CHIP-CHROMATIN/assumption/0",
+              "MEAS-CHIP-CHROMATIN/assumption/1",
+              "MEAS-CHIP-CHROMATIN/assumption/2",
+              "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+              "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+              "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+              "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+              "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+              "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+              "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+              "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+              "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+            ],
+            "own_requirements": {
+              "absence_variables": [
+                "absent:MEAS-CHIP-CHROMATIN/defeater-topic/cross_reactivity",
+                "absent:MEAS-CHIP-CHROMATIN/defeater-topic/loading_or_normalization_control",
+                "absent:MEAS-CHIP-CHROMATIN/defeater-topic/material_identity_and_integrity",
+                "absent:MEAS-CHIP-CHROMATIN/defeater-topic/measurement_validity",
+                "absent:MEAS-CHIP-CHROMATIN/defeater-topic/mechanistic_interpretation",
+                "absent:MEAS-CHIP-CHROMATIN/defeater/0",
+                "absent:MEAS-CHIP-CHROMATIN/defeater/1",
+                "absent:MEAS-CHIP-CHROMATIN/defeater/2",
+                "absent:MEAS-CHIP-CHROMATIN/defeater/3"
+              ],
+              "asserted_defeaters": [],
+              "condition_ids": [
+                "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+                "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+              ],
+              "contract": "MEAS-CHIP-CHROMATIN",
+              "defeater_names": [
+                "MEAS-CHIP-CHROMATIN/defeater-topic/cross_reactivity",
+                "MEAS-CHIP-CHROMATIN/defeater-topic/loading_or_normalization_control",
+                "MEAS-CHIP-CHROMATIN/defeater-topic/material_identity_and_integrity",
+                "MEAS-CHIP-CHROMATIN/defeater-topic/measurement_validity",
+                "MEAS-CHIP-CHROMATIN/defeater-topic/mechanistic_interpretation",
+                "MEAS-CHIP-CHROMATIN/defeater/0",
+                "MEAS-CHIP-CHROMATIN/defeater/1",
+                "MEAS-CHIP-CHROMATIN/defeater/2",
+                "MEAS-CHIP-CHROMATIN/defeater/3"
+              ],
+              "identification_gap": false,
+              "missing_conditions": [
+                "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5"
+              ],
+              "missing_controls": [
+                "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+              ],
+              "open_assumptions": [
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/assumption/0",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/assumption/1",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/assumption/2",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-CHIP-CHROMATIN/topic/tag_artifact",
+                  "kind": "control"
+                }
+              ],
+              "open_names": [
+                "MEAS-CHIP-CHROMATIN/assumption/0",
+                "MEAS-CHIP-CHROMATIN/assumption/1",
+                "MEAS-CHIP-CHROMATIN/assumption/2",
+                "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+                "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+              ],
+              "required_names": [
+                "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+                "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+                "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+                "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+                "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+                "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+                "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+                "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+                "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+                "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+                "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+                "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+                "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+                "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+                "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+              ],
+              "standing_assumptions": [
+                "MEAS-CHIP-CHROMATIN/assumption/0",
+                "MEAS-CHIP-CHROMATIN/assumption/1",
+                "MEAS-CHIP-CHROMATIN/assumption/2"
+              ]
+            },
+            "readout_inheritance": [],
+            "required_names": [
+              "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+              "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+              "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+              "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+              "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+              "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5",
+              "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+              "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+              "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+              "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+              "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+              "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+              "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+              "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+              "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+            ],
+            "standing_assumptions": [
+              "MEAS-CHIP-CHROMATIN/assumption/0",
+              "MEAS-CHIP-CHROMATIN/assumption/1",
+              "MEAS-CHIP-CHROMATIN/assumption/2"
+            ]
+          }
+        ],
+        "missing_controls": [
+          "MEAS-CHIP-CHROMATIN/topic/biological_replication",
+          "MEAS-CHIP-CHROMATIN/topic/data_and_reporting_provenance",
+          "MEAS-CHIP-CHROMATIN/topic/intervention_fidelity",
+          "MEAS-CHIP-CHROMATIN/topic/measurement_validity",
+          "MEAS-CHIP-CHROMATIN/topic/mechanistic_interpretation",
+          "MEAS-CHIP-CHROMATIN/topic/model_and_statistical_assumptions",
+          "MEAS-CHIP-CHROMATIN/topic/spatial_or_temporal_correspondence",
+          "MEAS-CHIP-CHROMATIN/topic/specificity_control",
+          "MEAS-CHIP-CHROMATIN/topic/tag_artifact"
+        ],
+        "missing_measurement_rule": false,
+        "missing_output_conditions": [
+          "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+          "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+          "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+          "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+          "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+          "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5"
+        ],
+        "no_family_license": false,
+        "output_required_conditions": [
+          "MEAS-CHIP-CHROMATIN/issue/antibody_characterized",
+          "MEAS-CHIP-CHROMATIN/issue/enrichment_quality_shown",
+          "MEAS-CHIP-CHROMATIN/issue/matched_input_control",
+          "MEAS-CHIP-CHROMATIN/issue/two_replicates_concordant",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:antibody_characterized",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:enrichment_quality_shown",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:matched_input_control",
+          "MEAS-CHIP-CHROMATIN/schema/ISSUE:two_replicates_concordant",
+          "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:detection_resolution",
+          "MEAS-CHIP-CHROMATIN/schema/R13_INTERPRETATION:readout",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:analysis",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:availability",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:materials",
+          "MEAS-CHIP-CHROMATIN/schema/R13_REPORTING:units",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:IWGAV_Uhlen_2016:1",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:1",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:2",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:3",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:4",
+          "MEAS-CHIP-CHROMATIN/schema/R13_STANDARD:MINSEQE_1_0:5"
+        ],
+        "overclaim_like": false,
+        "readout_measurement_rule_sets": [
+          "MEAS-CHIP-CHROMATIN"
+        ],
+        "signature_valid": true,
+        "stated_rank": 4
+      },
+      "claim_id": "AGENT-RECON:hoffman2002_c1",
+      "exceeds_ceiling": false,
+      "experiment_id": "exp_chip_surv",
+      "local_claim_id": "hoffman2002_c1",
+      "relation_id": "associates_in_assay",
+      "representation_diagnostics": [
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 4,
+      "status": "conditional"
+    },
+    {
+      "candidates": [],
+      "ceiling": null,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": null,
+        "control_completeness": true,
+        "coverage_like": false,
+        "exceeds_ceiling": true,
+        "explicit_license_status": "unassessed representation",
+        "explicit_license_within_ceiling": false,
+        "explicit_relation_license": false,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "measurement": 4
+        },
+        "licensing_candidates": [],
+        "missing_controls": [],
+        "missing_measurement_rule": true,
+        "missing_output_conditions": [],
+        "no_family_license": true,
+        "output_required_conditions": [],
+        "overclaim_like": true,
+        "readout_measurement_rule_sets": [
+          "MEAS-CHIP-CHROMATIN"
+        ],
+        "signature_valid": true,
+        "stated_rank": 2
+      },
+      "claim_id": "AGENT-RECON:hoffman2002_c2",
+      "exceeds_ceiling": true,
+      "experiment_id": "exp_chip_surv",
+      "local_claim_id": "hoffman2002_c2",
+      "relation_id": "required_for",
+      "representation_diagnostics": [
+        {
+          "code": "MISSING_MEASUREMENT_RULE",
+          "message": "missing measurement rule"
+        },
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 2,
+      "status": "unassessed representation"
+    },
+    {
+      "candidates": [],
+      "ceiling": null,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": null,
+        "control_completeness": true,
+        "coverage_like": false,
+        "exceeds_ceiling": true,
+        "explicit_license_status": "unassessed representation",
+        "explicit_license_within_ceiling": false,
+        "explicit_relation_license": false,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "measurement": 4
+        },
+        "licensing_candidates": [],
+        "missing_controls": [],
+        "missing_measurement_rule": true,
+        "missing_output_conditions": [],
+        "no_family_license": true,
+        "output_required_conditions": [],
+        "overclaim_like": true,
+        "readout_measurement_rule_sets": [],
+        "signature_valid": true,
+        "stated_rank": 2
+      },
+      "claim_id": "AGENT-RECON:hoffman2002_c2",
+      "exceeds_ceiling": true,
+      "experiment_id": "exp_reporter_surv",
+      "local_claim_id": "hoffman2002_c2",
+      "relation_id": "required_for",
+      "representation_diagnostics": [
+        {
+          "code": "MISSING_MEASUREMENT_RULE",
+          "message": "missing measurement rule"
+        },
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 2,
+      "status": "unassessed representation"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "paper_id": "AGENT-RECON:hoffman2002",
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102
+  },
+  "schema": "formalbio-judge-1",
+  "scope": "Local signature and rule-set checks; complete declared support uses the graph interface.",
+  "spec": "support",
+  "summary": {
+    "claim_experiment_pairs": 3,
+    "claim_status_rule": "best status over the claim's supporting experiments, in the order licensed > conditional > blocked > unlicensed",
+    "claims": 2,
+    "claims_by_best_status": {
+      "conditional": 1,
+      "unassessed representation": 1
+    },
+    "pairs_by_status": {
+      "conditional": 1,
+      "unassessed representation": 2
+    }
+  }
+}

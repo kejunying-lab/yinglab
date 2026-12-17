@@ -1,0 +1,278 @@
+/* ---- the bench ---- */
+.bench-sec { border-top: 2px solid var(--ink); padding-top: 24px; gap: 16px; }
+.case-line { max-width: 100ch; }
+.provenance { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.provenance > summary { font-size: 12px; line-height: 18px; display: none; }
+.provenance p { max-width: 100ch; }
+.bench.is-live { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.bench-grid { display: grid; grid-template-columns: 18rem minmax(0, 1fr); gap: 16px 24px; align-items: start;
+  grid-template-areas: "act board" "sum board" "read board" "drawer board" ". board"; }
+.b-act { grid-area: act; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.b-act .primary { text-align: left; }
+/* Play has its own row from the first paint, so Pause and Stop never wrap and move the button from under the pointer. */
+.b-act .play-ctl { flex-basis: 100%; }
+.b-board-wrap { grid-area: board; position: sticky; top: 16px; min-width: 0; }
+.b-summary { grid-area: sum; min-height: calc(4 * 26px); }
+.b-reading { grid-area: read; min-height: calc(3 * 26px); color: var(--ink-2); }
+
+.b-warn { font-size: 14px; line-height: 20px; font-weight: 700; margin-top: 8px; }
+.drawer { grid-area: drawer; display: flex; flex-direction: column; gap: 16px; font-size: 14px; line-height: 20px; min-width: 0;
+  border-top: 1px solid var(--rule); padding-top: 16px; }
+.drawer fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.drawer legend { font-weight: 700; padding: 0; margin-bottom: 8px; }
+.opt { display: grid; grid-template-columns: 20px minmax(0, 1fr); column-gap: 8px; padding: 4px 0; cursor: pointer; }
+.opt input { margin: 2px 0 0; width: 16px; height: 16px; }
+.opt .sub, .opt .via { grid-column: 2; font-size: 12px; line-height: 18px; color: var(--ink-2); overflow-wrap: anywhere; min-width: 0; }
+.opt .sub code { font-size: 12px; }
+.opt .via { font-weight: 700; color: var(--ink); }
+.opt .via.is-off { visibility: hidden; }
+/* Only a failed premise is struck: a token, a card or a condition. An asserted defeater shows by its checked box. */
+.opt.is-on:is([data-kind="token"], [data-kind="contract"], [data-kind="condition"], [data-id^="t:"], [data-id^="k:"], [data-id^="c:"]) > .nm {
+  text-decoration: line-through; text-decoration-thickness: 1.5px; }
+
+
+
+.legend { font-size: 12px; line-height: 18px; color: var(--ink-2); max-width: 100ch; }
+
+.board-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; line-height: 18px; color: var(--ink-2); margin-top: 8px; }
+.board-key .sq { display: inline-block; width: 9px; height: 9px; background: var(--ink-2); border: 1.5px solid var(--ink-2); }
+.board-key .sq.is-cut { background: var(--ground); border: 1.5px dashed var(--ink-3); margin-left: 8px; }
+.aslist > summary { font-weight: 700; }
+.b-extra { font-size: 14px; line-height: 20px; border-left: 2px solid var(--rule); padding-left: 12px; }
+.bench-below { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: start; }
+.below-limits { display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; }
+.below-limits h3 { font-size: 16px; line-height: 24px; }
+.bench-below .cert { grid-column: 2; }
+.bench-below .below-limits + .cert { grid-column: auto; }
+.commands { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.commands h3 { font-size: 16px; line-height: 24px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tabs button { border-color: var(--ink-3); padding: 4px 10px; }
+.tabs button[aria-selected="true"] { border: 2px solid var(--ink); padding: 3px 9px; font-weight: 700; }
+.codebox { min-width: 0; max-width: 100%; overflow-x: auto; }
+pre.log { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+pre.log .out { color: var(--ink-2); }
+.lognote { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.lognote code { font-size: 12px; }
+.runtime { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; line-height: 20px; }
+.runtime .live-status { color: var(--ink-2); max-width: 80ch; }
+.runtime .live-status:focus, .cl-live .live-status:focus { outline: none; }
+
+/* The board: HTML nodes placed in the columns of its head, wires in an SVG overlay. */
+.board { position: relative; font-size: 14px; line-height: 20px; min-width: 0; }
+.board-head { display: grid; grid-template-columns: var(--bcols); column-gap: 12px; font-size: 12px; line-height: 18px;
+  color: var(--ink-3); padding-bottom: 4px; }
+/* --term-w is set by board.js from the longest card id the board shows. */
+.board[data-cols="4"] { --bcols: 36px 112px minmax(100px, 140px) var(--term-w, 156px) minmax(180px, 1fr); }
+.board[data-cols="5"] { --bcols: 36px 112px minmax(100px, 140px) var(--term-w, 156px) minmax(180px, 1fr) 8px; }
+.board[data-cols="3"] { --bcols: 36px minmax(120px, 200px) var(--term-w, 156px) minmax(180px, 1fr); }
+/* Three columns with proposition brackets: a record set without reagent rows (the Bench page, or a case whose records
+   name none). */
+.board[data-cols="4"]:not(.has-reagents) { --bcols: 36px minmax(120px, 200px) var(--term-w, 156px) minmax(180px, 1fr) 8px; }
+.board-body { position: relative; }
+.board-body > .node, .board-body > .year, .board-body > .cite, .board-body > .paper-rule, .board-body > .prop-mark { position: absolute; }
+.board-wires { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.board-wires path { fill: none; stroke: var(--ink-2); stroke-width: 1.5; transition: stroke var(--t-state) ease-out; }
+.board-wires path.is-cut { stroke: var(--ink-3); stroke-dasharray: 4 4; }
+.board-wires path.is-off { display: none; }
+.board-wires path.pulse { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; transition: none; }
+.year { font-weight: 700; }
+.cite { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.cite a { color: inherit; }
+.cite-year, .cite-out { display: none; }
+.cite.is-out .cite-out { display: inline; }
+.cite.is-out, .year.is-out { color: var(--ink-3); }
+.paper-rule { height: 0; border-top: 1px solid var(--rule); }
+.reagent { font: inherit; font-size: 14px; line-height: 20px; text-align: left; border: 1px solid var(--ink-3); border-radius: 4px;
+  padding: 4px 8px; background: var(--ground); color: var(--ink); cursor: pointer;
+  transition: background-color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.reagent .nm { display: block; font-weight: 700; }
+.reagent .acc, .reagent .flag { display: block; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.reagent .acc { font-family: var(--mono); font-variant-ligatures: none; }
+.reagent[aria-disabled="true"] { cursor: default; }
+.reagent.is-failed { background: var(--withheld); border-color: var(--withheld); }
+.reagent.is-failed .nm { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.reagent.is-failed .acc, .reagent.is-failed .flag { color: var(--ink); }
+.exp { color: var(--ink); }
+.term { display: flex; align-items: flex-start; gap: 8px; }
+.term .sq { flex: none; width: 9px; height: 9px; margin-top: 5px; background: var(--ink-2); border: 1.5px solid var(--ink-2);
+  transition: background-color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.term .card { font-family: var(--mono); font-size: 12px; line-height: 18px; color: var(--ink-2); overflow-wrap: anywhere; min-width: 0;
+  font-variant-ligatures: none; border-radius: 4px; }
+.term.is-cut .sq { background: var(--ground); border: 1.5px dashed var(--ink-3); }
+.term.is-cut .card { color: var(--ink-3); }
+.term.is-cardout .card { background: var(--withheld); color: var(--ink); text-decoration: line-through; }
+.term.is-absent, .reagent.is-out, .exp.is-out, .concl.is-out, .prop-mark.is-out { visibility: hidden; }
+.concl { font: inherit; font-size: 14px; line-height: 20px; text-align: left; color: var(--ink); background: var(--ground);
+  border: 1px solid var(--ink-3); border-radius: 4px; padding: 4px 8px; cursor: pointer; display: block;
+  transition: color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.concl .tx { margin-right: 8px; }
+.concl .ctag { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.concl .meta { display: inline-flex; flex-wrap: wrap; gap: 0 12px; align-items: baseline; vertical-align: baseline; }
+/* span.stack, not .stack: table.stack is the phone layout of a table and must stay a table on wider screens. */
+span.stack { display: inline-grid; }
+span.stack > span { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity var(--t-state) ease-out, visibility var(--t-state); }
+span.stack > span.on { visibility: visible; opacity: 1; }
+.concl .lab { font-size: 12px; line-height: 18px; font-weight: 700; }
+.concl .status { line-height: 18px; }
+/* A conclusion that loses support takes a dashed outline; one that never had a term keeps a solid quiet one. */
+.concl.is-lost { border-style: dashed; border-color: var(--withheld); color: var(--ink-3); }
+.concl.is-none { border-style: solid; border-color: var(--withheld); color: var(--ink-3); }
+.concl.is-lost .status, .concl.is-none .status { color: var(--ink-3); }
+.concl.is-selected { border: 2px solid var(--ink); padding: 3px 7px; }
+/* Board buttons keep their box in every state: the pressed form of the recorded system would resize them. */
+.board .concl[aria-pressed="true"] { background: var(--ground); color: var(--ink); }
+.board .concl.is-lost[aria-pressed="true"], .board .concl.is-none[aria-pressed="true"] { color: var(--ink-3); }
+.board .reagent[aria-pressed] { border-width: 1px; padding: 4px 8px; }
+.board .reagent[aria-pressed="false"] { background: var(--ground); }
+.concl.is-selected.is-lost, .concl.is-selected.is-none { --ink-3: var(--ink-2); }
+.concl:hover .tx { text-decoration: underline; text-decoration-thickness: 1px; }
+.prop-mark { border: 1.5px solid var(--ink-2); border-left: 0; }
+.prop-mark.is-lost { border-style: dashed; border-color: var(--ink-3); border-left: 0; }
+.board.is-instant *, .board.is-instant *::before { transition: none !important; }
+.tally { display: none; }
+/* The blank that board.js adds after a phone board so its lowest nodes can scroll into the part of the box on
+   screen; where the box does not scroll it takes no room. */
+.board-slack { display: block; }
+@media (min-width: 720px) { .b-board-wrap > .board-slack { display: none; } }
+@media (min-width: 1024px) { .cl-board-wrap > .board-slack { display: none; } }
+
+/* Certificate of the selected conclusion */
+.bench .cert { font-size: 14px; line-height: 20px; }
+.cert-title { font-size: 16px; line-height: 24px; }
+.cert-src, .cert-note { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.cert-src code, .cert-note code { font-size: 12px; }
+.cert-marks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.cert-marks .pl { font-size: 12px; line-height: 18px; font-weight: 700; margin-right: 8px; }
+
+
+
+.cand { display: flex; flex-direction: column; gap: 8px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.cand > summary { font-size: 14px; line-height: 20px; }
+.cand-head code, .cand > summary code { font-size: 12px; }
+.grp { display: flex; flex-direction: column; gap: 4px; }
+.grp h4 { margin: 0; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.grp .count { font-weight: 400; }
+.grp .tags, .grp .plain-names { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.grp .plain-names { flex-direction: column; }
+.grp .tags li { font-size: 12px; line-height: 18px; padding: 2px 8px; }
+/* Identifiers break after a slash or an underscore (the <wbr> the scripts insert), not inside a word. */
+.grp code.nm { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: break-word; }
+.whatif > summary { font-size: 14px; }
+
+/* Certificate sheet on a phone */
+dialog.sheet { border: 0; padding: 0; margin: auto 0 0; width: 100%; max-width: 100%; max-height: 80svh; background: var(--ground);
+  color: var(--ink); border-top: 2px solid var(--ink); border-radius: 4px 4px 0 0; }
+dialog.sheet::backdrop { background: rgba(0, 0, 0, 0.35); }
+dialog.sheet .sheet-in { padding: 12px 16px 24px; overflow-y: auto; max-height: 80svh; display: flex; flex-direction: column; gap: 8px; }
+dialog.sheet .sheet-bar { display: flex; justify-content: flex-end; }
+dialog.sheet .cert { border: 0; padding: 0; }
+
+/* Below the home bench and the case pages */
+.case-ladder { padding-left: 24px; display: flex; flex-direction: column; gap: 12px; max-width: 72ch; }
+.case-ladder a { font-weight: 700; }
+.case-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 32px; counter-reset: case; }
+.case-list > li { display: flex; flex-direction: column; gap: 8px; counter-increment: case; }
+.case-list h2::before { content: counter(case) " "; color: var(--ink-3); }
+.file-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 20px; }
+.file-list code { font-size: 12px; }
+.file-sha { font-size: 12px; color: var(--ink-3); margin-left: 8px; }
+.sources { padding-left: 24px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; }
+.sources .source-role { font-weight: 700; }
+blockquote.prompt { margin: 0; background: var(--panel); border-radius: 4px; padding: 12px 16px; max-width: 80ch; }
+blockquote.prompt code { font-size: 12px; overflow-wrap: anywhere; }
+.calllog .calls { display: flex; flex-direction: column; gap: 12px; }
+.call-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; max-width: 72rem; }
+.call { border: 1px solid var(--rule); border-radius: 4px; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+  font-size: 14px; line-height: 20px; }
+.call.is-current { border: 2px solid var(--ink); padding: 11px; }
+.call-head .tool { font-size: 14px; font-weight: 700; }
+.call-n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.call-args { white-space: pre-wrap; overflow-wrap: anywhere; padding: 8px 12px; }
+.call-sum { font-size: 14px; }
+.call-meta { font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.call-meta code { font-size: 12px; }
+.call-pos { font-size: 14px; color: var(--ink-2); }
+
+/* Tablet: one column; the button, summary, reading line, then the board. The strip sits in two
+   columns with Support across both, and without connectors. */
+@media (max-width: 1023px) {
+  .stages { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px 32px; }
+  .stages > .stage:last-child { grid-column: 1 / -1; }
+  .strip-wires { display: none; }
+  .bench-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "act" "sum" "read" "board" "drawer"; }
+  .b-board-wrap { position: static; }
+  .b-summary, .b-reading { min-height: 0; }
+  .drawer { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; }
+  .bench-below { grid-template-columns: minmax(0, 1fr); }
+  .bench-below .cert { grid-column: auto; }
+}
+
+/* Phone: the strip shows one stage at a time with its controls after it; the board sticks to the top with its
+   tally, in three visual columns. */
+@media (max-width: 719px) {
+  .stages { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .strip:not(.is-all):not(.is-measure) .stage:not(.is-focus) { display: none; }
+  /* The stage list keeps the height of the tallest stage at this width (measured by strip.js), so the bar after it
+     stays in one place from stage to stage. */
+  .strip:not(.is-all) .stages { min-height: var(--stage-h, 0px); }
+  /* The bar comes before the figure in the DOM; it must not be the scroll anchor, or a stage swap would scroll the page. */
+  .strip-bar { order: 1; overflow-anchor: none; } .step-text { order: 2; }
+  .contract-peek { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+  .strip:not(.is-all):has(.stage[data-stage="3"].is-ahead) .contract-peek, .strip.is-measure .contract-peek { display: block; }
+  .contract-peek code { font-size: 12px; overflow-wrap: anywhere; }
+  .bench-grid { grid-template-areas: "act" "board" "sum" "read" "drawer"; }
+  .strip-case { margin-left: 0; }
+  .drawer { grid-template-columns: minmax(0, 1fr); }
+  .provenance > summary { display: list-item; }
+  .b-board-wrap { position: sticky; top: 0; z-index: 3; background: var(--ground); max-height: 58svh; overflow-y: auto;
+    margin: 0 -16px; padding: 8px 16px; border-bottom: 1px solid var(--ink-3); }
+  .concl .status { white-space: normal; }
+  .tally { display: block; position: sticky; top: -8px; z-index: 4; background: var(--ground); font-size: 14px; line-height: 20px;
+    font-weight: 700; padding: 4px 0 8px; }
+  /* The year and, where the board has reagents, the experiment leave the grid on a phone. */
+  .board[data-cols] { --bcols: 92px 28px minmax(0, 1fr); }
+  .board[data-cols="5"] { --bcols: 92px 28px minmax(0, 1fr) 8px; }
+  .bh-term { visibility: hidden; }
+  .board[data-cols="3"] { --bcols: 88px 28px minmax(0, 1fr); }
+  .board[data-cols="4"]:not(.has-reagents) { --bcols: 88px 28px minmax(0, 1fr) 8px; }
+  .board .term { padding-left: 6px; }
+  .board.has-reagents .bh-experiment, .board.has-reagents .exp { display: none; }
+  .board-head { column-gap: 8px; }
+  .bh-year, .year { display: none; }
+  .cite-year { display: inline; font-weight: 700; color: var(--ink); }
+  .term .card { display: none; }
+  .reagent { padding: 2px 6px; font-size: 12px; line-height: 18px; }
+  .reagent .acc, .reagent .flag { display: none; }
+  .exp { font-size: 12px; line-height: 18px; }
+  .concl { padding: 4px 6px; }
+  .concl.is-selected { padding: 3px 5px; }
+  .board .reagent[aria-pressed] { padding: 2px 6px; }
+  .concl .ctag { display: none; }
+}
+@media (max-width: 639px) {
+  .display { font-size: 32px; line-height: 40px; }
+}
+
+/* The cases index sets the six cases in two columns, each island drawn tall beside its text. */
+.cases-index .case-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px; align-items: start; }
+.cases-index .case-list > li { display: grid; grid-template-columns: 160px minmax(0, 1fr); column-gap: 24px; align-items: start; }
+.cases-index .isl-mini { width: 160px; max-height: none; }
+@media (max-width: 1023px) { .cases-index .case-list { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+/* the two pages built on case 4: the same glyph box, the drawing written by build_ext/whole_paper.py in the tokens */
+.cases-new { display: flex; flex-direction: column; gap: 16px; padding-top: 16px; }
+.cases-index .case-list-new h3 { font-size: 18px; line-height: 26px; }
+/* Cases in progress (src/partials/cases_in_progress.html): two reading pages with no bench, a link and one sentence each. */
+.cs-progress-list { padding-left: 24px; display: flex; flex-direction: column; gap: 12px; }
+.cs-progress-list li > span { display: block; color: var(--ink-2); }
+.cases-index .glyph { display: block; width: 160px; height: auto; }
+.glyph .g-a { fill: var(--ink-2); fill-opacity: 0.32; stroke: var(--ink-2); stroke-opacity: 0.5; stroke-width: 0.6; }
+.glyph .g-b { fill: var(--ink-3); fill-opacity: 0.55; stroke: var(--ink-3); stroke-width: 0.6; }
+.glyph .g-line { fill: none; stroke: var(--ink-2); stroke-width: 3; }
+.glyph .g-st { fill: var(--ground); stroke: var(--ink-2); stroke-width: 3; }
+@media (max-width: 719px) {
+  .cases-index .case-list > li { grid-template-columns: 88px minmax(0, 1fr); column-gap: 16px; }
+  .cases-index .isl-mini { width: 88px; }
+  .cases-index .glyph { width: 88px; }
+}

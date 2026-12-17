@@ -1,0 +1,273 @@
+{
+  "assessment_states": {
+    "PMID:17450125/PMID:17450125:rebuild:c_dystrophin": "unassessed representation",
+    "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_mouse_function": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_readthrough": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_signal": "supported under open assumptions",
+    "PMID:17450125/PMID:17450125:rebuild:c_specificity": "unassessed representation"
+  },
+  "changes": [],
+  "label": "EXPLORATORY",
+  "outside_l1": {
+    "definition": "Conclusions whose remaining support uses only terms without the L1 premise.",
+    "lose_licensed_support_keep_outside_l1": [],
+    "supported_only_outside_l1_after": [],
+    "supported_only_outside_l1_before": []
+  },
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102,
+    "schema_id": "formalbio-record-library"
+  },
+  "propositions": {
+    "definition": "Claim occurrences grouped by the graph_v1 exact key; a proposition is supported while any of its occurrences is (an OR across papers).",
+    "keep_support_through_another_occurrence": [],
+    "keyed_claim_occurrences": 8,
+    "lose_all_support": [],
+    "unkeyed_claim_occurrences": 0
+  },
+  "representation_diagnostics": [
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_signal",
+      "experiment_id": "exp_reporter",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_signal",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_signal",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_signal",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity",
+      "experiment_id": "exp_reporter",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter",
+      "experiment_id": "exp_reporter",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "experiment_id": "exp_reporter",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "experiment_id": "exp_cellfree",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "experiment_id": "exp_reporter",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "experiment_id": "exp_normal_stop",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "JOINT_EVIDENCE_RULE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "message": "Dependencies cannot supply a biological composition rule; declare and justify a matching template to assess joint evidence."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_specificity",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "MISSING_MEASUREMENT_RULE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_dystrophin",
+      "experiment_id": "exp_muscle",
+      "message": "missing measurement rule"
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_dystrophin",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_dystrophin",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "NO_APPLICABLE_DERIVATION",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_dystrophin",
+      "message": "No admitted native or composition derivation is available; biological evidence is unassessed."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_mouse_function",
+      "experiment_id": "exp_mdx",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_mouse_function",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_mouse_function",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_mouse_function",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    },
+    {
+      "code": "EXPERIMENT_SCOPE_UNDECLARED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation",
+      "experiment_id": "exp_normal_stop",
+      "message": "Legacy experiment-wide rule sets and materials remain in scope; arm assignment is unassessed."
+    },
+    {
+      "code": "SOURCE_ENTAILMENT_UNVERIFIED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation",
+      "message": "Source coordinates do not establish scientific adequacy of declarations."
+    },
+    {
+      "code": "RULE_CONTENT_UNVALIDATED",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation",
+      "message": "Support assumes the supplied biological rules and declarations."
+    },
+    {
+      "code": "OPEN_ASSUMPTIONS_AVAILABLE",
+      "conclusion": "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation",
+      "message": "Unreported required conditions and standing assumptions remain open."
+    }
+  ],
+  "requested": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "problematic": false,
+    "tokens": []
+  },
+  "schema": "formalbio-withdraw-1",
+  "scope": "library recomputes admitted typed derivations and preserves representation diagnostics.",
+  "summary": {
+    "affected_claims": 0,
+    "classifications": {
+      "keeps_support_changed_assumptions": 0,
+      "loses_all_support": 0,
+      "loses_derivation_keeps_support": 0
+    },
+    "conclusions": 8,
+    "fields": {},
+    "supported_after": 6,
+    "supported_before": 6,
+    "unaffected_supported": 6
+  },
+  "unchanged": {
+    "supported": [
+      "PMID:17450125/PMID:17450125:rebuild:c_full_length_reporter",
+      "PMID:17450125/PMID:17450125:rebuild:c_mouse_function",
+      "PMID:17450125/PMID:17450125:rebuild:c_normal_stop_observation",
+      "PMID:17450125/PMID:17450125:rebuild:c_readthrough",
+      "PMID:17450125/PMID:17450125:rebuild:c_reporter_activity",
+      "PMID:17450125/PMID:17450125:rebuild:c_signal"
+    ],
+    "unsupported_before": [
+      "PMID:17450125/PMID:17450125:rebuild:c_dystrophin",
+      "PMID:17450125/PMID:17450125:rebuild:c_specificity"
+    ]
+  },
+  "unmatched": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  },
+  "withdrawn": {
+    "conditions": [],
+    "contracts": [],
+    "defeaters": [],
+    "tokens": []
+  }
+}

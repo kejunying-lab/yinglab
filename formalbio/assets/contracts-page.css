@@ -1,0 +1,126 @@
+/* Contracts */
+.contracts-main { gap: 24px; }
+.lib-controls { display: grid; grid-template-columns: minmax(200px, 2fr) repeat(4, minmax(0, 1fr)) minmax(72px, 0.5fr); gap: 12px; align-items: end; }
+.lib-controls select { width: 100%; }
+@media (max-width: 899px) { .lib-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lib-controls .field-search { grid-column: 1 / -1; } }
+.lib-controls .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+/* The Sort by select stands in for the column headers, which only a phone hides; it outranks the .field rule. */
+
+.lib-controls .field-search input { width: 100%; }
+.lib-count { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.prefix-legend { font-size: 14px; line-height: 20px; }
+.prefix-legend ul { list-style: none; padding: 8px 0 0; columns: 2 18rem; column-gap: 32px; }
+.prefix-legend li { break-inside: avoid; padding-bottom: 4px; }
+.lib-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }
+.lib-layout.has-card { grid-template-columns: minmax(0, 1fr); }
+.lib-table th button { all: unset; cursor: pointer; font-weight: 700; }
+.lib-table th button:focus-visible, .lib-table .cid-open:focus-visible, .claims-table .claim-open:focus-visible {
+  outline: 2px solid var(--ink); outline-offset: 2px; }
+.lib-table th[aria-sort="ascending"] button::after { content: " \2191"; }
+.lib-table th[aria-sort="descending"] button::after { content: " \2193"; }
+.lib-table tbody tr { cursor: pointer; }
+.lib-table tbody tr:hover td { color: var(--ink); }
+.lib-table tbody tr.is-selected td { background: var(--highlight); }
+/* --ink-3 reaches only 3.97:1 on the dark --highlight; a selected row lifts it to --ink-2 (5.67:1 dark, 6.90:1 light). */
+.lib-table tbody tr.is-selected, .claims-table tbody tr.is-selected { --ink-3: var(--ink-2); }
+.lib-table .cid-open, .claims-table .claim-open { all: unset; cursor: pointer; display: block; }
+.lib-table .cid { font-size: 12px; display: block; }
+.lib-table .cdesc { display: block; color: var(--ink-2); }
+.lib-table .lic { font-size: 14px; }
+.lib-table .lic code { font-size: 12px; }
+.card-pane { background: var(--panel); border-radius: 4px; padding: 24px; display: flex; flex-direction: column; gap: 24px;
+  min-width: 0; font-size: 14px; line-height: 20px; scroll-margin-top: 16px; }
+.card-pane[hidden] { display: none; }
+.card-pane h2 code { font-size: 24px; overflow-wrap: anywhere; }
+.card-pane h2:focus { outline: none; }
+.card-pane section { gap: 8px; }
+.card-kind { color: var(--ink-2); }
+.card-subhead { font-size: 14px; line-height: 20px; font-weight: 700; margin: 8px 0 0; }
+.back-link { font-size: 14px; }
+.issue { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.issue:last-child { border-bottom: 0; }
+.issue-meta { color: var(--ink-2); }
+.issue-meta a { color: inherit; }
+.issue-name { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.kernel-names { font-size: 12px; line-height: 18px; }
+.kernel-names code { display: block; overflow-wrap: anywhere; font-size: 12px; }
+.source-list { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.source-list li { scroll-margin-top: 16px; }
+.source-list .src-n { font-variant-numeric: tabular-nums; color: var(--ink-3); margin-right: 4px; }
+@media (min-width: 1100px) {
+  .lib-layout.has-card { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+  .lib-layout.has-card .lib-table .lic { font-size: 12px; }
+  /* The open card lists the counted items, so the count columns give their width to the identifier. */
+  .lib-layout.has-card .lib-table th.c-n, .lib-layout.has-card .lib-table td.c-n,
+  .lib-layout.has-card .lib-table caption .cap-counts { display: none; }
+  .card-pane { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+}
+@media (max-width: 1099px) {
+  .lib-layout.has-card .lib-table-wrap { display: none; }
+}
+
+/* Strength ranks in a card: one row per rank, weakest at the top, the ceiling as a rule under its rank. */
+.ladder { display: flex; flex-direction: column; gap: 8px; }
+.ladder-family { font-weight: 700; }
+.rank-rows { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.rank-row { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.rank-row .step-rels { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.rank-row.is-ceiling { border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+.rank-row.is-ceiling .step-meta { font-weight: 700; color: var(--ink); }
+.rel-chip { font-family: var(--mono); font-size: 14px; line-height: 20px; padding: 4px 8px; border-radius: 4px;
+  border: 1px solid var(--ink-3); color: var(--ink-2); text-decoration: none; overflow-wrap: anywhere; }
+.rel-chip.is-licensed { background: var(--licensed); border-color: var(--licensed); color: var(--on-licensed); }
+.rel-chip.is-above { background: var(--withheld); border-color: var(--withheld); color: var(--ink); }
+.ladder-key { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.topic-count { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); white-space: nowrap; }
+
+
+/* Narrow screens */
+@media (max-width: 899px) {
+  .worked-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  h1 { font-size: 24px; line-height: 30px; }
+  h2 { font-size: 18px; line-height: 26px; }
+  h3 { font-size: 16px; line-height: 24px; }
+  .card-pane h2 code { font-size: 18px; }
+  .worked { padding: 16px; }
+  .lib-controls .field.field-sort { display: flex; }
+  .lib-table thead { display: none; }
+  .lib-table, .lib-table tbody, .lib-table tr, .lib-table td { display: block; width: 100%; }
+  .lib-table tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .lib-table td { border: 0; padding: 4px 0; }
+  .lib-table td.c-counts { display: block; color: var(--ink-3); font-size: 12px; }
+  .lib-table td.c-n { display: none; }
+  /* The counts line names the counts in words, so the caption is kept for screen readers only. */
+  .lib-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lib-table tbody tr.is-selected { background: var(--highlight); }
+  .lib-table tbody tr.is-selected td { background: transparent; }
+  /* Tables marked .stack become one block per row; a cell with data-label shows its column name. */
+  table.stack caption { display: block; }
+  table.stack thead { display: none; }
+  table.stack, table.stack tbody, table.stack tr { display: block; width: 100%; }
+  table.stack tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  table.stack td { display: block; border: 0; padding: 4px 0; }
+  table.stack td.st-inline { display: inline-block; margin-right: 16px; }
+  table.stack td.num { text-align: left; }
+  table.stack td[data-label]::before { content: attr(data-label) " "; color: var(--ink-3); font-size: 12px; margin-right: 4px; }
+  /* An empty cell would show its column name alone (the Default of an option without one) or a blank line. */
+  table.stack td:empty { display: none; }
+
+
+
+
+  table.stack .change-word { white-space: normal; }
+  table.stack tbody tr.is-selected { background: var(--highlight); }
+  table.stack tbody tr.is-selected td { background: transparent; }
+  .cert-rows { grid-template-columns: max-content minmax(0, 1fr); }
+  .cert-rows .rk { grid-column: 2; }
+  .card-pane { padding: 16px; }
+}
+@media (min-width: 640px) {
+  .lib-table td.c-counts { display: none; }
+}
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

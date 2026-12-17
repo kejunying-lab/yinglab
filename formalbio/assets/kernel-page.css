@@ -1,0 +1,18 @@
+/* Kernel */
+.kgroup { gap: 12px; }
+.kfiles { list-style: none; padding: 0; font-size: 12px; line-height: 18px; color: var(--ink-2); display: flex; flex-direction: column; gap: 4px; }
+.kfiles code { font-size: 12px; overflow-wrap: anywhere; }
+.kfiles .kfile-sha { color: var(--ink-3); }
+.kcount { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.thm-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0; }
+/* A statement takes the full content width; the explanation keeps the 68ch measure. */
+.thm { display: flex; flex-direction: column; gap: 8px; padding: 16px 0; border-bottom: 1px solid var(--rule); min-width: 0; max-width: none; scroll-margin-top: 16px; }
+.thm-name { font-size: 14px; line-height: 20px; overflow-wrap: anywhere; }
+.thm-name code { font-size: 14px; }
+.thm-gloss { font-size: 16px; }
+.thm-axioms, .thm-src { font-size: 12px; line-height: 18px; color: var(--ink-3); overflow-wrap: anywhere; }
+.thm-axioms code, .thm-src code { font-size: 12px; }
+.thm-collapsed > summary { font-weight: 700; }
+
+
+code, pre, kbd, textarea, .rel-chip, .sgraph text, .wgraph .mono { font-variant-ligatures: none; }

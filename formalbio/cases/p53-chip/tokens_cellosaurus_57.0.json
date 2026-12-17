@@ -1,0 +1,62 @@
+{
+  "label": "EXPLORATORY",
+  "note": "Reagent rows written by formalbio.tokens.resolve_record_tokens from cellosaurus_excerpt_57.0.txt.gz (Cellosaurus release 57.0).",
+  "tokens": [
+    {
+      "ambiguous_problematic_candidates": [],
+      "candidates": [
+        {
+          "iclac_ids": [],
+          "iclac_registered": false,
+          "identifier": "CVCL_0291",
+          "name": "HCT 116",
+          "problematic": false,
+          "problematic_categories": [],
+          "problematic_category": null,
+          "problematic_comments": [],
+          "taxon_ids": [
+            "9606"
+          ]
+        }
+      ],
+      "decision": "resolved",
+      "evidence": {
+        "end": 0,
+        "quote": "HCT116",
+        "start": 0
+      },
+      "experiment_ids": [
+        "exp_chip_p53",
+        "exp_chip_dream",
+        "exp_p21_requirement",
+        "exp_reporter_elements"
+      ],
+      "iclac_ids": [],
+      "iclac_registered": false,
+      "identifier": "CVCL_0291",
+      "identity_attributes": {
+        "reported_cell_line": "HCT116"
+      },
+      "kind": "cell_line",
+      "local_id": "tok_hct116",
+      "match_method": "normalized_exact_name_or_synonym",
+      "name": "HCT 116",
+      "namespace": "Cellosaurus",
+      "paper_id": "AGENT-RECON:fischer2015",
+      "paper_taxon_ids": [
+        "9606"
+      ],
+      "problematic": false,
+      "problematic_categories": [],
+      "problematic_category": null,
+      "problematic_comments": [],
+      "problematic_lower_bound": false,
+      "problematic_upper_bound": false,
+      "raw_string": "HCT116",
+      "source_sha256": "88c59df4dfd5e6de47b252edeb96a9d9a140d3145498ccbf1d4bb956830e34fa",
+      "taxon_ids": [
+        "9606"
+      ]
+    }
+  ]
+}

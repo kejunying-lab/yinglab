@@ -1,0 +1,776 @@
+{
+  "judgements": [
+    {
+      "candidates": [
+        {
+          "asserted_defeaters": [],
+          "contract": "MEAS-IMMUNOSTAINING",
+          "missing_conditions": [
+            "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+            "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+            "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+            "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+            "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+            "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+            "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+            "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+            "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+            "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+            "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+            "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+            "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+            "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation"
+          ],
+          "missing_controls": [
+            "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+            "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+            "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+            "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+            "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+            "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+            "MEAS-IMMUNOSTAINING/topic/specificity_control",
+            "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+          ],
+          "open_assumptions_by_kind": {
+            "auxiliary": [
+              "MEAS-IMMUNOSTAINING/assumption/0",
+              "MEAS-IMMUNOSTAINING/assumption/1",
+              "MEAS-IMMUNOSTAINING/assumption/2"
+            ],
+            "control": [
+              "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+              "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+              "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+              "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+              "MEAS-IMMUNOSTAINING/topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+            ]
+          },
+          "open_counts": {
+            "auxiliary": 3,
+            "control_names": 22,
+            "control_requirements": 18,
+            "identification": 0
+          }
+        }
+      ],
+      "ceiling": 4,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": 4,
+        "control_completeness": false,
+        "coverage_like": true,
+        "exceeds_ceiling": false,
+        "explicit_license_status": "conditional",
+        "explicit_license_within_ceiling": true,
+        "explicit_relation_license": true,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "measurement": 4
+        },
+        "licensing_candidates": [
+          {
+            "absence_variables": [
+              "absent:MEAS-IMMUNOSTAINING/defeater-topic/cross_reactivity",
+              "absent:MEAS-IMMUNOSTAINING/defeater-topic/fixation_or_detection_artifact",
+              "absent:MEAS-IMMUNOSTAINING/defeater-topic/measurement_validity",
+              "absent:MEAS-IMMUNOSTAINING/defeater-topic/mechanistic_interpretation",
+              "absent:MEAS-IMMUNOSTAINING/defeater-topic/specificity_control",
+              "absent:MEAS-IMMUNOSTAINING/defeater/0",
+              "absent:MEAS-IMMUNOSTAINING/defeater/1",
+              "absent:MEAS-IMMUNOSTAINING/defeater/2",
+              "absent:MEAS-IMMUNOSTAINING/defeater/3",
+              "absent:MEAS-IMMUNOSTAINING/defeater/4"
+            ],
+            "asserted_defeaters": [],
+            "condition_ids": [
+              "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+              "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+              "MEAS-IMMUNOSTAINING/topic/negative_control",
+              "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+              "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+              "MEAS-IMMUNOSTAINING/topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+            ],
+            "contract": "MEAS-IMMUNOSTAINING",
+            "defeater_names": [
+              "MEAS-IMMUNOSTAINING/defeater-topic/cross_reactivity",
+              "MEAS-IMMUNOSTAINING/defeater-topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/defeater-topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/defeater-topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/defeater-topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/defeater/0",
+              "MEAS-IMMUNOSTAINING/defeater/1",
+              "MEAS-IMMUNOSTAINING/defeater/2",
+              "MEAS-IMMUNOSTAINING/defeater/3",
+              "MEAS-IMMUNOSTAINING/defeater/4"
+            ],
+            "identification_gap": false,
+            "missing_conditions": [
+              "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation"
+            ],
+            "missing_controls": [
+              "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+              "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+              "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+              "MEAS-IMMUNOSTAINING/topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+            ],
+            "open_assumptions": [
+              {
+                "id": "MEAS-IMMUNOSTAINING/assumption/0",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/assumption/1",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/assumption/2",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-IMMUNOSTAINING/topic/tag_artifact",
+                "kind": "control"
+              }
+            ],
+            "open_names": [
+              "MEAS-IMMUNOSTAINING/assumption/0",
+              "MEAS-IMMUNOSTAINING/assumption/1",
+              "MEAS-IMMUNOSTAINING/assumption/2",
+              "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+              "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+              "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+              "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+              "MEAS-IMMUNOSTAINING/topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+            ],
+            "own_requirements": {
+              "absence_variables": [
+                "absent:MEAS-IMMUNOSTAINING/defeater-topic/cross_reactivity",
+                "absent:MEAS-IMMUNOSTAINING/defeater-topic/fixation_or_detection_artifact",
+                "absent:MEAS-IMMUNOSTAINING/defeater-topic/measurement_validity",
+                "absent:MEAS-IMMUNOSTAINING/defeater-topic/mechanistic_interpretation",
+                "absent:MEAS-IMMUNOSTAINING/defeater-topic/specificity_control",
+                "absent:MEAS-IMMUNOSTAINING/defeater/0",
+                "absent:MEAS-IMMUNOSTAINING/defeater/1",
+                "absent:MEAS-IMMUNOSTAINING/defeater/2",
+                "absent:MEAS-IMMUNOSTAINING/defeater/3",
+                "absent:MEAS-IMMUNOSTAINING/defeater/4"
+              ],
+              "asserted_defeaters": [],
+              "condition_ids": [
+                "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+                "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                "MEAS-IMMUNOSTAINING/topic/negative_control",
+                "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+              ],
+              "contract": "MEAS-IMMUNOSTAINING",
+              "defeater_names": [
+                "MEAS-IMMUNOSTAINING/defeater-topic/cross_reactivity",
+                "MEAS-IMMUNOSTAINING/defeater-topic/fixation_or_detection_artifact",
+                "MEAS-IMMUNOSTAINING/defeater-topic/measurement_validity",
+                "MEAS-IMMUNOSTAINING/defeater-topic/mechanistic_interpretation",
+                "MEAS-IMMUNOSTAINING/defeater-topic/specificity_control",
+                "MEAS-IMMUNOSTAINING/defeater/0",
+                "MEAS-IMMUNOSTAINING/defeater/1",
+                "MEAS-IMMUNOSTAINING/defeater/2",
+                "MEAS-IMMUNOSTAINING/defeater/3",
+                "MEAS-IMMUNOSTAINING/defeater/4"
+              ],
+              "identification_gap": false,
+              "missing_conditions": [
+                "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation"
+              ],
+              "missing_controls": [
+                "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+              ],
+              "open_assumptions": [
+                {
+                  "id": "MEAS-IMMUNOSTAINING/assumption/0",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/assumption/1",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/assumption/2",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-IMMUNOSTAINING/topic/tag_artifact",
+                  "kind": "control"
+                }
+              ],
+              "open_names": [
+                "MEAS-IMMUNOSTAINING/assumption/0",
+                "MEAS-IMMUNOSTAINING/assumption/1",
+                "MEAS-IMMUNOSTAINING/assumption/2",
+                "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+                "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+              ],
+              "required_names": [
+                "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+                "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+                "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+                "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+                "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+                "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+                "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+                "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+                "MEAS-IMMUNOSTAINING/topic/negative_control",
+                "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+                "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+                "MEAS-IMMUNOSTAINING/topic/specificity_control",
+                "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+              ],
+              "standing_assumptions": [
+                "MEAS-IMMUNOSTAINING/assumption/0",
+                "MEAS-IMMUNOSTAINING/assumption/1",
+                "MEAS-IMMUNOSTAINING/assumption/2"
+              ]
+            },
+            "readout_inheritance": [],
+            "required_names": [
+              "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+              "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+              "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+              "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation",
+              "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+              "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+              "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+              "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+              "MEAS-IMMUNOSTAINING/topic/negative_control",
+              "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+              "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+              "MEAS-IMMUNOSTAINING/topic/specificity_control",
+              "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+            ],
+            "standing_assumptions": [
+              "MEAS-IMMUNOSTAINING/assumption/0",
+              "MEAS-IMMUNOSTAINING/assumption/1",
+              "MEAS-IMMUNOSTAINING/assumption/2"
+            ]
+          }
+        ],
+        "missing_controls": [
+          "MEAS-IMMUNOSTAINING/topic/fixation_or_detection_artifact",
+          "MEAS-IMMUNOSTAINING/topic/measurement_validity",
+          "MEAS-IMMUNOSTAINING/topic/mechanistic_interpretation",
+          "MEAS-IMMUNOSTAINING/topic/model_and_statistical_assumptions",
+          "MEAS-IMMUNOSTAINING/topic/selection_or_survival_bias",
+          "MEAS-IMMUNOSTAINING/topic/spatial_or_temporal_correspondence",
+          "MEAS-IMMUNOSTAINING/topic/specificity_control",
+          "MEAS-IMMUNOSTAINING/topic/tag_artifact"
+        ],
+        "missing_measurement_rule": false,
+        "missing_output_conditions": [
+          "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+          "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+          "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+          "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+          "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation"
+        ],
+        "no_family_license": false,
+        "output_required_conditions": [
+          "MEAS-IMMUNOSTAINING/issue/antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/issue/autofluorescence_control",
+          "MEAS-IMMUNOSTAINING/issue/fixation_artifact_check",
+          "MEAS-IMMUNOSTAINING/issue/secondary_only_control",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:antibody_validated_for_imaging",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:autofluorescence_control",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:fixation_artifact_check",
+          "MEAS-IMMUNOSTAINING/schema/ISSUE:secondary_only_control",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:analysis",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:design",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:materials",
+          "MEAS-IMMUNOSTAINING/schema/REPORTING:reporting",
+          "MEAS-IMMUNOSTAINING/schema/SCHEMA:detection_resolution",
+          "MEAS-IMMUNOSTAINING/schema/SCHEMA:interpretation"
+        ],
+        "overclaim_like": false,
+        "readout_measurement_rule_sets": [
+          "MEAS-IMMUNOSTAINING"
+        ],
+        "signature_valid": true,
+        "stated_rank": 4
+      },
+      "claim_id": "reconstruction:novelli-2008-bcr2139:v4:50f6fc8af49ea85e6c54079da4f06767ae1a03552426878e0ce9a1899d5304eb:845ea47d917f63ef95de0dbc22fde47def3ff1f1e73f0d947f610f0d743a8ea9",
+      "exceeds_ceiling": false,
+      "experiment_id": "exp_ihc_ppg510",
+      "local_claim_id": "v1",
+      "relation_id": "state",
+      "representation_diagnostics": [
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 4,
+      "status": "conditional"
+    },
+    {
+      "candidates": [],
+      "ceiling": 2,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": 2,
+        "control_completeness": false,
+        "coverage_like": true,
+        "exceeds_ceiling": false,
+        "explicit_license_status": "unassessed representation",
+        "explicit_license_within_ceiling": false,
+        "explicit_relation_license": true,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "association": 2,
+          "measurement": 4,
+          "negative": 0
+        },
+        "licensing_candidates": [],
+        "missing_controls": [
+          "ASSOC-EPIDEMIOLOGY/topic/data_and_reporting_provenance",
+          "ASSOC-EPIDEMIOLOGY/topic/measurement_validity",
+          "STAT-LOG-RANK/topic/confounding",
+          "STAT-LOG-RANK/topic/data_and_reporting_provenance",
+          "STAT-LOG-RANK/topic/measurement_validity",
+          "STAT-LOG-RANK/topic/mechanistic_interpretation",
+          "STAT-LOG-RANK/topic/model_and_statistical_assumptions",
+          "STAT-LOG-RANK/topic/multiple_testing_correction",
+          "STAT-LOG-RANK/topic/spatial_or_temporal_correspondence",
+          "STAT-LOG-RANK/topic/unit_of_analysis_match"
+        ],
+        "missing_measurement_rule": true,
+        "missing_output_conditions": [
+          "ASSOC-EPIDEMIOLOGY/issue/strobe_items_reported",
+          "STAT-LOG-RANK/issue/censoring",
+          "STAT-LOG-RANK/issue/interpretation",
+          "STAT-LOG-RANK/issue/risk",
+          "STAT-LOG-RANK/issue/sampl_1",
+          "STAT-LOG-RANK/issue/sampl_2",
+          "STAT-LOG-RANK/issue/sampl_3",
+          "STAT-LOG-RANK/issue/sampl_survival_6",
+          "STAT-LOG-RANK/issue/sampl_survival_7",
+          "STAT-LOG-RANK/schema/ISSUE:censoring",
+          "STAT-LOG-RANK/schema/ISSUE:interpretation",
+          "STAT-LOG-RANK/schema/ISSUE:risk",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_1",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_2",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_3",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_survival_6",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_survival_7",
+          "STAT-LOG-RANK/schema/R13_REPORTING:analysis",
+          "STAT-LOG-RANK/schema/R13_REPORTING:availability",
+          "STAT-LOG-RANK/schema/R13_REPORTING:materials",
+          "STAT-LOG-RANK/schema/R13_REPORTING:units"
+        ],
+        "no_family_license": false,
+        "output_required_conditions": [
+          "ASSOC-EPIDEMIOLOGY/issue/strobe_items_reported",
+          "STAT-LOG-RANK/issue/censoring",
+          "STAT-LOG-RANK/issue/endpoint",
+          "STAT-LOG-RANK/issue/interpretation",
+          "STAT-LOG-RANK/issue/risk",
+          "STAT-LOG-RANK/issue/sampl_1",
+          "STAT-LOG-RANK/issue/sampl_2",
+          "STAT-LOG-RANK/issue/sampl_3",
+          "STAT-LOG-RANK/issue/sampl_survival_6",
+          "STAT-LOG-RANK/issue/sampl_survival_7",
+          "STAT-LOG-RANK/schema/ISSUE:censoring",
+          "STAT-LOG-RANK/schema/ISSUE:endpoint",
+          "STAT-LOG-RANK/schema/ISSUE:interpretation",
+          "STAT-LOG-RANK/schema/ISSUE:risk",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_1",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_2",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_3",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_survival_6",
+          "STAT-LOG-RANK/schema/ISSUE:sampl_survival_7",
+          "STAT-LOG-RANK/schema/R13_REPORTING:analysis",
+          "STAT-LOG-RANK/schema/R13_REPORTING:availability",
+          "STAT-LOG-RANK/schema/R13_REPORTING:materials",
+          "STAT-LOG-RANK/schema/R13_REPORTING:units"
+        ],
+        "overclaim_like": false,
+        "readout_measurement_rule_sets": [
+          "MEAS-IMMUNOSTAINING"
+        ],
+        "signature_valid": true,
+        "stated_rank": 1
+      },
+      "claim_id": "reconstruction:novelli-2008-bcr2139:v4:50f6fc8af49ea85e6c54079da4f06767ae1a03552426878e0ce9a1899d5304eb:6c9f8e95163deae9a3b3ab361b27fcfd85f4a51f01ce43673635997401e8930d",
+      "exceeds_ceiling": false,
+      "experiment_id": "exp_dfs_cohort",
+      "local_claim_id": "v2",
+      "relation_id": "associated",
+      "representation_diagnostics": [
+        {
+          "code": "MISSING_MEASUREMENT_RULE",
+          "message": "missing measurement rule"
+        },
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 1,
+      "status": "unassessed representation"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "paper_id": "reconstruction:novelli-2008-bcr2139",
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102
+  },
+  "schema": "formalbio-judge-1",
+  "scope": "Local signature and rule-set checks; complete declared support uses the graph interface.",
+  "spec": "support",
+  "summary": {
+    "claim_experiment_pairs": 2,
+    "claim_status_rule": "best status over the claim's supporting experiments, in the order licensed > conditional > blocked > unlicensed",
+    "claims": 2,
+    "claims_by_best_status": {
+      "conditional": 1,
+      "unassessed representation": 1
+    },
+    "pairs_by_status": {
+      "conditional": 1,
+      "unassessed representation": 1
+    }
+  }
+}

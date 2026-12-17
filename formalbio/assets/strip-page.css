@@ -1,0 +1,126 @@
+/* ---- the strip: five stages of one derivation; the focused stage marked by its ink head, the others in ink-2 ---- */
+.strip-fig { position: relative; margin: 8px 0 0; outline-offset: 8px; }
+.stages { list-style: none; padding: 0; margin: 0; position: relative; z-index: 1; display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.05fr) minmax(0, 1.3fr); gap: 0 32px; }
+.stage { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.stage:not(.is-focus) .stage-body { color: var(--ink-2); }
+.stage-name { font-size: 14px; line-height: 20px; color: var(--ink-2); padding-bottom: 8px; border-bottom: 1px solid var(--ink-3); }
+.stage.is-focus .stage-name { color: var(--ink); border-bottom: 2px solid var(--ink); padding-bottom: 7px; }
+.stage-body { display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 20px; min-width: 0; margin: 0; }
+.sent { font-size: 18px; line-height: 28px; }
+.sent mark { background: none; color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* Where the connectors are drawn, the two phrases that are not last end their line, so each leader crosses no word. */
+@media (min-width: 1024px) {
+  .sent mark[data-k="s-compound"]::after, .sent mark[data-k="s-signal"]::after { content: "\A"; white-space: pre; }
+}
+.contract-peek { display: none; }
+.attr { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.typed > div { display: flex; flex-direction: column; }
+.typed dt { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.typed dd { margin: 0; }
+.typed .rel-token { font-size: 16px; font-weight: 700; }
+.typed .cards { display: flex; flex-direction: column; }
+.typed .cards code, .chain-cap code, .chain-note code, .premises code, .named code { font-size: 12px; overflow-wrap: anywhere; }
+.chain-block { display: flex; flex-direction: column; gap: 8px; }
+.chain-cap, .chain-note { font-size: 12px; line-height: 18px; color: var(--ink-2); }
+/* One square per rank, weakest first, with the rank inside; the ceiling is a 2 px ink rule after its rank. */
+.rank-chain { list-style: none; margin: 0; padding: 24px 0 24px; display: flex; flex-wrap: nowrap; gap: 4px; }
+.rank-chain li { position: relative; }
+.rank-chain .sq { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 1px solid var(--ink-3);
+  border-radius: 4px; font-family: var(--mono); font-size: 12px; line-height: 18px; color: var(--ink-2); font-variant-ligatures: none; }
+.rank-chain li.is-over .sq { border-style: dashed; }
+.rank-chain li.is-lic .sq { background: var(--licensed); border-color: var(--licensed); color: var(--on-licensed); font-weight: 700; }
+.rank-chain li.is-above .sq { background: var(--withheld); border-color: var(--withheld); color: var(--ink); font-weight: 700; }
+.rank-chain li.is-ceil::after { content: ""; position: absolute; right: -3px; top: -24px; bottom: -4px; border-right: 2px solid var(--ink); }
+.rank-chain li.is-ceil::before { content: "strongest claim"; position: absolute; left: calc(100% + 4px); top: -24px; font-size: 12px; line-height: 18px;
+  font-weight: 700; white-space: nowrap; }
+.rank-chain .mark-rel { position: absolute; left: 0; top: 32px; font-family: var(--mono); font-size: 12px; line-height: 18px; white-space: nowrap;
+  font-variant-ligatures: none; }
+.rank-chain .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cert-groups { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.named { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.named-label { font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.infer { display: flex; flex-direction: column; gap: 8px; }
+.infer + .infer { margin-top: 8px; }
+.premises { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 12px; line-height: 18px; }
+.premises li { overflow-wrap: anywhere; }
+.premises .prem-def { transition: background-color var(--t-state) ease-out; border-radius: 4px; }
+.premises .prem-def.is-failed { background: var(--withheld); color: var(--ink); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.infer .rule { border-top: 1px solid var(--ink); }
+.infer .rule.is-cut { border-top: 1px dashed var(--ink-3); }
+.concl-s { font-size: 14px; line-height: 20px; }
+.concl-s .lab { display: block; font-size: 12px; line-height: 18px; font-weight: 700; }
+.concl-s.is-lost { color: var(--ink-3); }
+.strip-wires { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; overflow: visible; }
+.strip-wires path { fill: none; stroke: var(--ink); stroke-width: 1; }
+.strip-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.strip-nav, .play-ctl { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.strip-case { margin-left: auto; font-size: 14px; line-height: 20px; }
+.step-text { display: flex; flex-direction: column; gap: 8px; }
+.step-text p { max-width: 68ch; }
+/* From 1120 px the strip's controls sit beside its heading, so Play is in the first screen with the figure. */
+@media (min-width: 1120px) {
+  .strip { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 32px; row-gap: 16px; align-items: center; }
+  .strip > * { grid-column: 1 / -1; }
+  .strip > h2 { grid-column: 1; }
+  .strip > .strip-bar { grid-column: 2; }
+}
+
+/* Tablet: one column; the button, summary, reading line, then the board. The strip sits in two
+   columns with Support across both, and without connectors. */
+@media (max-width: 1023px) {
+  .stages { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px 32px; }
+  .stages > .stage:last-child { grid-column: 1 / -1; }
+  .strip-wires { display: none; }
+  .bench-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "act" "sum" "read" "board" "drawer"; }
+  .b-board-wrap { position: static; }
+  .b-summary, .b-reading { min-height: 0; }
+  .drawer { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; }
+  .bench-below { grid-template-columns: minmax(0, 1fr); }
+  .bench-below .cert { grid-column: auto; }
+}
+
+/* Phone: the strip shows one stage at a time with its controls after it; the board sticks to the top with its
+   tally, in three visual columns. */
+@media (max-width: 719px) {
+  .stages { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .strip:not(.is-all):not(.is-measure) .stage:not(.is-focus) { display: none; }
+  /* The stage list keeps the height of the tallest stage at this width (measured by strip.js), so the bar after it
+     stays in one place from stage to stage. */
+  .strip:not(.is-all) .stages { min-height: var(--stage-h, 0px); }
+  /* The bar comes before the figure in the DOM; it must not be the scroll anchor, or a stage swap would scroll the page. */
+  .strip-bar { order: 1; overflow-anchor: none; } .step-text { order: 2; }
+  .contract-peek { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+  .strip:not(.is-all):has(.stage[data-stage="3"].is-ahead) .contract-peek, .strip.is-measure .contract-peek { display: block; }
+  .contract-peek code { font-size: 12px; overflow-wrap: anywhere; }
+  .bench-grid { grid-template-areas: "act" "board" "sum" "read" "drawer"; }
+  .strip-case { margin-left: 0; }
+  .drawer { grid-template-columns: minmax(0, 1fr); }
+  .provenance > summary { display: list-item; }
+  .b-board-wrap { position: sticky; top: 0; z-index: 3; background: var(--ground); max-height: 58svh; overflow-y: auto;
+    margin: 0 -16px; padding: 8px 16px; border-bottom: 1px solid var(--rule); }
+  .tally { display: block; position: sticky; top: -8px; z-index: 4; background: var(--ground); font-size: 14px; line-height: 20px;
+    font-weight: 700; padding: 4px 0 8px; }
+  /* The year and, where the board has reagents, the experiment leave the grid on a phone. */
+  .board[data-cols] { --bcols: 92px 28px minmax(0, 1fr); }
+  .board[data-cols="5"] { --bcols: 92px 28px minmax(0, 1fr) 8px; }
+  .bh-term { visibility: hidden; }
+  .board[data-cols="3"] { --bcols: 88px 28px minmax(0, 1fr); }
+  .board .term { padding-left: 6px; }
+  .board.has-reagents .bh-experiment, .board.has-reagents .exp { display: none; }
+  .board-head { column-gap: 8px; }
+  .bh-year, .year { display: none; }
+  .cite-year { display: inline; font-weight: 700; color: var(--ink); }
+  .term .card { display: none; }
+  .reagent { padding: 2px 6px; font-size: 12px; line-height: 18px; }
+  .reagent .acc, .reagent .flag { display: none; }
+  .exp { font-size: 12px; line-height: 18px; }
+  .concl { padding: 4px 6px; }
+  .concl.is-selected { padding: 3px 5px; }
+  .board .reagent[aria-pressed] { padding: 2px 6px; }
+  .concl .ctag { display: none; }
+}
+@media (max-width: 639px) {
+  .display { font-size: 32px; line-height: 40px; }
+}
+

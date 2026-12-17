@@ -1,0 +1,34 @@
+{
+  "accessions": [
+    "CVCL_0291"
+  ],
+  "attribution": "Cellosaurus, CC BY 4.0 (Bairoch 2018, PMID 29805321, doi 10.7171/jbt.18-2902-002).",
+  "cell_lines_in_release": "169026",
+  "excerpt": {
+    "bytes": 19118,
+    "file": "cellosaurus_excerpt_57.0.txt.gz",
+    "form": "one Cellosaurus flat-file entry per accession, from its ID line to its // line",
+    "sha256": "93424f0e14791067be7b5eb22ae91b9a60617b2e82f69e83cfc2b5b500b38616"
+  },
+  "fetched_by": "tools/fetch_cellosaurus_excerpt.py",
+  "label": "EXPLORATORY",
+  "licence": "CC BY 4.0",
+  "read": "2026-10-27",
+  "release": "57.0",
+  "requests": [
+    "https://api.cellosaurus.org/release-info?format=json",
+    "https://api.cellosaurus.org/cell-line/CVCL_0291?format=txt"
+  ],
+  "same_pass": {
+    "accessions": [
+      "CVCL_0030",
+      "CVCL_0291"
+    ],
+    "cases": [
+      "coip-hur",
+      "p53-chip"
+    ]
+  },
+  "source": "https://api.cellosaurus.org",
+  "updated": "2026-10-22"
+}

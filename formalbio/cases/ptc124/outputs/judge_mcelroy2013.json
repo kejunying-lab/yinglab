@@ -1,0 +1,685 @@
+{
+  "judgements": [
+    {
+      "candidates": [
+        {
+          "asserted_defeaters": [],
+          "contract": "MEAS-TRANSCRIPTIONAL-REPORTER",
+          "missing_conditions": [
+            "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation"
+          ],
+          "missing_controls": [
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+            "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+          ],
+          "open_assumptions_by_kind": {
+            "auxiliary": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2"
+            ],
+            "control": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+            ]
+          },
+          "open_counts": {
+            "auxiliary": 3,
+            "control_names": 20,
+            "control_requirements": 16,
+            "identification": 0
+          }
+        }
+      ],
+      "ceiling": 4,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": 4,
+        "control_completeness": false,
+        "coverage_like": true,
+        "exceeds_ceiling": false,
+        "explicit_license_status": "conditional",
+        "explicit_license_within_ceiling": true,
+        "explicit_relation_license": true,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "intervention": 2,
+          "measurement": 4
+        },
+        "licensing_candidates": [
+          {
+            "absence_variables": [
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/confounding",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/intervention_fidelity",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/material_identity_and_integrity",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/measurement_validity",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/mechanistic_interpretation",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/off_target_effect",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/1",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/2",
+              "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/3"
+            ],
+            "asserted_defeaters": [],
+            "condition_ids": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/measurement_validity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/positive_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/vehicle_or_mock_control"
+            ],
+            "contract": "MEAS-TRANSCRIPTIONAL-REPORTER",
+            "defeater_names": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/measurement_validity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/off_target_effect",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/1",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/2",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/3"
+            ],
+            "identification_gap": false,
+            "missing_conditions": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation"
+            ],
+            "missing_controls": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+            ],
+            "open_assumptions": [
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2",
+                "kind": "auxiliary"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                "kind": "control"
+              },
+              {
+                "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+                "kind": "control"
+              }
+            ],
+            "open_names": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+            ],
+            "own_requirements": {
+              "absence_variables": [
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/confounding",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/intervention_fidelity",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/material_identity_and_integrity",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/measurement_validity",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/mechanistic_interpretation",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/off_target_effect",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/1",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/2",
+                "absent:MEAS-TRANSCRIPTIONAL-REPORTER/defeater/3"
+              ],
+              "asserted_defeaters": [],
+              "condition_ids": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/measurement_validity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/positive_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/vehicle_or_mock_control"
+              ],
+              "contract": "MEAS-TRANSCRIPTIONAL-REPORTER",
+              "defeater_names": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/confounding",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/intervention_fidelity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/material_identity_and_integrity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/measurement_validity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/mechanistic_interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater-topic/off_target_effect",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/0",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/1",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/2",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/defeater/3"
+              ],
+              "identification_gap": false,
+              "missing_conditions": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation"
+              ],
+              "missing_controls": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+              ],
+              "open_assumptions": [
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2",
+                  "kind": "auxiliary"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                  "kind": "control"
+                },
+                {
+                  "id": "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+                  "kind": "control"
+                }
+              ],
+              "open_names": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+              ],
+              "required_names": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/measurement_validity",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/positive_control",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/topic/vehicle_or_mock_control"
+              ],
+              "standing_assumptions": [
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+                "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2"
+              ]
+            },
+            "readout_inheritance": [],
+            "required_names": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/measurement_validity",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/positive_control",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/topic/vehicle_or_mock_control"
+            ],
+            "standing_assumptions": [
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/0",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/1",
+              "MEAS-TRANSCRIPTIONAL-REPORTER/assumption/2"
+            ]
+          }
+        ],
+        "missing_controls": [
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/confounding",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/intervention_fidelity",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/loading_or_normalization_control",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/material_identity_and_integrity",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/mechanistic_interpretation",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/topic/spatial_or_temporal_correspondence"
+        ],
+        "missing_measurement_rule": false,
+        "missing_output_conditions": [
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation"
+        ],
+        "no_family_license": false,
+        "output_required_conditions": [
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/element_control_construct",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/enzyme_interference_excluded",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/normalization_reporter",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/issue/pathway_validation",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:element_control_construct",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:enzyme_interference_excluded",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:normalization_reporter",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/ISSUE:pathway_validation",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:analysis",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:design",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:materials",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/REPORTING:reporting",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:detection_resolution",
+          "MEAS-TRANSCRIPTIONAL-REPORTER/schema/SCHEMA:interpretation"
+        ],
+        "overclaim_like": false,
+        "readout_measurement_rule_sets": [
+          "MEAS-TRANSCRIPTIONAL-REPORTER"
+        ],
+        "signature_valid": true,
+        "stated_rank": 4
+      },
+      "claim_id": "RECON:mcelroy2013:v4:5a610fcf912f51dc310bba4a03090cc66472baeb83684536c3e6cd24ae255bd7:d1",
+      "exceeds_ceiling": false,
+      "experiment_id": "exp_fluc_pair",
+      "local_claim_id": "d1",
+      "relation_id": "state",
+      "representation_diagnostics": [
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 4,
+      "status": "conditional"
+    },
+    {
+      "candidates": [],
+      "ceiling": null,
+      "checklist": {
+        "asserted_output_defeaters": [],
+        "ceiling": null,
+        "control_completeness": true,
+        "coverage_like": false,
+        "exceeds_ceiling": true,
+        "explicit_license_status": "unlicensed",
+        "explicit_license_within_ceiling": false,
+        "explicit_relation_license": false,
+        "hedging": {
+          "commitment": "asserted",
+          "cue": ""
+        },
+        "identification_gap": false,
+        "licensed_ceilings": {
+          "intervention": 2,
+          "measurement": 4
+        },
+        "licensing_candidates": [],
+        "missing_controls": [],
+        "missing_measurement_rule": false,
+        "missing_output_conditions": [],
+        "no_family_license": true,
+        "output_required_conditions": [],
+        "overclaim_like": true,
+        "readout_measurement_rule_sets": [
+          "MEAS-TRANSCRIPTIONAL-REPORTER"
+        ],
+        "signature_valid": true,
+        "stated_rank": 1
+      },
+      "claim_id": "RECON:mcelroy2013:v4:5a610fcf912f51dc310bba4a03090cc66472baeb83684536c3e6cd24ae255bd7:d2",
+      "exceeds_ceiling": true,
+      "experiment_id": "exp_bgal",
+      "local_claim_id": "d2",
+      "relation_id": "not_detected",
+      "representation_diagnostics": [
+        {
+          "code": "LOCAL_JUDGE_ONLY",
+          "message": "Use graph and withdrawal for materials, dependencies, composition, and final assessments."
+        }
+      ],
+      "stated_rank": 1,
+      "status": "unlicensed"
+    }
+  ],
+  "label": "EXPLORATORY",
+  "paper_id": "RECON:mcelroy2013",
+  "profile": {
+    "contracts": 190,
+    "date": "2026-11-25",
+    "label": "DEVELOPMENT",
+    "library_sha256": "0a77758f61a2e9f7437039621ae8d8e0a9713a233912745daa2eb6526d320847",
+    "menu_sha256": "95195d47a1cfbdc59c9715660858a694b93d58e7c19d8f9e465e5ca8c390eb8c",
+    "profile_id": "library",
+    "profile_sha256": "7d4f9030bfe58864a426bc947c9f28332b13d41f53c2195652e11f206947a2a4",
+    "relations": 102
+  },
+  "schema": "formalbio-judge-1",
+  "scope": "Local signature and rule-set checks; complete declared support uses the graph interface.",
+  "spec": "support",
+  "summary": {
+    "claim_experiment_pairs": 2,
+    "claim_status_rule": "best status over the claim's supporting experiments, in the order licensed > conditional > blocked > unlicensed",
+    "claims": 2,
+    "claims_by_best_status": {
+      "conditional": 1,
+      "unlicensed": 1
+    },
+    "pairs_by_status": {
+      "conditional": 1,
+      "unlicensed": 1
+    }
+  }
+}

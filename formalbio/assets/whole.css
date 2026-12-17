@@ -1,0 +1,441 @@
+/* whole.css: the whole-paper page (whole.html). Colours, type, buttons and the header are site.css tokens; this file
+   adds the full-width network stage, the workflow rows, the panel X-ray, the projection, the radial entity view and
+   the reach rows, and three page tokens by role. The stage is the page's one bold element.
+
+   Page tokens (DESIGN.md, "Paper hues of the whole-paper page"; an open decision): one quiet tint per paper with
+   shared elements neutral, and one strong signal hue for a withdrawn element only, the same way in the network, the
+   X-ray, the projection, the entity wheel and the reach rows. A conclusion that loses all support is never red: it
+   turns into a hollow disc with a dashed rim in --ink-2, unestablished and not false (motion rule 5). Contrast is
+   against the ground of the same theme:
+     --wp-a     Wang et al. 2014, slate from the P1 hue of the figure key, darkened    6.2:1 light, 8.5:1 dark
+     --wp-b     Lin et al. 2017, plum                                                  5.7:1 light, 8.8:1 dark
+     --wp-lost  a withdrawn cell line, card or replayed element                         5.5:1 light, 7.2:1 dark */
+:root { --wp-a: #3f6585; --wp-b: #7a5a8c; --wp-lost: #c4321f; --wp-tint: 0.075; }
+@media (prefers-color-scheme: never-dark) {
+  :root:not([data-theme="light"]) { --wp-a: #8fb3d6; --wp-b: #c9a6dc; --wp-lost: #ff7a5c; --wp-tint: 0.12; }
+}
+:root[data-theme="dark"] { --wp-a: #8fb3d6; --wp-b: #c9a6dc; --wp-lost: #ff7a5c; --wp-tint: 0.12; }
+
+body:has(> main.wp-page) { overflow-x: hidden; background: var(--ground); }
+.wp-headwrap { padding-block: 0; gap: 0; }
+.wp-footwrap { padding-top: 48px; }
+main.wp-page { display: block; gap: 0; }
+.wp-page :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.sf-narrow { display: none; }
+/* on a phone the limit sentence follows the stage, so the network takes the first screen; the stage keeps its
+   EXPLORATORY line */
+.wp-limit-ph { display: none; }
+
+/* ------------------------------------------------------------------ first screen: text band */
+.wp-top { display: grid; grid-template-columns: minmax(0, 23rem) minmax(0, 1fr); grid-template-areas: "h1 sf" "cta def" "cta lim";
+  align-items: start; gap: 8px 32px; padding-block: 12px 12px; }
+.wp-top h1 { grid-area: h1; font-size: 32px; line-height: 40px; max-width: none; }
+.wp-top p { max-width: none; }
+.wp-sf { grid-area: sf; font-size: 16px; line-height: 24px; color: var(--ink); }
+.wp-def { grid-area: def; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.wp-limit { grid-area: lim; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.wp-cta { grid-area: cta; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; align-self: start; padding-top: 2px; }
+/* a replay button is a toggle: a ring before its label, filled in the page's signal colour while the replay is on;
+   ring, border and padding keep one width, so a press moves nothing */
+.wp-cta button { font-size: 14px; line-height: 20px; padding: 8px 14px; }
+.wp-cta button::before { content: ""; display: inline-block; box-sizing: border-box; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%;
+  border: 1.5px solid currentColor; vertical-align: 1px; }
+.wp-cta .wp-go { background: var(--ink); color: var(--ground); border: 2px solid var(--ink); padding: 7px 13px; font-weight: 700; }
+.wp-cta .wp-go:not([aria-pressed="true"]):hover { background: color-mix(in srgb, var(--ink) 86%, var(--ground)); }
+.wp-cta .wp-go2 { background: var(--ground); }
+.wp-cta button[aria-pressed="true"] { background: var(--ground); color: var(--ink); border: 2px solid var(--ink); padding: 7px 13px; }
+.wp-cta button[aria-pressed="true"]::before { background: var(--wp-lost); border-color: var(--wp-lost); }
+
+/* ------------------------------------------------------------------ the stage */
+.wp-stage {
+  --edge: max(16px, calc((100vw - 72rem) / 2 + 16px));
+  position: relative; width: 100%; height: max(520px, calc(100svh - 288px)); border-top: 1px solid var(--rule);
+  background: var(--ground); overflow: hidden;
+}
+.wp-canvas-host { position: absolute; inset: 0; }
+/* one finger scrolls the page and two fingers reach the zoom, as on the atlas (.net in atlas.css) */
+#wp-canvas { position: absolute; inset: 0; display: block; touch-action: pan-y; cursor: grab; outline: none; }
+.wp-canvas-host:has(.wp-focus:focus-visible) { outline: 2px solid var(--ink); outline-offset: -2px; }
+#wp-canvas:active { cursor: grabbing; }
+.wp-result-box { position: absolute; z-index: 2; left: var(--edge); top: 10px; width: min(62rem, calc(100% - 2 * var(--edge) - 330px));
+  min-height: 60px; pointer-events: none; }
+.wp-result { font-size: 14px; line-height: 20px; color: var(--ink); max-width: none; min-height: 80px; }
+.wp-result b { color: var(--ink); }
+.wp-result a { color: inherit; }
+
+.wp-tip { position: absolute; z-index: 6; max-width: 34ch; padding: 5px 8px; font-size: 12px; line-height: 18px; background: var(--ground);
+  color: var(--ink); border: 1px solid var(--ink-3); border-radius: 4px; pointer-events: none; }
+.wp-tip b { font-weight: 700; }
+.wp-tip .q { display: block; color: var(--ink-2); }
+.wp-tip code { display: block; font-size: 12px; line-height: 18px; color: var(--ink-2); overflow-wrap: anywhere; }
+
+.wp-bar { position: absolute; z-index: 4; left: var(--edge); bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px;
+  max-width: calc(100% - 2 * var(--edge) - 420px); }
+.wp-bar > button { background: var(--ground); }
+.wp-menu { position: absolute; left: 0; bottom: calc(100% + 8px); width: min(44rem, calc(100vw - 32px)); max-height: min(60vh, 500px);
+  overflow: auto; background: var(--ground); border: 1px solid var(--ink-3); border-radius: 4px; padding: 12px 14px 0;
+  display: flex; flex-direction: column; gap: 8px; }
+.wp-menu-head { display: none; justify-content: flex-end; }
+/* from 900 px the list is a column at the left of the stage, from under the result line to above the toolbar; the
+   network's fit moves right of it (wp_hero.js menuW) */
+@media (min-width: 900px) {
+  .wp-menu { width: min(360px, 34vw); height: var(--wp-menu-h, min(60vh, 500px)); max-height: none; }
+  .wp-menu .wp-mg { padding: 6px 8px; }
+}
+.wp-menu::after { content: ""; position: sticky; bottom: 0; flex: none; height: 28px; margin: -20px -14px 0;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--ground) 0%, transparent), var(--ground) 80%); pointer-events: none; }
+.wp-menu h3 { font-size: 14px; line-height: 18px; color: var(--ink-2); display: flex; align-items: center; gap: 8px; }
+.wp-menu h3 i { width: 10px; height: 10px; border-radius: 4px; display: inline-block; }
+.wp-menu .wp-mg { display: flex; flex-direction: column; gap: 8px; padding: 8px 10px; border-radius: 4px; }
+.wp-menu .wp-mg-a { background: color-mix(in srgb, var(--wp-a) calc(var(--wp-tint) * 100%), transparent); }
+.wp-menu .wp-mg-b { background: color-mix(in srgb, var(--wp-b) calc(var(--wp-tint) * 100%), transparent); }
+.wp-menu .wp-mg-s { border: 1px solid var(--rule); }
+.wp-menu .wp-menu-end { height: 14px; flex: none; }
+.wp-els { display: flex; flex-wrap: wrap; gap: 8px; }
+.wp-els button { font-size: 14px; line-height: 20px; padding: 3px 9px; background: var(--ground); }
+.wp-els button[aria-pressed="true"] { padding: 2px 8px; border-color: var(--wp-lost); background: color-mix(in srgb, var(--wp-lost) 14%, var(--ground)); }
+.wp-els button.off-route { border-color: var(--ink-3); color: var(--ink-2); }
+
+.wp-corner { position: absolute; z-index: 3; right: var(--edge); bottom: 12px; display: flex; flex-direction: column; align-items: flex-end;
+  gap: 8px; pointer-events: none; }
+.wp-corner > * { pointer-events: auto; }
+.wp-zoom { display: flex; gap: 8px; }
+.wp-stage.drawer-open .wp-corner { right: 316px; }
+.wp-zoom button { min-width: 36px; padding-inline: 10px; background: var(--ground); }
+.wp-key { position: relative; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-size: 12px; line-height: 18px; color: var(--ink-2);
+  background: color-mix(in srgb, var(--ground) 88%, transparent); padding: 4px 0 0 8px; border-radius: 4px; }
+.wp-key-row { display: flex; gap: 4px 12px; flex-wrap: wrap; justify-content: flex-end; }
+.wp-key-row > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.wp-key svg { width: 14px; height: 14px; flex: none; overflow: visible; }
+.wp-key .k-sw i { width: 12px; height: 12px; border-radius: 4px; display: inline-block; }
+.k-a { background: color-mix(in srgb, var(--wp-a) 35%, var(--ground)); border: 1px solid var(--wp-a); }
+.k-b { background: color-mix(in srgb, var(--wp-b) 35%, var(--ground)); border: 1px solid var(--wp-b); }
+.wp-key-open { all: unset; cursor: pointer; font-size: 12px; line-height: 18px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: var(--ink-3); }
+.wp-key-open[aria-expanded="true"] { text-decoration-thickness: 2px; text-decoration-color: var(--ink); }
+.wp-key-open:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.wp-key-body { position: absolute; right: 0; bottom: calc(100% + 8px); width: 26rem; max-height: min(64vh, 520px); overflow: auto; background: var(--ground);
+  border: 1px solid var(--ink-3); border-radius: 4px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; font-size: 12px;
+  line-height: 18px; color: var(--ink-2); }
+.wp-key-body[hidden] { display: none; }
+.wp-key-body p { max-width: none; }
+.wp-key-body ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.wp-key-body li { display: flex; align-items: flex-start; gap: 8px; }
+.wp-key-body svg { width: 22px; height: 18px; flex: none; margin-top: 0; }
+.wp-key-moved:empty { display: none; }
+.wp-key-moved { display: flex; flex-direction: column; gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.wp-key-moved .wp-key-row { display: flex; justify-content: flex-start; }
+.wp-key-moved svg { width: 14px; height: 14px; }
+.wp-key .k-line { fill: var(--ground); stroke: var(--ink); stroke-width: 1.4; }
+.wp-key .k-card { fill: var(--ground); stroke: var(--ink-2); stroke-width: 1.3; }
+.wp-key .k-cardl { fill: none; stroke: var(--ink-2); stroke-width: 0.9; }
+.wp-key .k-full { fill: var(--ink); }
+.wp-key .k-lost { fill: var(--ground); stroke: var(--ink-2); stroke-width: 1.4; stroke-dasharray: 2 1.6; }
+.wp-key .k-wd { fill: var(--wp-lost); stroke: var(--wp-lost); stroke-width: 1.4; }
+.wp-key .k-none { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1.2; }
+.wp-key .k-dot { fill: var(--ink-3); }
+.wp-key .k-reag { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1.2; }
+.wp-key .k-hull-a { fill: color-mix(in srgb, var(--wp-a) 30%, transparent); stroke: var(--wp-a); stroke-width: 1; }
+.wp-key .k-hull-b { fill: color-mix(in srgb, var(--wp-b) 30%, transparent); stroke: var(--wp-b); stroke-width: 1; }
+
+.wp-drawer { position: absolute; z-index: 5; top: 0; right: 0; bottom: 0; width: 300px; overflow: auto; background: var(--ground);
+  border-left: 1px solid var(--rule); padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+.wp-drawer-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.wp-drawer-head h2 { font-size: 18px; line-height: 24px; overflow-wrap: anywhere; outline: none; }
+.wp-drawer-head button { padding: 3px 10px; font-size: 14px; flex: none; }
+.wp-drawer-body { display: flex; flex-direction: column; gap: 8px; }
+.wp-drawer-body p { font-size: 14px; line-height: 20px; }
+.wp-drawer-body h3 { font-size: 14px; line-height: 18px; color: var(--ink-2); }
+.wp-drawer-body code { font-size: 12px; line-height: 18px; overflow-wrap: anywhere; color: var(--ink-2); }
+.wp-drawer-body .lost { color: var(--ink-2); font-weight: 700; }
+.wp-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.wp-list button { border: 0; padding: 1px 0; text-align: left; font-size: 14px; line-height: 20px; background: none; text-decoration: underline;
+  text-underline-offset: 3px; text-decoration-color: var(--ink-3); }
+.wp-note { color: var(--ink-3); font-size: 12px; }
+
+/* the state line: sticks to the top once the stage has scrolled away */
+.wp-state { position: sticky; top: 0; z-index: 20; height: 40px; background: var(--ground); border-bottom: 1px solid var(--rule); }
+.wp-state-in { height: 40px; flex-direction: row; align-items: center; gap: 12px; padding-block: 0; }
+.wp-state-t { font-size: 14px; line-height: 18px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
+.wp-state-on { display: flex; gap: 8px; flex: 0 1 auto; overflow: hidden; }
+.wp-state-on button { font-size: 12px; line-height: 18px; padding: 2px 8px; white-space: nowrap; }
+.wp-state-up { font-size: 14px; white-space: nowrap; }
+.wp-state-in > button { padding: 3px 10px; font-size: 14px; }
+
+/* ------------------------------------------------------------------ sections */
+.wp-sections { padding-top: 56px; gap: 64px; }
+/* a link into a section lands its heading below the 40 px state line */
+.wp-sec { scroll-margin-top: 48px; }
+.wp-tp { display: block; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.wp-sec > p { max-width: 72ch; }
+/* the record label beside every view (site.css .desig): above the view on its right edge, and under the result line
+   on the network stage */
+.wp-sec > p.wp-desig { max-width: none; align-self: flex-end; line-height: 18px; margin-bottom: -8px; }
+.wp-table > .wp-desig { margin: 8px 0 0; }
+.wp-desig-stage { margin-top: 2px; line-height: 18px; max-width: none; }
+
+/* workflow rows: two lines with stations, what both records share between them */
+.wf { display: grid; grid-template-columns: 8.5rem repeat(7, minmax(0, 1fr)); grid-template-rows: 44px 40px 40px 40px; align-items: center; }
+.wf-lab { font-size: 14px; line-height: 18px; color: var(--ink-2); }
+.wf-lab-a { grid-column: 1; grid-row: 2; font-weight: 700; color: var(--wp-a); }
+.wf-lab-s { grid-column: 1; grid-row: 3; }
+.wf-lab-b { grid-column: 1; grid-row: 4; font-weight: 700; color: var(--wp-b); }
+.wf-st { display: contents; }
+a.wf-name { color: var(--ink); }
+.wf-name { grid-row: 1; justify-self: start; align-self: end; margin-bottom: 4px; border: 0; padding: 0; background: none; font-size: 14px; line-height: 18px;
+  text-align: left; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--ink-3); color: var(--ink); padding-right: 8px; }
+.wf-name:hover { text-decoration-thickness: 2px; text-decoration-color: var(--ink); }
+.wf-a, .wf-b { position: relative; display: flex; align-items: center; gap: 0; height: 40px; font-size: 16px; line-height: 20px; }
+.wf-a { grid-row: 2; }
+.wf-b { grid-row: 4; }
+.wf-a::before, .wf-b::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1.5px; background: var(--wp-a); }
+.wf-b::before { background: var(--wp-b); }
+.wf-st:first-of-type .wf-a::before, .wf-st:first-of-type .wf-b::before { left: 6px; }
+.wf-st:last-of-type .wf-a::before, .wf-st:last-of-type .wf-b::before { right: auto; width: 6px; }
+.wf-dot { position: relative; z-index: 1; flex: none; width: 13px; height: 13px; border-radius: 50%; background: var(--ground); border: 2.5px solid var(--wp-a); }
+.wf-b .wf-dot { border-color: var(--wp-b); }
+/* the numeral sits on a knockout of the ground that starts at the station, so no stub of the line reads as a minus */
+.wf-a b, .wf-b b { position: relative; z-index: 1; background: var(--ground); padding: 0 7px 0 8px; font-variant-numeric: tabular-nums; }
+.wf-s { grid-row: 3; position: relative; height: 40px; display: flex; align-items: center; padding-left: 18px; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.wf-s:not(:empty)::before { content: ""; position: absolute; left: 5px; top: -14px; bottom: -14px; border-left: 2px solid var(--ink-3); }
+.wf-s.wf-zero::before { border-left-style: dashed; border-left-color: var(--ink-3); }
+.wf-s b { font-weight: 700; color: var(--ink); margin-right: 4px; font-variant-numeric: tabular-nums; }
+.wf .wf-st:nth-of-type(1) > * { grid-column: 2; } .wf .wf-st:nth-of-type(2) > * { grid-column: 3; } .wf .wf-st:nth-of-type(3) > * { grid-column: 4; }
+.wf .wf-st:nth-of-type(4) > * { grid-column: 5; } .wf .wf-st:nth-of-type(5) > * { grid-column: 6; } .wf .wf-st:nth-of-type(6) > * { grid-column: 7; }
+.wf .wf-st:nth-of-type(7) > * { grid-column: 8; }
+
+/* X-ray: panel rows of the two papers, lanes of cell lines and cards, conclusions in the margins */
+.wp-xr { --xr-pitch: 14px; --xr-w: min(calc(100vw - 32px), 1248px); position: relative; width: var(--xr-w); margin-left: calc((100% - var(--xr-w)) / 2); }
+.wp-xr-head { position: sticky; top: 40px; z-index: 4; background: var(--ground); border-bottom: 1px solid var(--rule); height: 236px; }
+.wp-xr-lanes { position: absolute; top: 0; bottom: 0; left: var(--xr-xl, 0px); width: var(--xr-lw, 0px); }
+.wp-xr-plab { position: absolute; bottom: 6px; font-size: 12px; line-height: var(--xr-pitch); font-weight: 700; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+.wp-xr-plab[data-p="0"] { color: var(--wp-a); } .wp-xr-plab[data-p="1"] { color: var(--wp-b); }
+.wp-xr-sec { position: absolute; top: 4px; font-size: 12px; line-height: 18px; color: var(--ink-3); white-space: nowrap; border-top: 1px solid var(--rule);
+  padding-top: 2px; overflow: hidden; }
+.wp-xr-lane { all: unset; box-sizing: border-box; position: absolute; bottom: 4px; width: 14px; height: 210px; cursor: pointer; writing-mode: vertical-rl;
+  transform: rotate(180deg); text-align: start; font-size: 12px; line-height: var(--xr-pitch); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); }
+.wp-xr-lane[data-fam="k"] { color: var(--ink-2); }
+.wp-xr-lane:hover, .wp-xr-lane[data-hot="1"] { text-decoration: underline; text-underline-offset: 2px; }
+.wp-xr-lane[aria-pressed="true"] { font-weight: 700; color: var(--wp-lost); text-decoration: underline; text-decoration-thickness: 2px; background: none; border: 0; padding: 0; }
+.wp-xr-lane:focus-visible { outline: 2px solid var(--ink); outline-offset: 0; }
+.wp-xr-lane.inert { pointer-events: none; cursor: default; }
+.wp-xr-body { position: relative; overflow: clip; }
+.wp-xr-body canvas { position: absolute; left: 0; top: 0; }
+.wp-xr-ov { pointer-events: none; }
+.wp-xr-rows { position: absolute; inset: 0; pointer-events: none; }
+.wp-xr-row { position: absolute; pointer-events: auto; background: none; border: 0; padding: 0; border-radius: 4px; cursor: pointer; }
+.wp-xr-row:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.wp-xr-m { position: absolute; top: 0; }
+.wp-xr-l { position: absolute; left: 0; right: 0; display: flex; align-items: center; gap: 4px; font-size: 12px; line-height: var(--xr-pitch); color: var(--ink-2);
+  white-space: nowrap; cursor: pointer; transition: opacity var(--t-fast), color var(--t-fast); }
+.wp-xr-l:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.wp-xr-l[data-tp="1"] .wp-xr-t { text-decoration: underline dotted; text-underline-offset: 3px; }
+.wp-xr-m14 .wp-xr-l { justify-content: flex-end; padding-right: 2px; }
+.wp-xr-m17 .wp-xr-l { flex-direction: row-reverse; justify-content: flex-end; padding-left: 2px; }
+.wp-xr-t { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.wp-xr-l.two { align-items: flex-start; padding-top: 1px; }
+.wp-xr-l.two .wp-xr-t { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; line-height: var(--xr-pitch); }
+.wp-xr-m14 .wp-xr-l.two .wp-xr-t { text-align: right; }
+.wp-xr-m14 .wp-xr-l.two.cut .wp-xr-t { text-align: left; }
+.wp-xr-l.two .wp-xr-ds { margin-top: 3px; }
+.wp-xr-ds { flex: none; display: inline-flex; gap: 4px; }
+.wp-xr-m17 .wp-xr-ds { flex-direction: row-reverse; }
+.wp-xr-d { flex: none; width: 7px; height: 7px; border-radius: 50%; box-sizing: border-box; background: var(--ink); border: 1.25px solid var(--ink); }
+.wp-xr-d[data-cls="n"] { background: var(--ground); border-color: var(--ink-3); }
+.wp-xr-d[data-cls="a"] { width: 9px; height: 9px; background: var(--ground); border: 1.5px dashed var(--ink-2); }
+.wp-xr-d[data-cls="d"] { background: linear-gradient(90deg, var(--ground) 50%, var(--ink) 50%); }
+.wp-xr-d[data-cls="c"] { background: var(--ground); border: 2px solid var(--ink); }
+.wp-xr-l[data-lost="1"], .wp-xr.on .wp-xr-l[data-lost="1"] { color: var(--ink); font-weight: 700; }
+.wp-xr-key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; line-height: 18px; color: var(--ink-2); max-width: none; }
+.wp-xr-key span { display: inline-flex; align-items: center; gap: 8px; }
+.wp-xr-key span[hidden] { display: none; }
+.wp-xr-key i { width: 22px; height: 11px; border-radius: 4px; display: inline-block; box-sizing: border-box; }
+.wp-xr-key .xk-fell { background: var(--ink); }
+.wp-xr-key .xk-used { background: var(--panel); border: 1px solid var(--ink-2); }
+.wp-xr-key .xk-ko { background: var(--panel); border: 2px solid var(--wp-b); }
+.wp-xr-key .xk-lane { width: 3px; height: 14px; background: var(--wp-lost); }
+.wp-xr-phone { display: none; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.wp-xr-l[data-route="0"] { color: var(--ink-3); }
+.wp-xr.on .wp-xr-l { opacity: var(--dim); }
+.wp-xr.on .wp-xr-l[data-lit="1"], .wp-xr-l[data-hot="1"] { opacity: 1; color: var(--ink); }
+.wp-xr-l[data-hot="1"] .wp-xr-t { text-decoration: underline; text-underline-offset: 2px; }
+.wp-xr.hov .wp-xr-l:not([data-hot="1"]) { opacity: var(--dim); }
+.wp-xr.phone .wp-xr-t { display: none; }
+.wp-xr.phone .wp-xr-l { justify-content: flex-end; padding-right: 3px; }
+.wp-xr.phone .wp-xr-d { width: 6px; height: 6px; }
+.wp-xr.phone .wp-xr-d[data-cls="a"] { width: 7px; height: 7px; }
+
+.wp-xr.on .wp-xr-m .wp-xr-l[data-lost="1"], .wp-xr .wp-xr-m .wp-xr-l[data-lost="1"] { color: var(--ink); opacity: 1; font-weight: 700; }
+
+/* projection */
+.wp-pj { position: relative; }
+.wp-pj-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wp-pj-svg text { font-family: var(--sans); }
+.pj-dens path { fill: var(--ink); stroke: none; }
+.pj-c { cursor: pointer; }
+.pj-c .disc { stroke-width: 1.3; }
+.pj-c[data-cls="u"] .disc, .pj-c[data-cls="c"] .disc { fill: var(--ink); stroke: var(--ink); }
+.pj-c[data-cls="d"] .disc { fill: var(--ground); stroke: var(--ink); }
+.pj-c[data-cls="d"] .half { fill: var(--ink); }
+.pj-c .half { fill: none; }
+.pj-c[data-cls="a"] .disc { fill: var(--ground); stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 2 1.6; r: 6px; }
+.pj-c.kb .disc, .en-hub.kb circle, .en-g.kb circle { stroke: var(--ink); stroke-width: 2.5; }
+.pj-u circle { fill: var(--ground); stroke: var(--ink-3); stroke-width: 1; }
+.pj-rule { stroke: var(--rule); stroke-width: 1; }
+.pj-lab { font-size: 12px; fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
+.pj-lab .n { fill: var(--ink-3); font-size: 12px; }
+.pj-strip { font-size: 12px; fill: var(--ink-3); }
+.pj-lead { stroke: var(--ink-3); stroke-width: 0.75; fill: none; }
+.pj-c.hot .disc { stroke-width: 2.2; }
+.wp-pj.hov .pj-c:not(.hot) { opacity: var(--dim); }
+
+/* radial entities */
+.wp-en { position: relative; width: 100%; }
+.wp-en-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wp-en-svg text { font-family: var(--sans); }
+.en-sp { fill: none; stroke-width: 0.9; stroke: var(--ink-2); stroke-opacity: 0.2; transition: stroke-opacity var(--t-fast); }
+.en-sp[data-cls="n"] { stroke: var(--ink-3); stroke-opacity: 0.12; }
+.en-sp[data-cls="d"] { stroke: var(--ink); stroke-opacity: 0.35; }
+.en-sp[data-cls="a"] { stroke: var(--ink-3); stroke-opacity: 0.85; stroke-width: 1.2; stroke-dasharray: 3 2.5; }
+.wp-en.on .en-sp:not([data-cls="a"]):not([data-cls="d"]) { stroke-opacity: 0.08; }
+.en-fam { fill: none; stroke: var(--ink-3); stroke-width: 1.5; }
+.en-flab { font-size: 12px; fill: var(--ink-2); font-weight: 700; paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; }
+.en-hub circle { stroke-width: 1.1; }
+.en-hub[data-cls="u"] circle, .en-hub[data-cls="c"] circle { fill: var(--ink); stroke: var(--ink); }
+.en-hub[data-cls="d"] circle { fill: var(--ground); stroke: var(--ink); }
+.en-hub[data-cls="d"] path { fill: var(--ink); }
+.en-hub path { fill: none; }
+.en-hub[data-cls="a"] circle { fill: var(--ground); stroke: var(--ink-2); stroke-width: 1.4; stroke-dasharray: 2 1.5; r: 4.2px; }
+.en-hub[data-cls="n"] circle { fill: var(--ground); stroke: var(--ink-3); }
+.en-g circle { stroke: var(--ground); stroke-width: 0.8; }
+.en-g.pa circle { fill: var(--wp-a); }
+.en-g.pb circle { fill: var(--wp-b); }
+.en-g.sh circle { fill: var(--ground); stroke: var(--ink); stroke-width: 1.8; }
+.en-glab { font-size: 12px; fill: var(--ink-2); }
+.en-glab.sh { fill: var(--ink); font-weight: 700; paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
+.en-blk { stroke: var(--ink-3); stroke-width: 1; fill: none; }
+.en-lead { stroke: var(--ink-3); stroke-width: 0.8; }
+.en-blab { font-size: 12px; fill: var(--ink-3); paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
+.en-side { font-size: 12px; font-weight: 700; paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; }
+.en-side.pa { fill: var(--wp-a); } .en-side.pb { fill: var(--wp-b); } .en-side.sh { fill: var(--ink); }
+.wp-en.hov .en-sp:not(.hot) { stroke-opacity: 0.05; }
+.wp-en.hov .en-sp.hot { stroke-opacity: 0.9; stroke-width: 1.4; }
+.wp-en.hov .en-hub:not(.hot) { opacity: 0.2; }
+.wp-en.hov .en-g:not(.hot) { opacity: 0.35; }
+.en-hub, .en-g { cursor: pointer; }
+
+/* reach rows */
+.wp-rc-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.wp-rc-sl { font-size: 14px; color: var(--ink-2); margin-right: 4px; }
+.wp-rc-sort button { font-size: 14px; line-height: 20px; padding: 3px 10px; }
+.wp-rc-sort button[aria-checked="true"] { background: var(--highlight); border: 2px solid var(--ink); padding: 2px 9px; }
+.wp-rc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; align-items: start; }
+.rc-col { display: flex; flex-direction: column; min-width: 0; }
+.rc-head, .rc-row { display: grid; grid-template-columns: minmax(0, 1fr) 7rem 3.6rem 4.6rem; align-items: center; gap: 8px; }
+.rc-head { font-size: 12px; line-height: 18px; color: var(--ink-3); padding: 0 4px 6px; border-bottom: 1px solid var(--ink-3); }
+.rc-hn { text-align: right; }
+.rc-row { all: unset; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 7rem 3.6rem 4.6rem; align-items: center; gap: 8px;
+  min-height: 40px; padding: 5px 4px; border-bottom: 1px solid var(--rule); cursor: pointer; min-width: 0; }
+.rc-txt { min-width: 0; }
+.rc-row:hover .rc-n { text-decoration: underline; text-underline-offset: 3px; }
+.rc-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.rc-row[aria-pressed="true"] { background: color-mix(in srgb, var(--wp-lost) 10%, var(--ground)); color: var(--ink); border: 0; border-bottom: 1px solid var(--rule); padding: 5px 4px; }
+.rc-row[aria-pressed="true"] .rc-n { font-weight: 700; }
+.rc-n { display: block; font-size: 14px; line-height: 20px; color: var(--ink); overflow-wrap: anywhere; }
+.rc-k { display: block; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.rc-bar { display: flex; height: 10px; }
+.rc-a { background: var(--ground); height: 10px; box-sizing: border-box; border: 1.5px dashed var(--ink-2); }
+.rc-d { background: var(--withheld); height: 10px; }
+.rc-va, .rc-vd { text-align: right; font-size: 14px; line-height: 20px; font-variant-numeric: tabular-nums; }
+.rc-va { color: var(--ink); font-weight: 700; }
+.rc-va.zero { color: var(--ink-3); font-weight: 400; }
+.rc-vd { color: var(--ink-2); }
+
+/* records */
+.wp-files code { font-size: 12px; }
+.wp-page code, .wp-tip code { font-variant-ligatures: none; }
+.wp-table summary { cursor: pointer; font-size: 14px; display: flex; align-items: center; min-height: 44px; }
+.wp-ctable td, .wp-ctable th { font-size: 14px; line-height: 20px; }
+.wp-ctable code { font-size: 12px; overflow-wrap: anywhere; }
+
+/* ------------------------------------------------------------------ narrow screens */
+@media (max-width: 1099px) {
+  .wp-rc { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 899px) {
+  .wp-top { grid-template-columns: minmax(0, 1fr); grid-template-areas: "h1" "sf" "lim" "cta" "def"; gap: 8px; }
+  .wp-bar { max-width: calc(100% - 2 * var(--edge)); bottom: 84px; }
+  .wp-result-box { width: calc(100% - 2 * var(--edge)); }
+  .wp-menu-head { display: flex; position: sticky; top: -12px; background: var(--ground); padding-top: 4px; z-index: 1; }
+}
+@media (max-width: 719px) {
+  .sf-wide { display: none; }
+  .sf-narrow { display: inline; }
+  .wp-top { padding-block: 4px 8px; gap: 8px; grid-template-areas: "h1" "sf" "cta"; }
+  .wp-top h1 { font-size: 24px; line-height: 28px; }
+  .wp-top .wp-limit { display: none; }
+  .wp-limit-ph { display: block; padding-top: 8px; }
+  .wp-sf { font-size: 14px; line-height: 20px; }
+  .wp-def { display: none; }
+  .wp-desig-stage { margin-top: 0; }
+  .wp-cta { gap: 8px; }
+  .wp-cta { flex-wrap: nowrap; }
+  .wp-cta button { font-size: 14px; line-height: 18px; padding: 7px 10px; white-space: nowrap; min-height: 44px; }
+  .wp-cta .wp-go, .wp-cta button[aria-pressed="true"] { padding: 6px 9px; }
+  /* the stage clips rather than scrolls, so the toolbar can stick to the foot of the window while the stage is on
+     screen; the result box keeps one height, so a press never resizes the canvas */
+  .wp-stage { display: flex; flex-direction: column; min-height: 400px; overflow: clip; }
+  .wp-result-box { position: relative; left: auto; top: auto; width: auto; height: 104px; min-height: 0; padding: 6px var(--edge) 6px;
+    border-bottom: 1px solid var(--rule); background: var(--ground); flex: none; box-sizing: border-box; overflow: hidden; }
+  /* four lines are reserved for the sentence, so the label under it never moves */
+  .wp-result { font-size: 12px; line-height: 18px; min-height: 72px; }
+  .wp-canvas-host { position: relative; inset: auto; flex: 1 1 auto; min-height: 0; }
+  .wp-bar { position: sticky; left: auto; right: auto; bottom: 0; max-width: none; padding: 0 var(--edge); gap: 8px; background: var(--ground);
+    border-top: 1px solid var(--rule); display: flex; flex-wrap: nowrap; align-items: center; flex: none; z-index: 4; }
+  .wp-bar > button { font-size: 14px; line-height: 18px; padding: 6px 10px; min-height: 44px; }
+  .wp-corner { top: 6px; bottom: auto; right: 8px; left: 8px; align-items: stretch; }
+  .wp-zoom { display: none; }
+  .wp-key { flex-direction: row; flex-wrap: wrap; justify-content: flex-end; align-items: center; padding: 2px 4px; gap: 4px 8px; }
+  .wp-key-open { position: relative; }
+  .wp-key-open::after { content: ""; position: absolute; inset: -13px -6px; }
+  .wp-key-row { gap: 4px 8px; font-size: 12px; }
+  .wp-key-sh { display: none; }
+  .wp-key-body { top: calc(100% + 6px); bottom: auto; width: auto; left: 0; right: 0; max-height: 60svh; }
+  /* the selection is a sheet above the toolbar, which sticks to the foot of the window */
+  .wp-drawer { position: fixed; top: auto; left: 0; right: 0; bottom: 46px; width: auto; max-height: 60svh; border-left: 0; border-top: 1px solid var(--ink-3); z-index: 6; }
+  .wp-menu { left: var(--edge); right: var(--edge); width: auto; position: fixed; bottom: 56px; max-height: 60svh; z-index: 30; }
+  .wf .wf-st > .wf-name, .wp-rc-sort button, #wp-menu button, .wp-drawer-head button, .wp-list button { min-height: 44px; }
+  .wp-state-on, .wp-state-up { display: none; }
+  .wf { grid-template-columns: minmax(0, 1fr) 4.4rem 6.6rem 4rem; grid-template-rows: none; grid-auto-rows: auto; row-gap: 0; }
+  .wf::before { content: ""; grid-row: 1; grid-column: 1; }
+  .wf-st { display: contents; }
+  .wf-lab { grid-row: 1 !important; font-size: 12px; align-self: end; padding-bottom: 4px; }
+  .wf-lab-a { grid-column: 2 !important; } .wf-lab-s { grid-column: 3 !important; } .wf-lab-b { grid-column: 4 !important; }
+  .wf .wf-st > .wf-name { grid-row: auto; grid-column: 1 !important; justify-self: stretch; align-self: stretch; margin: 0; padding: 6px 6px 6px 0; border-top: 1px solid var(--rule); }
+  .wf-a, .wf-b, .wf-s { grid-row: auto; height: auto; padding: 6px 0; border-top: 1px solid var(--rule); font-size: 14px; }
+  .wf .wf-st > .wf-a { grid-column: 2 !important; } .wf .wf-st > .wf-s { grid-column: 3 !important; padding-left: 0; } .wf .wf-st > .wf-b { grid-column: 4 !important; }
+  .wf-a, .wf-b, .wf-s { align-self: stretch; }
+  .wf-a::before, .wf-b::before, .wf-s::before { display: none; }
+  .wf-dot { display: none; }
+  .wf-a b, .wf-b b { padding: 0; }
+  .wp-xr-head { height: 120px; }
+  .wp-xr-lane { height: 100px; }
+  .wp-sf .sf-narrow, .wp-limit .sf-narrow { display: inline; }
+  .wp-xr-phone { display: block; }
+  .rc-head, .rc-row { grid-template-columns: minmax(0, 1fr) 3.4rem 3rem 3.6rem; gap: 8px; }
+  .rc-head span:first-child { white-space: nowrap; }
+}
+/* With scripts on, wp_hero.js moves the key rows into the How to read panel on a phone; hiding them from the first
+   paint keeps How to read from moving when they go. With scripts off they stay on the canvas. */
+@media (max-width: 719px) and (scripting: enabled) {
+  .wp-key > .wp-key-row { display: none; }
+}
+@media (max-width: 359px) {
+  .wp-cta { flex-wrap: wrap; }
+  /* at 320 px a phone sentence can take a fifth line */
+  .wp-result-box { height: 122px; }
+  .wp-result { min-height: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wp-xr-l { transition: none; }
+}

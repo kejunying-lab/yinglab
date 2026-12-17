@@ -1,0 +1,575 @@
+/* The atlas and the first screen of the home page (WP2). Colours, strokes and durations are the tokens of
+   site.css; this file adds no colour. SVG marks keep their screen size at every zoom: strokes do not scale
+   (vector-effect), dots are zero-length segments with round or square caps, and node groups (.mk) scale by
+   --u, the frame units per screen pixel that net.js writes on the drawing groups at camera steps. The fallbacks of
+   --u below are the values at the reference sizes, so the inline atlas paints right before any script runs. */
+
+body { overflow-x: clip; }
+
+/* The network */
+
+.net { display: block; width: 100%; height: 100%; overflow: hidden; --u: 18.35; touch-action: pan-y;
+  -webkit-user-select: none; user-select: none; font-family: var(--sans); }
+.net:focus { outline: none; }
+.net .focus-o { outline: none; }
+.net .focus-o:focus-visible circle { stroke: var(--ink); stroke-width: 2; fill: none; }
+.net path, .net circle, .net rect { vector-effect: non-scaling-stroke; }
+.net .mk { transform: scale(var(--u)); transform-box: view-box; transform-origin: 0 0; }
+.net .mk, .net .mk * { vector-effect: none; }
+.net rect.term { transform-box: fill-box; transform-origin: center; }
+
+/* Rim: sector rules, rank ticks, licences, relations, contracts, family names. */
+.net .sector { fill: none; stroke: var(--rule); stroke-width: 1; }
+.net .ticks { fill: none; stroke: var(--rule); stroke-width: 1; }
+.net .le { fill: none; stroke: var(--edge-idle); stroke-width: 0.5; }
+.net .rel { fill: none; stroke: var(--ink-2); stroke-width: 5; stroke-linecap: round; }
+.net .rel.unl { stroke: var(--ink-3); }
+.net .rel-hole { fill: none; stroke: var(--ground); stroke-width: 3; stroke-linecap: round; pointer-events: none; }
+.net .cited-o { fill: none; stroke: var(--ink); stroke-width: 8; stroke-linecap: square; }
+.net .con { fill: none; stroke: var(--ink-2); stroke-width: 4; stroke-linecap: square; }
+.net .con.cited { stroke-width: 6; }
+.net .con.is-failed { stroke: var(--withheld); }
+.net.merged-rim .nd.rel:not(.rim-individual), .net.merged-rim .nd.con:not(.rim-individual) { display: none; }
+.net.has-lit .rim-merged { fill-opacity: var(--dim); stroke-opacity: var(--dim); }
+.net .fam { font-size: calc(12px * var(--u)); fill: var(--ink-2); paint-order: stroke; stroke: var(--ground);
+  stroke-width: calc(3px * var(--u)); stroke-linejoin: round; }
+.net .rl, .net .cl { font-family: var(--mono); font-size: calc(12px * var(--u)); fill: var(--ink-2);
+  font-variant-ligatures: none; display: none; }
+.net.z15 .rl { display: inline; }
+.net.z25 .cl { display: inline; }
+.net .cl { fill: var(--ink-3); }
+.net .il, .net .pl, .net .rl, .net .cl { paint-order: stroke; stroke: var(--ground);
+  stroke-width: calc(3px * var(--u)); stroke-linejoin: round; }
+.net .fam-leader { fill: none; stroke: var(--ink-3); stroke-width: 1; pointer-events: none; }
+.net text.is-edge, .net text.is-collision { visibility: hidden; pointer-events: none; }
+.net[data-net="atlas"].is-job .rl:not(.lit) { display: none; }
+.net.is-job .pl:not(.show), .net.is-job .tok:not(.show) .tl { display: none; }
+/* While a neighbourhood is lit, paper and cell-line names outside it are hidden rather than dimmed: islands sit
+   close, and a neighbour's names would otherwise lie over the marks of the island in view. */
+.net.has-lit .pl:not(.lit):not(.show), .net.has-lit .tok:not(.lit):not(.show) .tl { display: none; }
+
+/* Core: citations, wires, reagents, experiments, terms, conclusions, propositions, labels. */
+.net .ce { fill: none; stroke: var(--edge-idle); stroke-width: 0.5; }
+.net .ce.is-cut { stroke-dasharray: 3 3; }
+.net .w { fill: none; stroke: var(--ink-2); stroke-width: 1; transition: stroke var(--t-state) ease-out; }
+.net .w.is-cut { stroke: var(--ink-3); stroke-dasharray: 3 3; }
+.net .w.is-absent, .net .nd.is-absent { display: none; }
+.net .w.qn { stroke-width: 1.5; }
+.net .exp { fill: none; stroke: var(--ink-2); stroke-width: 5; stroke-linecap: square; }
+.net .term { display: none; }
+.net.z16 .term:not(.is-absent) { display: inline; }
+.net rect.term { fill: var(--ink-2); stroke: var(--ink-2); stroke-width: 1.5;
+  transition: fill var(--t-state) ease-out, stroke var(--t-state) ease-out; }
+.net rect.term.is-cut { fill: var(--ground); stroke: var(--ink-3); stroke-dasharray: 2 2; }
+.net .hex { fill: var(--ground); stroke: var(--ink); stroke-width: 1.5; transition: fill var(--t-state) ease-out; }
+.net .notch { fill: var(--ink); }
+.net .tok.is-failed .hex { fill: var(--withheld); }
+.net .tl { font-size: 12px; fill: var(--ink); display: none; paint-order: stroke; stroke: var(--ground);
+  stroke-width: 3px; stroke-linejoin: round; }
+.net.z16 .tl { display: inline; }
+.net .tok.is-failed .tl { text-decoration: line-through; }
+.net .il { font-size: calc(12px * var(--u)); font-weight: 700; fill: var(--ink-2); }
+.net .pl { font-size: calc(12px * var(--u)); fill: var(--ink-2); display: none; }
+.net.z16 .pl { display: inline; }
+.net.z16 .il, .net .il.lift { fill: var(--ink-3); transform: translateY(calc(var(--u) * -18px)); }
+.net.z16 .il.il-stay, .net .il.il-stay.lift { transform: none; }
+
+/* A conclusion carries two channels: the disc's fill is support, the ring is the judged status. Green never
+   fills a disc. */
+.net .con-n .ring { fill: none; stroke: none; transition: stroke var(--t-state) ease-out, stroke-width var(--t-state) ease-out; }
+.net .con-n .disc { fill: var(--ink-2); stroke: var(--ink-2); stroke-width: 1;
+  transition: fill var(--t-state) ease-out, stroke var(--t-state) ease-out; }
+.net .con-n .half { fill: var(--ink-2); display: none; }
+.net .con-n.sup-half .disc { fill: var(--ground); }
+.net .con-n.sup-half .half { display: inline; }
+.net .con-n.sup-lost .disc { fill: var(--ground); stroke: var(--withheld); stroke-width: 1.5; stroke-dasharray: 2 1.6; }
+.net .con-n.sup-none .disc { fill: var(--ground); stroke: none; }
+.net .con-n.st-licensed .ring { stroke: var(--licensed); stroke-width: 3; }
+.net .con-n.st-conditional .ring { stroke: var(--licensed); stroke-width: 1.5; }
+.net .con-n.st-blocked .ring { stroke: var(--withheld); stroke-width: 3; }
+.net .con-n.st-unlicensed .ring { stroke: var(--withheld); stroke-width: 1.5; }
+.net.z16 .con-n .mk { transform: scale(calc(var(--u) * 1.5)); }
+.net .prop circle { fill: none; stroke: var(--ink-2); stroke-width: 1.5; }
+.net .prop.is-lost circle { stroke: var(--ink-3); stroke-dasharray: 2 2; }
+
+/* Light and dim: hover or a job lights a neighbourhood; the rest drops to --dim. */
+.net.has-lit .nd:not(.lit), .net.has-lit .w:not(.lit), .net.has-lit .ce:not(.lit), .net.has-lit .le,
+.net.has-lit .pl:not(.lit), .net.has-lit .cited-o, .net.has-lit .rel-hole { fill-opacity: var(--dim); stroke-opacity: var(--dim); }
+.net.has-lit .ce.lit { stroke: var(--ink-2); stroke-width: 1; }
+.net .le-lit { fill: none; stroke: var(--edge-lit); stroke-width: 1; }
+.net.has-lit .rl:not(.lit), .net.has-lit .cl:not(.lit) { fill-opacity: var(--dim); stroke-opacity: var(--dim); }
+
+/* Overlays: stated edge, ceiling arcs, halo, selection and focus marks, the pulse. */
+.net .stated { fill: none; stroke: var(--licensed); stroke-width: 1; }
+.net .stated.none { stroke: var(--ink-3); stroke-dasharray: 4 3; }
+.net .ceil { fill: none; stroke: var(--licensed); stroke-width: var(--ceiling-w); }
+.net .halo { fill: none; stroke: var(--ink-3); stroke-width: var(--halo-w); stroke-linecap: round; }
+.net .selmark circle { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.net .focus-o circle { fill: none; stroke: none; }
+.net .pulse { fill: none; stroke: var(--ink); stroke-width: var(--pulse-w); stroke-linecap: round; pointer-events: none; }
+.net.is-instant *, .net.is-instant { transition: none !important; }
+@media (prefers-reduced-motion: reduce) { .net *, .job, .st-dot { transition: none !important; } }
+.first.no-anim *, .first.no-anim *::before { transition: none !important; }
+
+/* Layouts. */
+.net.layout-library .net-core { display: none; }
+.net.layout-map .w, .net.layout-map .ce, .net.layout-map .term, .net.layout-map .exp, .net.layout-map .tok,
+.net.layout-map .pl { opacity: 0.12; }
+
+/* Labels a job or a walkthrough step shows whatever the zoom. */
+.net .pl.show, .net .tok.show .tl { display: inline; }
+.net .pl.show { fill: var(--ink); font-weight: 700; }
+/* A narrow canvas at the whole view draws the core's marks at two thirds of their size. */
+.net[data-net="atlas"]:not(.z16) :is(.tok, .con-n, .prop) .mk { transform: scale(calc(var(--u) * 0.65)); }
+.net[data-net="atlas"].small :is(.tok, .con-n, .prop) .mk { transform: scale(calc(var(--u) * 0.44)); }
+.net.small .exp { stroke-width: 4; }
+.net.small .il { font-size: calc(11px * var(--u)); }
+/* On a phone the 190 contract squares sit about 4.5 px apart on the rim; thinner squares keep them separate marks. */
+.net.small .con { stroke-width: 2.5; }
+.net.small .con.cited { stroke-width: 4; }
+
+/* The phone's first screen at its whole view: the case core inside the ring of family arcs, each family named; the
+   relations, contracts, licences and citation lines return when a job or a question moves the camera. */
+.net.core-only .ticks, .net.core-only .lic, .net.core-only .rels, .net.core-only .rel-hole, .net.core-only .cited-o,
+.net.core-only .cons, .net.core-only .merged-marks, .net.core-only .cit { display: none; }
+.net.core-only .sector { stroke: var(--ink-3); stroke-width: 1.5; }
+
+/* The marks of a beat or a step: stated edges, ceilings, halos and rings, drawn over the network. */
+.net .job-o .stated { stroke-width: 1.5; }
+.net .job-o .selmark circle { stroke: var(--ink); stroke-width: 2; }
+.net.has-lit .job-o * { opacity: 1; }
+/* The arrival sweep: one ink stroke over the supports, lifted at the end. */
+.net .sweep-line { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; pointer-events: none; }
+/* The two-channel mark outside the network (ledger, timeline, panel). */
+.net.mark { display: inline-block; width: 16px; height: 16px; overflow: visible; vertical-align: middle; --u: 1; }
+
+/* The first screen */
+
+.home-wrap { gap: 0; }
+.home-wrap > .site-head { min-height: var(--head-h); }
+.first { display: grid; grid-template-columns: 26rem minmax(0, 1fr); column-gap: 24px;
+  grid-template-rows: clamp(640px, calc(100svh - var(--head-h)), 1000px) auto; margin-right: calc(50% - 50vw); }
+.first > noscript { grid-column: 1 / -1; }
+.net-table-static { grid-column: 1 / -1; padding: 24px 16px 0 0; overflow-x: auto; min-width: 0; }
+.first-text { display: flex; flex-direction: column; gap: 12px; padding: 24px 0 8px; min-width: 0; }
+.first-text h1 { max-width: none; }
+.first-stand { margin: 0; max-width: 26rem; }
+.first-stand .sf-narrow { display: none; }
+
+/* The three jobs: a radio group in a column, each a link to its job page without scripts. */
+.jobs { display: flex; flex-direction: column; gap: 8px; }
+.jobs-legend { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.job-list { display: flex; flex-direction: column; gap: 8px; }
+.job { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 16px 8px 12px;
+  border: 1px solid var(--ink-3); border-radius: 4px; color: var(--ink); text-decoration: none;
+  font-size: 16px; line-height: 24px; background: var(--ground); cursor: pointer;
+  transition: border-color var(--t-state) ease-out, background-color var(--t-state) ease-out; }
+.job:hover { border-color: var(--ink); text-decoration: none; }
+.job::before { content: ""; flex: none; width: 12px; height: 12px; box-sizing: border-box; border: 1.5px solid var(--ink-2);
+  border-radius: 4px; transform: rotate(45deg); transition: background-color var(--t-state) ease-out; }
+.job[aria-checked="true"] { border-color: var(--ink); background: var(--highlight); font-weight: 700; }
+.first.is-arriving .job, .first.is-arriving .job::before { transition: none; }   /* the first state paints at once (jobs.js) */
+.job[aria-checked="true"]::before { background: var(--ink); border-color: var(--ink); }
+.job:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.job-short { display: none; }
+.job-qs { min-height: 78px; }
+.job-q { margin: 0; font-size: 16px; line-height: 26px; color: var(--ink); }
+.job-q .q-label { color: var(--ink-3); font-size: 12px; line-height: 18px; white-space: nowrap; }
+.first-more { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.first-prov { margin: 0; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+
+.first-canvas { position: relative; display: grid; grid-template-rows: 104px minmax(0, 1fr) 40px 44px; min-width: 0; min-height: 0; }
+.result-band { padding: 12px 16px 0 0; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.result-line { margin: 0; font-size: 16px; line-height: 24px; min-height: 48px; max-width: none; }
+.limit-line { margin: 0; font-size: 14px; line-height: 20px; min-height: 40px; color: var(--ink-2); max-width: none; }
+.result-line code, .limit-line code { font-size: 14px; }
+.result-line .rl-narrow { display: none; }
+@media (min-width: 1024px) and (max-width: 1099px) { .result-line .rl-wide { display: none; } .result-line .rl-narrow { display: inline; } }
+.net-area { position: relative; min-height: 0; }
+/* From 720 px the key and the byline take the row below the network (DESIGN.md, Key and byline below the home map). */
+@media (min-width: 720px) {
+  .net-area { display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 24px; }
+}
+/* The self-check of net.js: shown only when the painted network differs from its stored state. */
+.net-warn { margin: 0; padding: 8px 12px; border: 1px solid var(--ink); border-radius: 4px; background: var(--ground);
+  color: var(--ink); font-size: 14px; line-height: 20px; max-width: var(--panel-max); }
+.net-area > .net-warn { position: absolute; left: 16px; top: 16px; z-index: 3; }
+.net-warn[hidden] { display: none; }
+.net-area > .net { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 48px); }
+@media (min-width: 720px) { .net-area > .net { grid-row: 1 / 2; grid-column: 1 / -1; height: 100%; } }
+
+/* Tags anchored to nodes: the record's words, the registry's words, open conditions, ranks and the calls. */
+.net-tags { position: absolute; left: 0; top: 0; right: 0; bottom: 48px; pointer-events: none; overflow: hidden; z-index: 2; }
+@media (min-width: 720px) { .net-tags { grid-row: 1 / 2; grid-column: 1 / -1; bottom: 0; } }
+.tag { position: absolute; left: 0; top: 0; max-width: 22rem; padding: 2px 8px; font-size: 12px; line-height: 18px;
+  background: var(--ground); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; }
+.tag-quote { border-color: var(--ink-2); font-size: 14px; line-height: 20px; white-space: normal; max-width: 18rem; }
+.tag-flag { background: var(--ink); color: var(--ground); border-color: var(--ink); }
+.tag-cert { border: 1px dashed var(--ink-3); color: var(--ink-2); }
+.tag-rank, .tag-acc, .tag-call { font-family: var(--mono); }
+.tag-rank { border: 0; border-radius: 0; padding: 0; background: none;
+  -webkit-text-stroke: 3px var(--ground); paint-order: stroke fill; overflow: visible; }
+.tag-rank::before { content: ""; position: absolute; width: 8px; height: 1px; background: var(--ink-3); left: -12px; top: 9px; }
+.tag-rank.has-leader::before { display: none; }
+.job-ranks, .tag-leaders { position: absolute; inset: 0; overflow: hidden; }
+.tag-leaders line { stroke: var(--ink-3); stroke-width: 1; }
+.job-ranks line { stroke: var(--ink-3); stroke-width: 1; }
+.job-ranks text { font: 12px var(--mono); fill: var(--ink-3); stroke: var(--ground); stroke-width: 3px; paint-order: stroke; }
+.tag-acc { border-color: transparent; color: var(--ink-2); padding: 0 4px; }
+.tag-count { border-color: transparent; color: var(--ink-2); padding: 0 4px; }
+.tag-call { color: var(--ink-2); max-width: calc(100% - 16px); }
+.tag-report { font-family: var(--mono); font-size: 12px; line-height: 18px; color: var(--ink-3); white-space: pre-wrap;
+  overflow-wrap: anywhere; text-overflow: clip; width: 26rem; max-width: calc(100% - 16px); max-height: 70%; overflow: auto;
+  padding: 8px 12px; margin: 0; pointer-events: auto; }
+
+/* On a phone the report of the last call is a sheet along the foot of the canvas; names it would cut are hidden. */
+.tag-report.is-sheet { width: 100%; max-width: none; border-radius: 0; border-width: 1px 0 0; padding: 8px 16px 0; }
+.net text.is-tag-covered { visibility: hidden; }
+.tag-report.is-sheet { overflow-wrap: normal; }
+/* Fade while text runs on below (a mask). */
+.tag-report.is-more-below { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent); }
+.tag-flag.is-two { padding: 0 6px; }
+/* Phone: rim tags keyed by number. */
+.tag-marks { position: absolute; inset: 0; overflow: hidden; }
+.tag-marks line { stroke: var(--ink-3); stroke-width: 1; }
+.tag-marks circle { fill: var(--ground); stroke: var(--ink); stroke-width: 1; }
+.tag-marks text { font: 12px var(--mono); fill: var(--ink); }
+.tag-keys { position: absolute; left: 0; top: 0; width: 100%; margin: 0; padding: 8px 16px; list-style: none;
+  background: var(--ground); border-top: 1px solid var(--rule); font: 12px/18px var(--mono); color: var(--ink); }
+.tag-keys li { display: flex; gap: 8px; align-items: baseline; }
+.tag-keys .tk-n { flex: none; width: 20px; height: 20px; border: 1px solid var(--ink); border-radius: 50%; text-align: center;
+  line-height: 18px; }
+
+.net-key { position: relative; grid-row: 2; grid-column: 1; align-self: end; padding-top: 8px; font-size: 12px;
+  line-height: 18px; color: var(--ink-2); z-index: 3; }
+.net-key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 16px; max-width: 320px; }
+.net-key li { display: flex; align-items: center; gap: 8px; }
+.net-key svg { width: 14px; height: 14px; flex: none; overflow: visible; }
+.net-key .k-ink { fill: var(--ink-2); stroke: none; }
+.net-key .k-hex { fill: var(--ground); stroke: var(--ink); stroke-width: 1.5; }
+.net-key .k-ring { fill: none; stroke: var(--licensed); stroke-width: 1.5; }
+.net-key .k-more { position: relative; }
+.net-key summary { cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 3px;
+  list-style: none; }
+.net-key summary::-webkit-details-marker { display: none; }
+.net-key details p { position: absolute; left: 0; bottom: calc(100% + 8px); width: 22rem; margin: 0; z-index: 5;
+  max-height: min(480px, 70svh); overflow: auto;
+  padding: 12px 16px; background: var(--ground); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink-2); }
+.net-byline { grid-row: 2; grid-column: 2; align-self: end; justify-self: end; max-width: 30rem; margin: 0 16px 0 0;
+  padding-top: 8px; font-size: 12px; line-height: 18px; color: var(--ink-3); text-align: right; z-index: 3; }
+/* When a job's camera brings the rim under them, the key and the byline keep their text on the ground. */
+.net-area:has(> svg.net.is-job) > .net-key, .net-area:has(> svg.net.is-job) > .net-byline { background: var(--ground); }
+.net-row-sel { font: inherit; color: var(--ink); background: none; border: 0; padding: 8px 0; min-height: 44px; text-align: left; cursor: pointer; }
+.net-pick { display: block; width: 100%; min-height: 44px; font: inherit; color: var(--ink); background: var(--ground);
+  border: 1px solid var(--rule); border-radius: 4px; padding: 8px 12px; text-align: left; cursor: pointer; }
+.net-picks { overflow-y: auto; }
+.net-zoom { position: absolute; right: 16px; top: 0; display: flex; gap: 4px; z-index: 3; }
+.net-zoom button, .net-controls button, .net-controls summary { font: inherit; font-size: 14px; line-height: 20px;
+  min-height: 32px; padding: 5px 12px; border: 1px solid var(--ink-3); border-radius: 4px; background: var(--ground);
+  color: var(--ink); cursor: pointer; }
+.net-zoom button { min-width: 32px; padding: 5px 8px; }
+/* The selection button keeps its place while hidden, so the zoom buttons never move when a node is selected. */
+@media (min-width: 720px) { .net-zoom [data-zoom="sel"][hidden] { display: inline-block !important; visibility: hidden; } }
+.net-zoom button:focus-visible, .net-controls button:focus-visible, .net-controls summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.net-search { position: absolute; left: 0; top: 0; z-index: 4; width: 14rem; }
+.net-search input { width: 100%; font: inherit; font-size: 14px; line-height: 20px; min-height: 32px; padding: 5px 8px;
+  border: 1px solid var(--ink-3); border-radius: 4px; background: var(--ground); color: var(--ink); }
+.net-search input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.net-search ul { list-style: none; margin: 4px 0 0; padding: 4px 0; background: var(--ground); border: 1px solid var(--rule);
+  border-radius: 4px; width: 22rem; max-width: calc(100vw - 32px); font-size: 14px; line-height: 20px; }
+.net-search li { padding: 6px 12px; cursor: pointer; display: flex; gap: 8px; align-items: baseline; }
+.net-search li[aria-selected="true"], .net-search li:hover { background: var(--highlight); }
+.net-search .h-t { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+.net-search .h-k { color: var(--ink-3); font-size: 12px; line-height: 18px; }
+
+/* The rail of stations under the network: current filled ink, passed ink-2, to come hollow. */
+.rail { list-style: none; margin: 0; padding: 0 16px 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+  align-items: start; min-width: 0; }
+.rail li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 6px;
+  font-size: 12px; line-height: 18px; color: var(--ink-3); max-width: none; min-width: 0; }
+.rail li::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; height: 2px; background: var(--rule); }
+.rail li:first-child::before { left: 50%; }
+.rail li:last-child::before { right: 50%; }
+.rail li.is-passed::before, .rail li.is-current::before { background: var(--ink-2); }
+.rail li.is-current + li::before { background: var(--rule); }
+.st-dot { position: relative; width: 8px; height: 8px; box-sizing: border-box; border: 1.5px solid var(--ink-3);
+  border-radius: 4px; background: var(--ground); transition: background-color var(--t-state) ease-out, border-color var(--t-state) ease-out; }
+.rail li.is-passed .st-dot { background: var(--ink-2); border-color: var(--ink-2); }
+.rail li.is-passed { color: var(--ink-2); }
+.rail li.is-current .st-dot { background: var(--ink); border-color: var(--ink); transform: scale(1.5); }
+.rail li.is-current { color: var(--ink); font-weight: 700; }
+.rail a, .rail button { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  color: inherit; font: inherit; text-decoration: none; border: 0; padding: 0; background: none; cursor: pointer; max-width: 100%; }
+.rail .st-dwell { position: absolute; left: 0; top: 9px; width: 100%; height: 1.5px; background: var(--ink-2);
+  transform: scaleX(0); transform-origin: left; pointer-events: none; }
+.st-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.rail.is-tools .st-name { font-family: var(--mono); font-size: 12px; }
+.st-calls { display: flex; gap: 4px; }
+.st-calls i { width: 4px; height: 4px; background: var(--rule); }
+.st-calls i.on { background: var(--ink); }
+
+.net-controls { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; padding-right: 16px; min-width: 0; }
+.net-controls .play-ctl, .net-controls .step-ctl, .net-controls .more-ctl { display: inline-flex; gap: 8px; align-items: center; flex-wrap: nowrap; flex: none; }
+.net-controls > * { flex-shrink: 0; }
+.net-controls [data-act="play"] { min-width: 64px; text-align: center; }
+.net-controls .step-ctl[hidden], .net-controls [data-act="step"][hidden] { display: inline-flex !important; visibility: hidden; }
+.net-controls button[aria-pressed="true"] { background: var(--highlight); border-color: var(--ink); font-weight: 700; }
+.net-controls button:disabled { color: var(--ink-3); border-color: var(--rule); cursor: default; }
+.net-controls .follow { position: absolute; right: 16px; bottom: 48px; border-color: var(--ink); }
+/* While the follow press shows at the right end of the rail row, the rail's stations keep clear of it. */
+@media (min-width: 720px) { .has-follow .rail { padding-right: 216px; } }
+.net-controls details { position: relative; }
+.net-controls summary { list-style: none; display: inline-flex; align-items: center; }
+.net-controls summary::-webkit-details-marker { display: none; }
+.net-controls details[open] > summary { background: var(--highlight); border-color: var(--ink); }
+.net-controls .more-menu { display: none; }
+.net-controls.has-more .more-menu { display: block; }
+.net-menu { position: absolute; bottom: calc(100% + 8px); left: 0; z-index: 5; width: 22rem; max-width: calc(100vw - 32px);
+  background: var(--ground); border: 1px solid var(--rule); border-radius: 4px; padding: 12px 16px;
+  display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 20px; }
+.net-menu .menu-head { margin: 0 0 4px; font-weight: 700; }
+.net-menu > .menu-close { display: none; }
+/* Menus open leftward, inside the window. */
+.net-controls details > .net-menu { left: auto; right: 0; }
+.net-controls details:not([open]) > .net-menu { display: none; }
+.net-menu button { text-align: left; border: 0; padding: 6px 0; min-height: 32px; width: 100%; display: flex; gap: 8px;
+  align-items: baseline; background: none; }
+.net-menu button[aria-pressed="true"] { background: none; font-weight: 700; }
+.net-menu button[aria-pressed="true"]::before { content: ""; width: 10px; height: 10px; flex: none; background: var(--withheld);
+  border: 1.5px solid var(--ink); }
+.net-menu button[aria-pressed="false"]::before { content: ""; width: 10px; height: 10px; flex: none; border: 1.5px solid var(--ink-3); }
+.net-menu .menu-note { margin: 4px 0 0; color: var(--ink-3); font-size: 12px; line-height: 18px; }
+.net-table { position: absolute; inset: 104px 0 84px 0; overflow: auto; background: var(--ground); padding-right: 16px; z-index: 4; }
+.atlas-table { width: 100%; font-size: 14px; line-height: 20px; }
+.atlas-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.atlas-table tr { cursor: pointer; }
+.atlas-table tr.is-sel td { background: var(--highlight); }
+
+/* The panel of a selected node: a right drawer over the network on wide screens, a sheet on a phone. */
+.net-panel { position: absolute; right: 16px; top: 40px; width: var(--panel-max); max-width: calc(100% - 32px);
+  max-height: calc(100% - 96px); overflow: auto; background: var(--ground); border: 1px solid var(--rule);
+  border-radius: 4px; padding: 16px; font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 8px; z-index: 5; }
+.net-panel h3 { font-size: 16px; line-height: 24px; padding-right: 48px; }
+.net-panel p { margin: 0; }
+.net-panel code { font-size: 12px; overflow-wrap: anywhere; }
+.net-panel .pk { color: var(--ink-3); font-size: 12px; line-height: 18px; }
+.net-panel dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+.net-panel dt { color: var(--ink-3); }
+.net-panel dd { margin: 0; }
+.net-panel ul, .net-panel ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.net-panel .terms > ul > li { border-top: 1px solid var(--rule); padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.net-panel .term.is-cut > p { color: var(--ink-3); }
+.net-panel .els li { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.net-panel details summary { cursor: pointer; color: var(--ink-2); }
+.net-panel .ladder li { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.net-panel .ladder .rk { color: var(--ink-3); font-variant-numeric: tabular-nums; min-width: 12px; }
+.net-panel .cert ul li { color: var(--ink-2); }
+.net-panel .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.net-panel .close { position: absolute; right: 8px; top: 8px; border: 0; background: none; font: inherit; font-size: 14px;
+  min-height: 32px; padding: 4px 8px; cursor: pointer; color: var(--ink-2); }
+.net-panel .acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.net-panel button.fail, .net-panel .recompute button { font: inherit; font-size: 12px; line-height: 18px; min-height: 28px;
+  padding: 4px 8px; border: 1px solid var(--ink); border-radius: 4px; background: var(--ground); color: var(--ink); cursor: pointer; }
+.net-panel button.fail[aria-pressed="true"] { background: var(--withheld); }
+.net-panel .acts button.fail { font-size: 14px; min-height: 32px; padding: 5px 12px; }
+.net-panel .recompute { border-top: 1px solid var(--rule); padding-top: 8px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+  clip-path: inset(50%); white-space: nowrap; }
+
+/* Papers in the network */
+
+/* Uses of a dependency map: each use, then what it returned on this site (build_ext/home_uses.py). */
+.home-uses { padding-top: 24px; }
+.home-uses ol { padding-left: 24px; display: flex; flex-direction: column; gap: 16px; }
+.home-uses li { max-width: none; }
+.home-uses li::marker { color: var(--ink-3); }
+.use { display: grid; gap: 4px 32px; }
+.use p { margin: 0; max-width: none; }
+.use > p:first-child span { display: block; color: var(--ink-2); }
+.use-out { font-size: 14px; line-height: 20px; }
+@media (min-width: 1024px) { .use { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.papers { padding-top: 48px; }
+.ledger-byline { margin: 0; font-size: 12px; line-height: 18px; color: var(--ink-3); }
+.ledger-key { margin: 0; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.ledger-key .cm { margin-inline: 4px; }
+.timeline { margin: 0; }
+.tl-show-network, .ledger-table [data-show-network] { font: inherit; font-size: 14px; line-height: 20px; min-height: 44px;
+  padding: 8px 12px; color: var(--ink); background: var(--ground); border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
+.tl-plot { min-height: 156px; }
+.tl-svg { display: block; overflow: visible; --u: 1; }
+.tl-axis path { fill: none; stroke: var(--rule); stroke-width: 1; }
+.tl-axis text, .tl-rules text { font-size: 12px; fill: var(--ink-2); }
+.tl-rules path { fill: none; stroke: var(--ink); stroke-width: 1; }
+.tl-rules text { fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
+.tl-cols .hit { fill: transparent; stroke: none; }
+.tl-cols .col { cursor: pointer; outline: none; }
+.tl-cols .col:hover .hit, .tl-cols .col.is-sel .hit, .tl-cols .col:focus-visible .hit { fill: var(--highlight); }
+.tl-cols .col:focus-visible .hit { stroke: var(--ink); stroke-width: 2; }
+.tl-list { list-style: none; margin: 0; padding: 0 0 4px; display: flex; gap: 8px; overflow-x: auto; }
+.tl-list li { flex: none; max-width: none; }
+.tl-list button { font: inherit; font-size: 14px; line-height: 20px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--rule);
+  border-radius: 4px; background: var(--ground); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.ledger-controls { display: flex; gap: 8px; }
+.ledger-controls .seg { display: inline-flex; }
+.ledger-controls .seg button, .ledger-controls button { font: inherit; font-size: 14px; line-height: 20px; min-height: 36px; padding: 5px 12px;
+  border: 1px solid var(--ink-3); background: var(--ground); color: var(--ink); cursor: pointer; border-radius: 0; margin-left: -1px; }
+.ledger-controls button:first-child { border-radius: 4px 0 0 4px; margin-left: 0; }
+.ledger-controls button:last-child { border-radius: 0 4px 4px 0; }
+.ledger-controls button[aria-pressed="true"] { background: var(--highlight); border-color: var(--ink); font-weight: 700; }
+.ledger-table { width: 100%; font-size: 14px; line-height: 20px; border-collapse: collapse; }
+.ledger-table th { text-align: left; font-weight: 700; color: var(--ink-2); font-size: 12px; line-height: 18px; padding: 8px 12px 8px 0;
+  border-bottom: 1px solid var(--rule); }
+.ledger-table td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.ledger-table .num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 16px; }
+.ledger-table tr[data-paper] { cursor: pointer; }
+.ledger-table tr[data-paper]:hover td, .ledger-table tr.is-sel td { background: var(--highlight); }
+.ledger-table tr[data-paper]:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.ledger-table .cite { display: block; font-weight: 700; }
+.ledger-table .jr { display: inline; color: var(--ink-2); margin-right: 8px; }
+.ledger-table .lk { display: inline-flex; flex-wrap: wrap; gap: 12px; font-size: 12px; line-height: 18px; }
+.lchips, .cms { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.lchip { font-size: 12px; line-height: 18px; padding: 0 8px; border: 1px solid var(--ink-3); border-radius: 4px; white-space: nowrap;
+  position: relative; max-width: none; }
+.lchip.flag { padding-left: 16px; }
+.lchip.flag::before { content: ""; position: absolute; left: 6px; top: 5px; width: 6px; height: 8px; background: var(--ink); }
+.lchip.is-failed { background: var(--withheld); text-decoration: line-through; }
+/* The two-channel mark as a list item: the disc is support, the outline ring the judged status. */
+.cms { gap: 8px; padding: 4px; }
+:is(.ledger, .ledger-key) .cm { position: relative; display: inline-block; width: 8px; height: 8px; border-radius: 4px; background: var(--ink-2);
+  outline: 1.5px solid transparent; outline-offset: 1.5px; max-width: none; vertical-align: middle; flex: none; }
+:is(.ledger, .ledger-key) .cm.sup-half { background: var(--ground); border: 1px solid var(--ink-2); }
+:is(.ledger, .ledger-key) .cm.sup-half::before { content: ""; position: absolute; left: -1px; top: -1px; width: 4px; height: 8px; background: var(--ink-2);
+  border-radius: 4px 0 0 4px; }
+:is(.ledger, .ledger-key) .cm.sup-lost { background: var(--ground); border: 1.5px dashed var(--withheld); }
+:is(.ledger, .ledger-key) .cm.sup-none { background: var(--ground); }
+:is(.ledger, .ledger-key) .cm.st-licensed { outline: 3px solid var(--licensed); }
+:is(.ledger, .ledger-key) .cm.st-conditional { outline-color: var(--licensed); }
+:is(.ledger, .ledger-key) .cm.st-blocked { outline: 3px solid var(--withheld); }
+:is(.ledger, .ledger-key) .cm.st-unlicensed { outline-color: var(--withheld); }
+tr.detail td { padding: 0 0 16px; background: var(--ground); }
+.cdetail { list-style: none; margin: 0; padding: 8px 0 0 64px; display: flex; flex-direction: column; gap: 8px; }
+.cdetail li { display: grid; grid-template-columns: 16px minmax(0, 1fr); column-gap: 8px; max-width: 72ch; align-items: baseline; }
+.cdetail .cd-t { grid-column: 2; }
+.cdetail .cd-s { grid-column: 2; font-size: 12px; line-height: 18px; color: var(--ink-2); }
+.cd-links { padding: 8px 0 0 88px; font-size: 14px; }
+
+/* Cases and the reading sections */
+
+.home-cases { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 32px; }
+.case-item { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 32px; align-items: start; max-width: none; }
+.case-fig { display: block; line-height: 0; }
+.isl-mini { display: block; width: 240px; height: auto; max-height: 200px; max-width: 100%; }
+.case-text { display: flex; flex-direction: column; gap: 8px; }
+.case-text h3 a { text-decoration: none; }
+.case-text h3 a:hover { text-decoration: underline; }
+.case-meta { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.reading p { max-width: 68ch; }
+/* The transit map's box before flow.css arrives: flow.css loads when its section is near, and without these rules
+   the 1120 px map would widen the page from 720 to 1135 px. */
+.flow-map-scroll { overflow-x: auto; overflow-y: hidden; }
+.flow-map-h { width: 100%; height: auto; min-width: 960px; max-width: 1120px; }
+.flow-map-v { display: none; width: 100%; height: auto; max-width: 343px; }
+@media (max-width: 719px) { .flow-map-h { display: none; } .flow-map-v { display: block; } }
+/* Long Lean names wrap in the column before flow.css arrives. */
+.flow-theorems li, .flow-list li, .walk-badges { min-width: 0; overflow-wrap: anywhere; }
+
+@media (min-width: 720px) and (max-width: 1023px) {
+  .first { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; margin-right: 0; row-gap: 16px; }
+  .first-canvas { height: 70svh; min-height: 560px; margin-inline: calc(50% - 50vw); padding-inline: 16px; }
+  .job-qs { min-height: 0; }
+}
+
+/* A phone: H1, standfirst, the canvas at full bleed, the jobs as one segmented control, the slot that holds the
+   question and then the result and limit lines, the rail as dots, the controls, the provenance. */
+@media (max-width: 719px) {
+  .net { --u: 31.9; }
+  .first { display: flex; flex-direction: column; margin-right: 0; gap: 8px; }
+  .first > noscript { order: 10; }
+  .net-table-static { order: 10; padding: 16px 0 0; }
+  /* Without scripts the phone draws the whole frame, where the side families' names would be cut at the edges. */
+  .net:not(.is-live) text.fam:not([text-anchor="middle"]) { display: none; }
+  /* and the case names, which meet the marks of so small a ring. */
+  .net:not(.is-live) text.il { display: none; }
+  .first-text, .first-canvas, .jobs { display: contents; }
+  .first-text h1 { order: 1; padding-top: 8px; }
+  .first-stand { order: 2; font-size: 16px; line-height: 26px; }
+  .first-stand .sf-wide { display: none; }
+  .first-stand .sf-narrow { display: inline; }
+  .net-area { order: 3; height: 320px; margin-inline: calc(50% - 50vw); }
+  .net-area > .net { height: 100%; }
+  .net-tags { bottom: 0; }
+  .rail { order: 4; position: relative; padding: 9px 0 0; display: flex; gap: 8px; align-items: flex-start; }
+  .rail li { position: static; flex: none; width: 8px; height: 8px; padding: 0; gap: 0; }
+  .rail a, .rail button { position: static; min-width: 8px; min-height: 8px; pointer-events: none; }
+  .rail li::before { display: none; }
+  .rail li .st-name { display: none; }
+  .rail li.is-current .st-name { display: block; position: absolute; left: 0; top: 23px; height: 18px; max-width: calc(100% - 156px); }
+  .rail .st-dwell { top: 19px; width: calc(100% - 156px); }
+  .st-calls { display: none; }
+  .jobs-legend { display: none; }
+  .job-list { order: 5; flex-direction: row; gap: 0; }
+  .job { flex: 1 1 0; justify-content: center; min-height: 44px; padding: 8px 4px; border-radius: 0; margin-left: -1px;
+    font-size: 14px; line-height: 20px; text-align: center; }
+  .job:first-child { border-radius: 4px 0 0 4px; margin-left: 0; }
+  .job:last-child { border-radius: 0 4px 4px 0; }
+  .job::before { display: none; }
+  .job-label { display: none; }
+  .job-short { display: inline-flex; flex-direction: column; align-items: center; }
+  /* The bold width is reserved, so a pressed segment's name does not move. */
+  .job-short::after { content: attr(data-text); font-weight: 700; height: 0; overflow: hidden; visibility: hidden; }
+  .job-qs { display: none; }
+  .result-band { order: 6; padding: 0; gap: 0; height: 114px; min-height: 114px; }
+  /* The fixed slot is the first screen's; a press on the Check page keeps its own lines and grows with them. */
+  .first .result-line { font-size: 14px; line-height: 20px; min-height: 60px; height: 60px; }
+  .result-line .rl-wide { display: none; }
+  .result-line .rl-narrow { display: inline; }
+  .result-line code, .limit-line code { font-size: inherit; }
+  .first .limit-line { font-size: 12px; line-height: 18px; min-height: 54px; height: 54px; }
+  .net-controls { order: 7; position: relative; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-rows: 44px 44px; }
+  .net-controls .play-ctl { grid-row: 1; grid-column: 1; }
+  .net-controls .more-menu { grid-row: 1; grid-column: 2; justify-self: end; }
+  .net-controls .follow { position: static; grid-row: 2; grid-column: 1 / -1; width: 100%; min-height: 44px; }
+  .net-controls .follow[hidden] { display: block !important; visibility: hidden; }
+  .first-prov { order: 8; margin: 0; }
+  .first-versions, .first-more { display: none; }
+  .net-table { order: 9; position: static; max-height: 60svh; padding: 0; }
+  .net-key, .net-byline, .net-search { display: none; }
+  .net-zoom { right: 16px; top: auto; bottom: -52px; }
+  .net-zoom button { min-width: 44px; min-height: 44px; }
+  .net-area:has(> .net-panel:not([hidden])) .net-zoom { visibility: hidden; }
+  .net-controls button, .net-controls summary, .net-menu button, .net-menu summary,
+  .net-panel button, .net-panel .close, .net-panel button.fail, .net-panel .acts button.fail,
+  .net-panel .recompute button { min-height: 44px; }
+  .net-panel summary { display: flex; align-items: center; min-height: 44px; }
+  .rail { min-height: 44px; padding-right: 156px; }
+  .net-zoom [data-zoom="sel"] { display: none; }
+  .net-controls .more-menu { display: block; }
+  .net-controls .more-ctl { display: none; }
+  .net-panel { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; max-width: none; height: auto;
+    max-height: min(60svh, 520px);
+    border-radius: 4px 4px 0 0; border-width: 1px 0 0; }
+  .net-panel .links { row-gap: 0; }
+  .net-panel .links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .net-menu, .net-controls details > .net-menu { position: fixed; left: 16px; right: 16px; bottom: 16px; width: auto; }
+  .net-menu > .menu-close { display: block; position: absolute; top: 8px; right: 8px; width: auto; min-height: 44px;
+    padding: 0 16px; border: 1px solid var(--ink); border-radius: 4px; text-align: center; }
+  .net-menu > .menu-close + * { padding-right: 96px; min-height: 40px; }
+  .net-menu > details > summary, .net-menu > button { width: 100%; }
+  .papers { padding-top: 32px; }
+  .home-uses { padding-top: 0; }
+  .tl-plot { min-height: 0; }
+  .ledger-table thead { display: none; }
+  .ledger-table, .ledger-table tbody, .ledger-table tr, .ledger-table td { display: block; }
+  .ledger-table tr[data-paper] { padding: 12px 0; border-bottom: 1px solid var(--rule); display: grid;
+    grid-template-columns: 48px minmax(0, 1fr); column-gap: 8px; }
+  .ledger-table td { border: 0; padding: 2px 0; grid-column: 2; }
+  .ledger-table td.num { grid-column: 1; grid-row: 1 / span 5; text-align: left; padding: 2px 0; }
+  .cdetail { padding-left: 0; }
+  .cd-links { padding-left: 24px; }
+  .case-item { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+}
