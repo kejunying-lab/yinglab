@@ -1,0 +1,183 @@
+WEBVTT
+
+1
+00:00:03.400 --> 00:00:07.340
+I study aging, and I am an incoming
+assistant professor.
+
+2
+00:00:07.340 --> 00:00:09.714
+For decades, scientists have placed the
+data
+
+3
+00:00:09.714 --> 00:00:12.480
+from their experiments in public
+archives.
+
+4
+00:00:12.480 --> 00:00:16.460
+Those archives now hold millions of
+samples, from
+
+5
+00:00:16.460 --> 00:00:19.180
+studies of drugs, genes, diets and
+disease.
+
+6
+00:00:19.180 --> 00:00:22.950
+Most of those studies never asked what
+a treatment did to aging.
+
+7
+00:00:22.950 --> 00:00:24.760
+I wanted to ask.
+
+8
+00:00:24.760 --> 00:00:27.422
+With colleagues in biology, computer
+science and
+
+9
+00:00:27.422 --> 00:00:30.220
+medicine, I helped build a system of AI
+agents that
+
+10
+00:00:30.220 --> 00:00:33.890
+goes back through this work, one study
+at a time.
+
+11
+00:00:33.890 --> 00:00:36.494
+It uses aging clocks, which are models
+that estimate
+
+12
+00:00:36.494 --> 00:00:39.980
+age or mortality risk from molecular
+data.
+
+13
+00:00:39.980 --> 00:00:42.648
+An agent reads how a study was
+designed, compares
+
+14
+00:00:42.648 --> 00:00:46.140
+treated samples with controls, and
+writes a report.
+
+15
+00:00:46.140 --> 00:00:49.633
+In our public preprint, the agents
+analyzed more than forty
+
+16
+00:00:49.633 --> 00:00:53.100
+thousand comparisons from about
+thirteen thousand mouse studies.
+
+17
+00:00:53.100 --> 00:00:56.690
+About one in eight showed a significant
+change in a clock.
+
+18
+00:00:56.690 --> 00:01:00.600
+A clock is only an estimate, so we also
+ran an experiment.
+
+19
+00:01:00.600 --> 00:01:05.490
+Our team tested one high-scoring
+compound, ouabain, in old male mice.
+
+20
+00:01:05.490 --> 00:01:09.440
+After three months, the control mice
+had become significantly frailer.
+
+21
+00:01:09.440 --> 00:01:11.320
+The treated mice had not.
+
+22
+00:01:11.320 --> 00:01:13.575
+This is a result in mice, and it does
+not show that
+
+23
+00:01:13.575 --> 00:01:17.330
+the drug is safe or helpful for aging
+in people.
+
+24
+00:01:17.330 --> 00:01:19.561
+AI makes mistakes, so we also measured
+how often
+
+25
+00:01:19.561 --> 00:01:22.950
+our system agrees with published work.
+
+26
+00:01:22.950 --> 00:01:26.220
+We built a public benchmark from
+ninety-three papers.
+
+27
+00:01:26.220 --> 00:01:28.520
+On the one hundred and ten results we
+could score, the
+
+28
+00:01:28.520 --> 00:01:32.050
+system matched the published answer
+ninety-one times.
+
+29
+00:01:32.050 --> 00:01:35.440
+The misses are public too, so anyone
+can study them.
+
+30
+00:01:35.440 --> 00:01:37.692
+The clock predictions, the code and the
+
+31
+00:01:37.692 --> 00:01:39.960
+benchmark are all available online.
+
+32
+00:01:39.960 --> 00:01:41.774
+A researcher can go back to an old
+
+33
+00:01:41.774 --> 00:01:44.170
+experiment and ask it a new question.
+
+34
+00:01:44.170 --> 00:01:47.660
+Next, I want to add single-cell data
+and human cohorts,
+
+35
+00:01:47.660 --> 00:01:50.340
+and to test more of the predictions in
+animals.
+
+36
+00:01:50.340 --> 00:01:52.720
+Many people gave their time and their
+samples
+
+37
+00:01:52.720 --> 00:01:54.890
+to the experiments in these archives.
+
+38
+00:01:54.890 --> 00:01:57.520
+I would like us to learn as much from
+them as we can.
